@@ -2,28 +2,35 @@ package app.grandpaaudio
 
 import org.json.JSONObject
 
-/** One playable MP3 (an ASV multi-chapter file, or one Ellen White chapter). */
+/** One playable item: a Bible chapter, or one Ellen White chapter recording. */
 data class Track(
     val workId: String,
     val index: Int,
-    val iaId: String,
-    val file: String,
-    val size: Long,
-    val seconds: Int,
-    /** Short label shown on screen, e.g. "Genesis 1–14" or "3. Repentance". */
+    /** Short label shown on screen, e.g. "John 3" or "3. Repentance". */
     val title: String,
-    /** Label for TalkBack / announcements, e.g. "Genesis, chapters 1 to 14". */
+    /** Label for TalkBack / announcements, e.g. "John, chapter 3". */
     val spoken: String,
+    /** Where the MP3 lives online. */
+    val remoteUrl: String,
+    /** Offline copy path, relative to the app's audio folder. */
+    val localPath: String,
+    /** Expected byte size (0 = unknown). */
+    val size: Long = 0,
+    val seconds: Int = 0,
+    /** Bible only: 0-based book index and 1-based chapter; -1 / 0 otherwise. */
+    val bookIndex: Int = -1,
+    val chapter: Int = 0,
 ) {
     val mediaId: String get() = "$workId:$index"
-    val remoteUrl: String get() = "https://archive.org/download/$iaId/$file"
+    val isBible: Boolean get() = bookIndex >= 0
+    /** URI handed to the player. Bible chapters use asv://book/chapter so the app can fall back to the phone voice. */
+    val playUri: String? get() = if (isBible) "asv://$bookIndex/$chapter" else null
 }
 
-/** A collection played as one playlist: the whole ASV Bible, or one Ellen White book. */
+/** A collection played as one playlist: the whole Bible, or one Ellen White book. */
 data class Work(
     val id: String,
     val title: String,
-    val iaId: String,
     val credit: String,
     val tracks: List<Track>,
 ) {
@@ -32,31 +39,37 @@ data class Work(
 
 data class BibleBook(val index: Int, val name: String, val chapters: Int)
 
-/** Which chapters of which Bible book a given ASV file covers. */
-data class AsvRange(val trackIndex: Int, val bookIndex: Int, val start: Int, val end: Int) {
-    fun contains(bookIndex: Int, chapter: Int) =
-        this.bookIndex == bookIndex && chapter in start..end
-}
-
 class Library(
     val bible: Work,
     val books: List<BibleBook>,
-    val ranges: List<AsvRange>,
     val egw: List<Work>,
+    /** v1.0.0 LibriVox file index -> (bookIndex, first chapter), to carry over a saved place. */
+    private val legacyAsvStarts: List<Pair<Int, Int>> = emptyList(),
 ) {
     val works: List<Work> = listOf(bible) + egw
+    private val firstIndexOfBook: IntArray = IntArray(books.size).also { arr ->
+        var acc = 0
+        books.forEachIndexed { i, b -> arr[i] = acc; acc += b.chapters }
+    }
 
     fun work(id: String): Work? = works.firstOrNull { it.id == id }
 
-    /** Index into [bible].tracks of the file that contains [bookIndex] chapter [chapter], or -1. */
-    fun trackForChapter(bookIndex: Int, chapter: Int): Int =
-        ranges.firstOrNull { it.contains(bookIndex, chapter) }?.trackIndex ?: -1
+    /** Index into [bible].tracks of a chapter, or -1. */
+    fun trackForChapter(bookIndex: Int, chapter: Int): Int {
+        val b = books.getOrNull(bookIndex) ?: return -1
+        if (chapter !in 1..b.chapters) return -1
+        return firstIndexOfBook[bookIndex] + chapter - 1
+    }
 
-    /** All ASV files that cover any part of a book, in order. */
-    fun tracksForBook(bookIndex: Int): List<Track> =
-        ranges.filter { it.bookIndex == bookIndex }.map { bible.tracks[it.trackIndex] }
+    fun tracksForBook(bookIndex: Int): List<Track> {
+        val b = books.getOrNull(bookIndex) ?: return emptyList()
+        val start = firstIndexOfBook[bookIndex]
+        return bible.tracks.subList(start, start + b.chapters)
+    }
 
-    fun rangeOf(trackIndex: Int): AsvRange? = ranges.getOrNull(trackIndex)
+    /** Bible index for a saved v1.0.0 LibriVox file index, or -1. */
+    fun legacyAsvToChapterIndex(fileIndex: Int): Int =
+        legacyAsvStarts.getOrNull(fileIndex)?.let { trackForChapter(it.first, it.second) } ?: -1
 
     /** Resolve "workId:index" media ids. */
     fun track(mediaId: String?): Track? {
@@ -69,37 +82,38 @@ class Library(
     }
 
     companion object {
+        const val NT_FIRST_BOOK = 39 // Matthew
+
+        fun bibleFileName(bookIndex: Int, chapter: Int) = "asv-%02d-%03d.mp3".format(bookIndex + 1, chapter)
+
         fun parse(json: String): Library {
             val root = JSONObject(json)
             val b = root.getJSONObject("bible")
+            val bibleId = b.getString("id")
+            val ot = b.getString("otBaseUrl")
+            val nt = b.getString("ntBaseUrl")
             val booksJson = b.getJSONArray("books")
             val books = (0 until booksJson.length()).map {
                 val o = booksJson.getJSONObject(it)
                 BibleBook(it, o.getString("name"), o.getInt("chapters"))
             }
-            val byName = books.associateBy { it.name }
-            val bibleId = b.getString("id")
-            val bibleIa = b.getString("iaId")
-            val tj = b.getJSONArray("tracks")
-            val tracks = ArrayList<Track>()
-            val ranges = ArrayList<AsvRange>()
-            for (i in 0 until tj.length()) {
-                val o = tj.getJSONObject(i)
-                val book = byName[o.getString("book")]
-                    ?: error("Unknown book ${o.getString("book")}")
-                val s = o.getInt("start")
-                val e = o.getInt("end")
-                ranges += AsvRange(i, book.index, s, e)
+            val tracks = ArrayList<Track>(1189)
+            for (book in books) for (ch in 1..book.chapters) {
+                val file = bibleFileName(book.index, ch)
                 tracks += Track(
-                    workId = bibleId, index = i, iaId = bibleIa,
-                    file = o.getString("file"), size = o.optLong("size"),
-                    seconds = o.optInt("seconds"),
-                    title = Labels.rangeTitle(book, s, e),
-                    spoken = Labels.rangeSpoken(book, s, e),
+                    workId = bibleId, index = tracks.size,
+                    title = Labels.chapterOfBook(book, ch), spoken = Labels.chapterOfBookSpoken(book, ch),
+                    remoteUrl = (if (book.index < NT_FIRST_BOOK) ot else nt) + file,
+                    localPath = "asv-kokoro/$file",
+                    bookIndex = book.index, chapter = ch,
                 )
             }
-            val bible = Work(bibleId, b.getString("title"), bibleIa, b.optString("credit"), tracks)
+            val bible = Work(bibleId, b.getString("title"), b.optString("credit"), tracks)
+            val legacy = b.optJSONArray("legacyAsvStarts")?.let { arr ->
+                (0 until arr.length()).map { arr.getJSONArray(it).let { p -> p.getInt(0) to p.getInt(1) } }
+            } ?: emptyList()
 
+            val base = root.optString("baseUrl", "https://archive.org/download/")
             val ej = root.getJSONArray("egw")
             val egw = (0 until ej.length()).map { wi ->
                 val w = ej.getJSONObject(wi)
@@ -110,31 +124,27 @@ class Library(
                     val c = cj.getJSONObject(ci)
                     val n = c.optInt("number", ci + 1)
                     val t = c.getString("title")
+                    val file = c.getString("file")
                     Track(
-                        workId = id, index = ci, iaId = ia, file = c.getString("file"),
-                        size = c.optLong("size"), seconds = c.optInt("seconds"),
+                        workId = id, index = ci,
                         title = Labels.chapterTitle(n, t), spoken = Labels.chapterSpoken(n, t),
+                        remoteUrl = "$base$ia/$file", localPath = "$ia/$file",
+                        size = c.optLong("size"), seconds = c.optInt("seconds"),
                     )
                 }
-                Work(id, w.getString("title"), ia, w.optString("credit"), ch)
+                Work(id, w.getString("title"), w.optString("credit"), ch)
             }
-            return Library(bible, books, ranges, egw)
+            return Library(bible, books, egw, legacy)
         }
     }
 }
 
 object Labels {
-    fun rangeTitle(book: BibleBook, start: Int, end: Int): String = when {
-        book.chapters == 1 -> book.name
-        start == end -> "${book.name} $start"
-        else -> "${book.name} $start–$end"
-    }
+    fun chapterOfBook(book: BibleBook, chapter: Int) =
+        if (book.chapters == 1) book.name else "${book.name} $chapter"
 
-    fun rangeSpoken(book: BibleBook, start: Int, end: Int): String = when {
-        book.chapters == 1 -> book.name
-        start == end -> "${book.name}, chapter $start"
-        else -> "${book.name}, chapters $start to $end"
-    }
+    fun chapterOfBookSpoken(book: BibleBook, chapter: Int) =
+        if (book.chapters == 1) book.name else "${book.name}, chapter $chapter"
 
     fun chapterTitle(number: Int, title: String) = if (number <= 0) title else "$number. $title"
     fun chapterSpoken(number: Int, title: String) = if (number <= 0) title else "Chapter $number, $title"
@@ -168,17 +178,28 @@ object Labels {
 object Nav {
     fun next(index: Int, size: Int): Int? = if (index + 1 < size) index + 1 else null
     fun previous(index: Int): Int? = if (index > 0) index - 1 else null
+}
 
-    /** Next Bible chapter as (bookIndex, chapter), crossing into the next book. */
-    fun nextChapter(books: List<BibleBook>, bookIndex: Int, chapter: Int): Pair<Int, Int>? {
-        val b = books.getOrNull(bookIndex) ?: return null
-        if (chapter < b.chapters) return bookIndex to chapter + 1
-        return if (bookIndex + 1 < books.size) (bookIndex + 1) to 1 else null
-    }
-
-    fun previousChapter(books: List<BibleBook>, bookIndex: Int, chapter: Int): Pair<Int, Int>? {
-        if (chapter > 1) return bookIndex to chapter - 1
-        val pb = books.getOrNull(bookIndex - 1) ?: return null
-        return pb.index to pb.chapters
+/** Splits chapter lines into chunks no longer than [maxChars] (for TextToSpeech's input limit). */
+object TextChunks {
+    fun split(lines: List<String>, maxChars: Int): List<String> {
+        val out = ArrayList<String>()
+        val cur = StringBuilder()
+        fun flush() { if (cur.isNotEmpty()) { out += cur.toString(); cur.clear() } }
+        for (raw in lines) {
+            var line = raw.trim()
+            if (line.isEmpty()) continue
+            while (line.length > maxChars) { // a single very long verse: cut at a space
+                flush()
+                val cut = line.lastIndexOf(' ', maxChars).takeIf { it > 0 } ?: maxChars
+                out += line.substring(0, cut)
+                line = line.substring(cut).trim()
+            }
+            if (cur.isNotEmpty() && cur.length + 1 + line.length > maxChars) flush()
+            if (cur.isNotEmpty()) cur.append('\n')
+            cur.append(line)
+        }
+        flush()
+        return out
     }
 }

@@ -13,3 +13,9 @@ keystore.properties
 *.keystore
 *.p12
 secrets/
+# TTS generation working files
+tools/tts/out/
+tools/tts/*.onnx
+tools/tts/*.bin
+tools/tts/uploaded.txt
+tools/tts/*.log

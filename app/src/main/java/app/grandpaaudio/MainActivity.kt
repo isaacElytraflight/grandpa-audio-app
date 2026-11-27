@@ -31,25 +31,18 @@ class MainActivity : AppCompatActivity() {
         data object BibleBooks : Screen
         data class BibleChapters(val book: Int) : Screen
         data class WorkChapters(val workId: String) : Screen
-        data object TtsBooks : Screen
-        data class TtsChapters(val book: Int) : Screen
         data object ConfirmDownloadAll : Screen
     }
-
-    private enum class Mode { AUDIO, TTS }
 
     private lateinit var lib: Library
     private lateinit var store: AudioStore
     private lateinit var positions: PositionStore
     private var screen: Screen = Screen.NowPlaying
-    private var mode = Mode.AUDIO
-    private var note: String = ""
     private var lastError: String? = null
     private var gridMessage: String? = null
 
     private var controllerFuture: ListenableFuture<MediaController>? = null
     private var controller: MediaController? = null
-    private var tts: TtsReader? = null
     private val ui = Handler(Looper.getMainLooper())
     private val ticker = object : Runnable {
         override fun run() {
@@ -60,8 +53,6 @@ class MainActivity : AppCompatActivity() {
 
     private val playerListener = object : Player.Listener {
         override fun onEvents(player: Player, events: Player.Events) {
-            if (events.contains(Player.EVENT_MEDIA_ITEM_TRANSITION) &&
-                !events.contains(Player.EVENT_TIMELINE_CHANGED)) note = ""
             if (screen == Screen.NowPlaying) updateNowPlaying()
         }
         override fun onPlayerError(error: PlaybackException) {
@@ -82,6 +73,7 @@ class MainActivity : AppCompatActivity() {
                 else goUp()
             }
         })
+        Thread { store.deleteLegacyBible(); store.finalizeCompleted() }.start()
         render()
     }
 
@@ -109,11 +101,6 @@ class MainActivity : AppCompatActivity() {
         super.onStop()
     }
 
-    override fun onDestroy() {
-        tts?.shutdown(); tts = null
-        super.onDestroy()
-    }
-
     override fun onConfigurationChanged(newConfig: Configuration) {
         super.onConfigurationChanged(newConfig)
         render() // re-inflate so the landscape/portrait layout is used
@@ -123,22 +110,19 @@ class MainActivity : AppCompatActivity() {
 
     /** Load the last book and position, paused, so the big Play button resumes it. */
     private fun restoreLast() {
-        val work = positions.lastWork()?.let { lib.work(it) } ?: lib.bible
-        val idx = positions.index(work.id).coerceIn(0, work.tracks.size - 1)
-        startWork(work, idx, positions.position(work.id), play = false)
+        val (work, idx, pos) = positions.resumeTarget(lib)
+        startWork(work, idx, pos, play = false)
     }
 
     private fun startWork(work: Work, index: Int, positionMs: Long, play: Boolean) {
         val c = controller ?: return
-        if (mode == Mode.TTS) { tts?.pause(); mode = Mode.AUDIO }
         lastError = null
-        c.setMediaItems(Playlists.items(this, lib, work), index, positionMs)
+        c.setMediaItems(Playlists.items(this, lib, work), index.coerceIn(0, work.tracks.size - 1), positionMs)
         c.prepare()
         if (play) c.play()
     }
 
     private fun playPause() {
-        if (mode == Mode.TTS) { tts?.toggle(); return }
         val c = controller ?: return
         if (c.mediaItemCount == 0) restoreLast()
         if (c.isPlaying || (c.playWhenReady && c.playbackState == Player.STATE_BUFFERING)) {
@@ -147,25 +131,23 @@ class MainActivity : AppCompatActivity() {
             when (c.playbackState) {
                 Player.STATE_IDLE -> c.prepare()
                 Player.STATE_ENDED -> c.seekToDefaultPosition()
+                else -> {}
             }
             c.play()
         }
     }
 
     private fun next() {
-        if (mode == Mode.TTS) { if (tts?.next() == false) say("That was the last chapter."); return }
         val c = controller ?: return
         if (c.hasNextMediaItem()) c.seekToNextMediaItem() else say("This is the last part.")
     }
 
     private fun previous() {
-        if (mode == Mode.TTS) { if (tts?.previous() == false) say("This is the first chapter."); return }
         val c = controller ?: return
         if (c.hasPreviousMediaItem()) c.seekToPreviousMediaItem() else { c.seekTo(0); say("This is the first part.") }
     }
 
     private fun back30() {
-        if (mode == Mode.TTS) { tts?.back(); return }
         val c = controller ?: return
         c.seekTo((c.currentPosition - 30_000).coerceAtLeast(0))
     }
@@ -179,7 +161,6 @@ class MainActivity : AppCompatActivity() {
     private fun goUp() = goTo(
         when (screen) {
             is Screen.BibleChapters -> Screen.BibleBooks
-            is Screen.TtsChapters -> Screen.TtsBooks
             Screen.NowPlaying, Screen.Library -> Screen.NowPlaying
             else -> Screen.Library
         }
@@ -192,8 +173,6 @@ class MainActivity : AppCompatActivity() {
             Screen.BibleBooks -> renderBibleBooks()
             is Screen.BibleChapters -> renderBibleChapters(s.book)
             is Screen.WorkChapters -> renderWorkChapters(s.workId)
-            Screen.TtsBooks -> renderTtsBooks()
-            is Screen.TtsChapters -> renderTtsChapters(s.book)
             Screen.ConfirmDownloadAll -> renderConfirmAll()
         }
     }
@@ -218,31 +197,13 @@ class MainActivity : AppCompatActivity() {
         val status = findViewById<TextView>(R.id.status)
         val play = findViewById<Button>(R.id.playPause)
 
-        if (mode == Mode.TTS) {
-            val r = tts
-            workTitle.text = "Bible (ASV) – phone voice"
-            trackTitle.text = r?.label ?: ""
-            noteView.text = "Read by the phone's own voice."
-            val playing = r?.speaking == true
-            status.text = when {
-                r == null -> ""
-                r.failed -> "This phone has no text-to-speech voice. Install one in Settings."
-                !r.ready -> "Getting the voice ready…"
-                playing -> "Reading verse ${(r.line - 1).coerceAtLeast(1)} of ${(r.lineCount - 2).coerceAtLeast(1)}"
-                else -> "Paused"
-            }
-            setPlayButton(play, playing)
-            return
-        }
-
         val c = controller
         val t = currentTrack()
         val work = t?.let { lib.work(it.workId) }
-        workTitle.text = work?.title ?: "Grandpa Audio"
+        workTitle.text = work?.title ?: getString(R.string.app_name)
         trackTitle.text = t?.title ?: "Press Choose to pick a book"
         trackTitle.contentDescription = t?.spoken
-        noteView.text = note
-        noteView.visibility = if (note.isEmpty()) View.GONE else View.VISIBLE
+        noteView.visibility = View.GONE
 
         if (c == null) {
             status.text = "Starting…"
@@ -252,7 +213,7 @@ class MainActivity : AppCompatActivity() {
         val playing = c.isPlaying || (c.playWhenReady && c.playbackState == Player.STATE_BUFFERING)
         val pos = c.currentPosition / 1000
         val dur = if (c.duration > 0) c.duration / 1000 else (t?.seconds?.toLong() ?: 0)
-        val where = if (t != null && store.isDownloaded(t)) "saved on tablet" else "from internet"
+        val saved = t != null && store.isDownloaded(t)
         val state = when {
             lastError != null -> lastError!!
             c.playbackState == Player.STATE_BUFFERING && c.playWhenReady -> "Loading…"
@@ -260,9 +221,10 @@ class MainActivity : AppCompatActivity() {
             playing -> "Playing"
             else -> "Paused"
         }
-        status.text = if (t == null) state else "$state\n${Labels.duration(pos)} of ${Labels.duration(dur)}  ·  $where"
+        val where = if (saved) "  ·  saved on tablet" else ""
+        status.text = if (t == null) state else "$state\n${Labels.duration(pos)} of ${Labels.duration(dur)}$where"
         status.contentDescription = if (t == null) state else
-            "$state. ${Labels.spokenDuration(pos)} of ${Labels.spokenDuration(dur)}. Playing $where."
+            "$state. ${Labels.spokenDuration(pos)} of ${Labels.spokenDuration(dur)}." + if (saved) " Saved on tablet." else ""
         setPlayButton(play, playing)
     }
 
@@ -321,9 +283,6 @@ class MainActivity : AppCompatActivity() {
                 goTo(Screen.WorkChapters(w.id))
             }
         }
-        items += GridItem("Bible – read by phone voice", "Bible read by the phone's text to speech voice") {
-            goTo(Screen.TtsBooks)
-        }
         items += GridItem("⬇  Download everything for offline", wide = true) { goTo(Screen.ConfirmDownloadAll) }
         items += GridItem("◀  Back to player", wide = true) { goTo(Screen.NowPlaying) }
         showGrid("Choose what to hear", 380, items)
@@ -332,9 +291,8 @@ class MainActivity : AppCompatActivity() {
     private fun renderConfirmAll() {
         val all = lib.works.flatMap { it.tracks }
         val missing = all.filterNot { store.isDownloaded(it) }
-        val size = Labels.megabytes(missing.sumOf { it.size })
         gridMessage = if (missing.isEmpty()) "Everything is already saved on this tablet."
-        else "This saves ${missing.size} files (about $size). Use Wi-Fi. It can take a few hours."
+        else "This saves ${missing.size} files (about ${bigSize(missing)}). Use Wi-Fi. It can take a few hours."
         val items = ArrayList<GridItem>()
         if (missing.isNotEmpty()) {
             items += GridItem("Yes, download everything", wide = true, solid = true) {
@@ -345,22 +303,26 @@ class MainActivity : AppCompatActivity() {
         showGrid("Download everything?", 380, items)
     }
 
+    /** Ellen White sizes are known; Bible chapters average about 1.2 MB each. */
+    private fun bigSize(tracks: List<Track>): String =
+        Labels.megabytes(tracks.sumOf { if (it.size > 0) it.size else BIBLE_CHAPTER_BYTES })
+
     private fun renderBibleBooks() {
-        val cur = currentTrack()?.takeIf { it.workId == lib.bible.id }
-        val curBook = cur?.let { lib.rangeOf(it.index)?.bookIndex }
+        val cur = currentTrack()?.takeIf { it.isBible }
         val items = ArrayList<GridItem>()
-        val savedIdx = positions.index(lib.bible.id)
+        val savedIdx = positions.bibleIndex(lib)
         if (savedIdx >= 0 && cur == null) {
-            val t = lib.bible.tracks[savedIdx]
+            val t = lib.bible.tracks[savedIdx.coerceIn(0, lib.bible.tracks.size - 1)]
             items += GridItem("▶  Continue: ${t.title}", "Continue the Bible at ${t.spoken}", wide = true, solid = true) {
-                startWork(lib.bible, savedIdx, positions.position(lib.bible.id), play = true); goTo(Screen.NowPlaying)
+                val pos = if (positions.index(lib.bible.id) == t.index) positions.position(lib.bible.id) else 0L
+                startWork(lib.bible, t.index, pos, play = true); goTo(Screen.NowPlaying)
             }
         }
-        items += GridItem("⬇  Download whole Bible (${Labels.megabytes(lib.bible.totalBytes)})", wide = true) {
+        items += GridItem("⬇  Download whole Bible (about ${bigSize(lib.bible.tracks)})", wide = true) {
             startDownload(lib.bible.tracks, "The whole Bible")
         }
         lib.books.forEach { b ->
-            items += GridItem(b.name, selected = b.index == curBook) { goTo(Screen.BibleChapters(b.index)) }
+            items += GridItem(b.name, selected = b.index == cur?.bookIndex) { goTo(Screen.BibleChapters(b.index)) }
         }
         if (gridMessage == null) gridMessage = downloadMessage(lib.bible.tracks, "The Bible")
         showGrid("Bible – pick a book", 300, items)
@@ -368,16 +330,16 @@ class MainActivity : AppCompatActivity() {
 
     private fun renderBibleChapters(bookIndex: Int) {
         val book = lib.books[bookIndex]
-        val cur = currentTrack()?.takeIf { it.workId == lib.bible.id }?.let { lib.rangeOf(it.index) }
+        val cur = currentTrack()?.takeIf { it.isBible }
         val bookTracks = lib.tracksForBook(bookIndex)
         val items = ArrayList<GridItem>()
-        items += GridItem("⬇  Download ${book.name} (${Labels.megabytes(bookTracks.sumOf { it.size })})", wide = true) {
+        items += GridItem("⬇  Download ${book.name} for offline", wide = true) {
             startDownload(bookTracks, book.name)
         }
         for (ch in 1..book.chapters) {
             items += GridItem(
                 "$ch", "${book.name} chapter $ch",
-                selected = cur?.contains(bookIndex, ch) == true
+                selected = cur?.bookIndex == bookIndex && cur.chapter == ch
             ) { playBibleChapter(bookIndex, ch) }
         }
         if (gridMessage == null) gridMessage = downloadMessage(bookTracks, book.name)
@@ -387,13 +349,8 @@ class MainActivity : AppCompatActivity() {
     private fun playBibleChapter(bookIndex: Int, chapter: Int) {
         val idx = lib.trackForChapter(bookIndex, chapter)
         if (idx < 0) return
-        val r = lib.ranges[idx]
-        val book = lib.books[bookIndex]
         startWork(lib.bible, idx, 0, play = true)
-        note = if (r.start == r.end || book.chapters == 1) "" else
-            "You picked chapter $chapter. This recording starts at chapter ${r.start} and goes to chapter ${r.end}."
         goTo(Screen.NowPlaying)
-        if (note.isNotEmpty()) say(note)
     }
 
     private fun renderWorkChapters(workId: String) {
@@ -412,39 +369,19 @@ class MainActivity : AppCompatActivity() {
         }
         w.tracks.forEach { t ->
             items += GridItem(t.title, t.spoken, selected = cur?.index == t.index) {
-                startWork(w, t.index, 0, play = true); note = ""; goTo(Screen.NowPlaying)
+                startWork(w, t.index, 0, play = true); goTo(Screen.NowPlaying)
             }
         }
         if (gridMessage == null) gridMessage = downloadMessage(w.tracks, w.title)
         showGrid(w.title, 520, items)
     }
 
-    private fun renderTtsBooks() {
-        gridMessage = gridMessage ?: "The phone's own voice reads the Bible text. Works without internet."
-        val items = lib.books.map { b -> GridItem(b.name) { goTo(Screen.TtsChapters(b.index)) } }
-        showGrid("Phone voice – pick a book", 300, items)
-    }
-
-    private fun renderTtsChapters(bookIndex: Int) {
-        val book = lib.books[bookIndex]
-        val items = (1..book.chapters).map { ch ->
-            GridItem("$ch", "${book.name} chapter $ch") { startTts(bookIndex, ch) }
-        }
-        showGrid("${book.name} – phone voice", 150, items)
-    }
-
-    private fun startTts(bookIndex: Int, chapter: Int) {
-        controller?.pause()
-        val r = tts ?: TtsReader(this) { if (screen == Screen.NowPlaying) updateNowPlaying() }.also { tts = it }
-        mode = Mode.TTS
-        note = ""
-        r.load(bookIndex, chapter)
-        r.play()
-        goTo(Screen.NowPlaying)
-    }
-
     /** Spoken feedback for TalkBack users (silent when TalkBack is off). */
     private fun say(text: String) {
         window?.decorView?.announceForAccessibility(text)
+    }
+
+    companion object {
+        private const val BIBLE_CHAPTER_BYTES = 1_250_000L
     }
 }

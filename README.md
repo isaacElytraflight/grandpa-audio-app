@@ -3,7 +3,7 @@
 A simple, large-button Android app for listening to the **American Standard Version (ASV) Bible**
 and five books by **Ellen G. White**, made for a listener with limited vision.
 
-**Current release:** [v1.0.0](https://github.com/isaacElytraflight/grandpa-audio-app/releases/tag/v1.0.0)
+**Current release:** [v1.1.0](https://github.com/isaacElytraflight/grandpa-audio-app/releases/tag/v1.1.0)
 on [github.com/isaacElytraflight/grandpa-audio-app](https://github.com/isaacElytraflight/grandpa-audio-app).
 For the family tablet, install it with [Obtainium](OBTAINIUM.md) so later versions update themselves.
 Release signing is documented in [SIGNING.md](SIGNING.md).
@@ -20,10 +20,14 @@ Release signing is documented in [SIGNING.md](SIGNING.md).
 - Keeps playing with the screen off (Media3 `MediaSessionService` foreground service),
   shows lock-screen / notification controls, and works with headset and Bluetooth buttons.
   Pauses automatically when headphones are unplugged.
+- **Bible: exactly one chapter per item.** Pick a book, then a chapter number, and it plays that chapter.
+  Next / Previous go chapter by chapter, straight on into the next book.
+  Chapters are read by the natural-sounding open-source **Kokoro** voice (pre-made MP3s, see
+  [tools/tts/README.md](tools/tts/README.md)). If a chapter's file isn't online yet, or the tablet is offline
+  and the chapter isn't downloaded, the app reads it with the **tablet's own text-to-speech voice**
+  (from the bundled public-domain text), so every chapter always plays.
 - Streams over the internet, or plays a saved copy: **Download** buttons per Bible book, whole Bible,
   per Ellen White book, and **Download everything**. Files go to app-specific storage; no storage permission.
-- Optional **"Bible – read by phone voice"**: the phone's built-in text-to-speech reads the
-  public-domain ASV text (bundled, works offline).
 - No accounts, no analytics, no ads. Permissions: `INTERNET`, `FOREGROUND_SERVICE`,
   `FOREGROUND_SERVICE_MEDIA_PLAYBACK`, `WAKE_LOCK` (keeps Wi‑Fi awake while streaming with the screen off),
   plus `ACCESS_NETWORK_STATE`, which the Media3 player library adds itself. No runtime permission prompts.
@@ -32,35 +36,34 @@ Release signing is documented in [SIGNING.md](SIGNING.md).
 
 | What | Source | Status |
 |---|---|---|
-| ASV Bible audio, read by Ron Altman (129 MP3s, ~104 h) | LibriVox, Internet Archive item [`bible_asv_complete_2112_librivox`](https://archive.org/details/bible_asv_complete_2112_librivox) | LibriVox recordings are dedicated to the public domain; the ASV (1901) text is public domain |
+| ASV Bible audio, 1,189 chapter MP3s | Generated with Kokoro-82M (Apache-2.0, voice `af_heart`) from the ASV text; hosted on this repo's `bible-audio-ot-v1` / `bible-audio-nt-v1` pre-releases | ASV (1901) text is public domain; Kokoro's license puts no restriction on the audio it produces |
 | Steps to Christ (13 ch.) | [`steps_to_christ_1001_librivox`](https://archive.org/details/steps_to_christ_1001_librivox) | Public domain (LibriVox) |
 | The Desire of Ages (87 ch.) | [`desireofages_1812_librivox`](https://archive.org/details/desireofages_1812_librivox) | Public Domain Mark 1.0 |
 | The Great Controversy (45 parts) | [`greatcontroversy_1510_librivox`](https://archive.org/details/greatcontroversy_1510_librivox) | Public domain (LibriVox) |
 | Christ's Object Lessons (32 parts) | [`christsobjectlessons_1803_librivox`](https://archive.org/details/christsobjectlessons_1803_librivox) | Public domain (LibriVox) |
 | Education (35 ch.) | [`education_1502_librivox`](https://archive.org/details/education_1502_librivox) | Public Domain Mark 1.0 |
-| ASV text for text-to-speech | [eBible.org eng-asv](https://ebible.org/eng-asv/) (`eng-asv_readaloud.zip`) | Public domain ("Copy freely") |
+| ASV text (Kokoro input and on-tablet voice fallback) | [eBible.org eng-asv](https://ebible.org/eng-asv/) (`eng-asv_readaloud.zip`) | Public domain ("Copy freely") |
 
-The app streams the **64 kbps** MP3 variants from `https://archive.org/download/<item>/<file>`.
-No audio is bundled in the APK (the APK is ~9 MB, mostly the ASV text for text-to-speech).
+Ellen White chapters stream as the **64 kbps** MP3 variants from `https://archive.org/download/<item>/<file>`.
+No audio is bundled in the APK (it's ~7 MB, mostly the ASV text for the fallback voice).
 
-### How the ASV index was built (the 129 files are multi-chapter)
+Version 1.0.0 used the LibriVox ASV recording (129 files, several chapters each). 1.1.0 removes it: it
+deletes any downloaded copy of it from the tablet, and moves a saved place in it to the first chapter of
+that old file.
 
-The ASV recording is 129 files, each covering several chapters (file 1 = Genesis 1–14).
-`tools/build_index.py` reads the real Internet Archive metadata
-(`https://archive.org/metadata/bible_asv_complete_2112_librivox`, saved in `tools/meta/`) and parses each
-file's title, e.g. `001 - Genesis 1-14`, `044 - Ezra` (whole book), `082 - Obadiah 1`.
-It then checks the result against the standard 66-book / 1,189-chapter list and **fails** if any chapter
-is missing, duplicated, or out of order. The same script reads the chapter lists of the Ellen White
-items. Output: `app/src/main/assets/library.json` (with file sizes and durations).
-`tools/build_asv_text.py` repacks the eBible.org text into `app/src/main/assets/asv_text.zip`.
+### Not included: *The Story of Redemption*
 
-To regenerate: `python3 tools/build_index.py --fetch && python3 tools/build_asv_text.py`.
+*The Story of Redemption* (1947) is a compilation the Ellen G. White Estate still publishes with a copyright
+notice and a personal-use-only license, and there's no LibriVox or other public-domain recording of it. Its
+source books (*Spiritual Gifts*, *Spirit of Prophecy* vols. 1–4, *Early Writings*) are 19th-century and
+public domain. Because this repo and its releases are public, the compilation isn't added here.
 
-When a Bible chapter is chosen, the app plays the file that contains it and says/shows, for example,
-"You picked chapter 3. This recording starts at chapter 1 and goes to chapter 14."
-(It does not seek inside the file to the exact chapter, since the files have no chapter markers.)
-Next / Previous move between files; the whole Bible is one continuous playlist, so it keeps going
-into the next book on its own.
+### Index
+
+`tools/build_index.py` writes `app/src/main/assets/library.json`: the 66 books and their chapter counts
+(1,189 chapters), the two Bible audio base URLs, and the Ellen White chapter lists from Internet Archive
+metadata (saved in `tools/meta/`). `tools/build_asv_text.py` repacks the eBible.org text into
+`app/src/main/assets/asv_text.zip`. To regenerate: `python3 tools/build_index.py --fetch && python3 tools/build_asv_text.py`.
 
 ## Build
 
@@ -88,39 +91,40 @@ Uninstall any older debug/test copy first; it cannot be updated by the signed re
 1. On the tablet: *Settings → About tablet*, tap **Build number** 7 times to enable Developer options.
 2. *Settings → System → Developer options* → turn on **USB debugging**.
 3. Plug the tablet into the computer and tap **Allow** on the tablet.
-4. Run `adb install -r app/build/outputs/apk/debug/app-debug.apk`
-   (or `adb install -r grandpa-audio.apk`). `adb` is in the Android SDK `platform-tools`.
+4. Run `adb install -r grandpa-audio-v1.1.0.apk` (from the GitHub release). `adb` is in the Android SDK `platform-tools`.
 
 **Option B – copy the APK:**
-1. Copy `grandpa-audio.apk` to the tablet (USB file transfer, Google Drive, or email it to yourself).
+1. Copy `grandpa-audio-v1.1.0.apk` (from the GitHub release) to the tablet (USB file transfer, Google Drive, or email it to yourself).
 2. Open it with the tablet's *Files* app. When asked, allow **Install unknown apps** for that app.
 3. Tap **Install**.
 
-**First-time setup tips:** open the app on Wi‑Fi, press **Choose → Download everything** (about 4.7 GB;
-the Bible is ~2.8 GB, the five Ellen White books ~2 GB) or download just the books he listens to. Consider *Settings → Accessibility* to set a
+**First-time setup tips:** open the app on Wi‑Fi, press **Choose → Download everything** (about 3.4 GB;
+the Bible is ~1.5 GB, the five Ellen White books ~2 GB) or download just the books he listens to. Consider *Settings → Accessibility* to set a
 larger display size, and turn off battery optimization for the app if playback stops on its own.
 
 ## Project layout
 
 ```
 app/src/main/java/app/grandpaaudio/
-  MainActivity.kt     screens (Now Playing + big-button grids), downloads UI, TTS mode
+  MainActivity.kt     screens (Now Playing + big-button grids), downloads UI
   PlaybackService.kt  Media3 ExoPlayer + MediaSessionService; saves position; headset resume
-  Library.kt          index model, chapter→file lookup, labels, next/previous (pure Kotlin, unit-tested)
+  Library.kt          index model, chapter lookup, labels, text chunking (pure Kotlin, unit-tested)
+  ChapterSource.kt    Bible chapter source: offline file → Kokoro MP3 online → tablet's own voice
+  Wav.kt              joins the tablet voice's WAV pieces (unit-tested)
   Data.kt             asset loading, offline storage + DownloadManager, saved positions, MediaItems
-  TtsReader.kt        text-to-speech fallback
   GridAdapter.kt      big-button grid
 app/src/main/assets/  library.json (index), asv_text.zip (ASV text for TTS)
 app/src/test/         LibraryTest.kt
 tools/                build_index.py, build_asv_text.py, meta/ (saved archive.org metadata)
+tools/tts/            Kokoro generation + upload scripts for the Bible audio
 ```
 
 ## Known limits
 
-- Debug build only (signed with the debug key). For the Play Store you'd need a release signing key.
-- Picking a Bible chapter starts at the beginning of the multi-chapter file that contains it.
-- The text-to-speech mode runs in the app screen, not the background service; it works best with the
-  app open and doesn't use headset buttons.
+- When the tablet's own voice reads a chapter, it first prepares the whole chapter (a few seconds,
+  longer for very long chapters such as Psalm 119), so "Loading…" shows briefly.
+- If the internet drops in the middle of a streamed chapter, that chapter stops with an error; pressing
+  Play again resumes when the connection is back (or download the book for offline).
 - Downloads use Android's DownloadManager; progress shows in the notification shade. There is no
   "delete downloads" button yet (use *Settings → Apps → Grandpa Audio → Storage → Clear storage*,
   which also resets saved positions).

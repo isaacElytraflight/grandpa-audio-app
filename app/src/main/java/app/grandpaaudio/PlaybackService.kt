@@ -10,7 +10,10 @@ import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
+import androidx.media3.datasource.DefaultDataSource
+import androidx.media3.datasource.DefaultHttpDataSource
 import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
 import androidx.media3.session.MediaSession
 import androidx.media3.session.MediaSessionService
 import com.google.common.util.concurrent.Futures
@@ -23,6 +26,7 @@ import com.google.common.util.concurrent.ListenableFuture
 class PlaybackService : MediaSessionService() {
     private var session: MediaSession? = null
     private lateinit var positions: PositionStore
+    private lateinit var deviceTts: DeviceTts
     private val handler = Handler(Looper.getMainLooper())
     private val periodicSave = object : Runnable {
         override fun run() {
@@ -35,7 +39,14 @@ class PlaybackService : MediaSessionService() {
     override fun onCreate() {
         super.onCreate()
         positions = PositionStore(this)
+        deviceTts = DeviceTts(this)
+        val http = DefaultHttpDataSource.Factory()
+            .setUserAgent("GrandpaAudio/1.1 (Android)")
+            .setAllowCrossProtocolRedirects(true)
+            .setConnectTimeoutMs(10_000)
+        val sources = ChapterDataSource.Factory(this, DefaultDataSource.Factory(this, http), deviceTts)
         val player = ExoPlayer.Builder(this)
+            .setMediaSourceFactory(DefaultMediaSourceFactory(sources))
             .setAudioAttributes(
                 AudioAttributes.Builder()
                     .setUsage(C.USAGE_MEDIA)
@@ -86,12 +97,9 @@ class PlaybackService : MediaSessionService() {
             controller: MediaSession.ControllerInfo
         ): ListenableFuture<MediaSession.MediaItemsWithStartPosition> {
             val lib = LibraryRepo.get(this@PlaybackService)
-            val work = positions.lastWork()?.let { lib.work(it) } ?: lib.bible
-            val idx = positions.index(work.id).coerceIn(0, work.tracks.size - 1)
+            val (work, idx, pos) = positions.resumeTarget(lib)
             return Futures.immediateFuture(
-                MediaSession.MediaItemsWithStartPosition(
-                    Playlists.items(this@PlaybackService, lib, work), idx, positions.position(work.id)
-                )
+                MediaSession.MediaItemsWithStartPosition(Playlists.items(this@PlaybackService, lib, work), idx, pos)
             )
         }
     }
@@ -112,6 +120,7 @@ class PlaybackService : MediaSessionService() {
             release()
         }
         session = null
+        deviceTts.shutdown()
         super.onDestroy()
     }
 }

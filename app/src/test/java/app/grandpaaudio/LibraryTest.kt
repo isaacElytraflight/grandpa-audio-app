@@ -1,11 +1,15 @@
 package app.grandpaaudio
 
+import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.BeforeClass
 import org.junit.Test
+import java.io.ByteArrayOutputStream
 import java.io.File
+import java.nio.ByteBuffer
+import java.nio.ByteOrder
 
 /** Tests run against the real bundled index (app/src/main/assets/library.json). */
 class LibraryTest {
@@ -22,47 +26,55 @@ class LibraryTest {
 
     private fun book(name: String) = lib.books.first { it.name == name }.index
 
-    @Test fun has66BooksAnd1189Chapters() {
+    @Test fun bibleIsOneItemPerChapter() {
         assertEquals(66, lib.books.size)
-        assertEquals(1189, lib.books.sumOf { it.chapters })
-        assertEquals(129, lib.bible.tracks.size)
-    }
-
-    @Test fun everyBibleChapterMapsToExactlyOneFile() {
-        for (b in lib.books) for (ch in 1..b.chapters) {
-            val hits = lib.ranges.count { it.contains(b.index, ch) }
-            assertEquals("${b.name} $ch", 1, hits)
+        assertEquals(1189, lib.bible.tracks.size)
+        assertEquals(lib.books.sumOf { it.chapters }, lib.bible.tracks.size)
+        lib.bible.tracks.forEachIndexed { i, t ->
+            assertEquals(i, t.index)
+            assertEquals(i, lib.trackForChapter(t.bookIndex, t.chapter))
         }
+        assertTrue(lib.bible.tracks.none { "librivox" in it.remoteUrl || "archive.org" in it.remoteUrl })
     }
 
-    @Test fun rangesAreInOrderAndContiguous() {
-        var prev: AsvRange? = null
-        for (r in lib.ranges) {
-            val p = prev
-            if (p == null) { assertEquals(0, r.bookIndex); assertEquals(1, r.start) }
-            else if (p.bookIndex == r.bookIndex) assertEquals(p.end + 1, r.start)
-            else { assertEquals(p.bookIndex + 1, r.bookIndex); assertEquals(lib.books[p.bookIndex].chapters, p.end); assertEquals(1, r.start) }
-            prev = r
-        }
-        assertEquals(22, prev!!.end)
-    }
-
-    @Test fun knownFileMappingsMatchArchiveTitles() {
-        // From archive.org titles: "001 - Genesis 1-14", "044 - Ezra", "099 - John 1-8", "100 - John 9-18"
-        assertEquals("bible_001_asv_64kb.mp3", lib.bible.tracks[lib.trackForChapter(book("Genesis"), 3)].file)
-        assertEquals("bible_002_asv_64kb.mp3", lib.bible.tracks[lib.trackForChapter(book("Genesis"), 15)].file)
-        assertEquals("bible_044_asv_64kb.mp3", lib.bible.tracks[lib.trackForChapter(book("Ezra"), 10)].file)
-        assertEquals("bible_099_asv_64kb.mp3", lib.bible.tracks[lib.trackForChapter(book("John"), 3)].file)
-        assertEquals("bible_100_asv_64kb.mp3", lib.bible.tracks[lib.trackForChapter(book("John"), 9)].file)
-        assertEquals("bible_056_asv_64kb.mp3", lib.bible.tracks[lib.trackForChapter(book("Psalms"), 150)].file)
-        assertEquals("bible_129_asv_64kb.mp3", lib.bible.tracks[lib.trackForChapter(book("Revelation"), 22)].file)
+    @Test fun chapterLookupAndUrls() {
+        val j3 = lib.bible.tracks[lib.trackForChapter(book("John"), 3)]
+        assertEquals("John 3", j3.title)
+        assertEquals("John, chapter 3", j3.spoken)
+        assertEquals("asv://42/3", j3.playUri)
+        assertEquals("https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/bible-audio-nt-v1/asv-43-003.mp3", j3.remoteUrl)
+        assertEquals("asv-kokoro/asv-43-003.mp3", j3.localPath)
+        val g1 = lib.bible.tracks[0]
+        assertEquals("https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/bible-audio-ot-v1/asv-01-001.mp3", g1.remoteUrl)
+        assertEquals("Obadiah", lib.bible.tracks[lib.trackForChapter(book("Obadiah"), 1)].title)
         assertEquals(-1, lib.trackForChapter(book("Jude"), 2))
+        assertEquals(-1, lib.trackForChapter(book("Genesis"), 0))
+        assertEquals(1188, lib.trackForChapter(book("Revelation"), 22))
+        assertEquals(150, lib.tracksForBook(book("Psalms")).size)
+    }
+
+    @Test fun nextAndPreviousCrossBooksChapterByChapter() {
+        val gen50 = lib.trackForChapter(book("Genesis"), 50)
+        val next = lib.bible.tracks[Nav.next(gen50, lib.bible.tracks.size)!!]
+        assertEquals("Exodus 1", next.title)
+        val mal4 = lib.trackForChapter(book("Malachi"), 4)
+        assertEquals("Matthew 1", lib.bible.tracks[mal4 + 1].title)
+        assertEquals("Malachi 4", lib.bible.tracks[Nav.previous(mal4 + 1)!!].title)
+        assertNull(Nav.next(1188, 1189))
+        assertNull(Nav.previous(0))
+    }
+
+    @Test fun legacyLibriVoxPositionsMapToFirstChapter() {
+        // v1.0.0 file 1 = Genesis 15-25, file 44 = Ezra (whole book), file 99 = John 9-18
+        assertEquals("Genesis 1", lib.bible.tracks[lib.legacyAsvToChapterIndex(0)].title)
+        assertEquals("Genesis 15", lib.bible.tracks[lib.legacyAsvToChapterIndex(1)].title)
+        assertEquals("Ezra 1", lib.bible.tracks[lib.legacyAsvToChapterIndex(43)].title)
+        assertEquals("John 9", lib.bible.tracks[lib.legacyAsvToChapterIndex(99)].title)
+        assertEquals("Revelation 15", lib.bible.tracks[lib.legacyAsvToChapterIndex(128)].title)
+        assertEquals(-1, lib.legacyAsvToChapterIndex(129))
     }
 
     @Test fun labels() {
-        assertEquals("Genesis 1–14", lib.bible.tracks[0].title)
-        assertEquals("Genesis, chapters 1 to 14", lib.bible.tracks[0].spoken)
-        assertEquals("Obadiah", lib.bible.tracks[81].title)
         assertEquals("1:08:04", Labels.duration(4084))
         assertEquals("5:07", Labels.duration(307))
         assertEquals("1 hour 8 minutes", Labels.spokenDuration(4084))
@@ -77,27 +89,19 @@ class LibraryTest {
         assertEquals(35, counts["education"])
         val stc = lib.work("steps_to_christ")!!
         assertEquals("https://archive.org/download/steps_to_christ_1001_librivox/stepstochrist_01_white_64kb.mp3", stc.tracks[0].remoteUrl)
+        // same offline path as v1.0.0, so earlier downloads are kept
+        assertEquals("steps_to_christ_1001_librivox/stepstochrist_01_white_64kb.mp3", stc.tracks[0].localPath)
+        assertNull(stc.tracks[0].playUri)
         assertEquals("Preface", lib.work("christs_object_lessons")!!.tracks[0].title)
-        assertTrue(lib.works.all { w -> w.tracks.all { it.file.endsWith("_64kb.mp3") && it.size > 0 } })
+        assertTrue(lib.egw.all { w -> w.tracks.all { it.remoteUrl.endsWith("_64kb.mp3") && it.size > 0 } })
     }
 
     @Test fun mediaIdRoundTrip() {
         for (w in lib.works) for (t in w.tracks) assertEquals(t, lib.track(t.mediaId))
         assertNull(lib.track("nope:1"))
-        assertNull(lib.track("asv:999"))
+        assertNull(lib.track("bible:1189"))
+        assertNull(lib.track("asv:3")) // old v1.0.0 work id is gone
         assertNull(lib.track(null))
-    }
-
-    @Test fun navigation() {
-        assertEquals(1, Nav.next(0, 129))
-        assertNull(Nav.next(128, 129))
-        assertNull(Nav.previous(0))
-        assertEquals(4, Nav.previous(5))
-        val gen = book("Genesis"); val exo = book("Exodus"); val rev = book("Revelation")
-        assertEquals(exo to 1, Nav.nextChapter(lib.books, gen, 50))
-        assertEquals(gen to 50, Nav.previousChapter(lib.books, exo, 1))
-        assertNull(Nav.nextChapter(lib.books, rev, 22))
-        assertNull(Nav.previousChapter(lib.books, gen, 1))
     }
 
     @Test fun ttsTextCoversEveryChapter() {
@@ -105,5 +109,43 @@ class LibraryTest {
         java.util.zip.ZipFile(f).use { z ->
             for (b in lib.books) for (ch in 1..b.chapters) assertTrue("${b.name} $ch", z.getEntry("${b.index}_$ch.txt") != null)
         }
+    }
+
+    @Test fun textChunksRespectLimitAndKeepAllWords() {
+        val lines = listOf("John.", "Chapter 3.", "a".repeat(30), "word ".repeat(40).trim(), "", "end.")
+        val chunks = TextChunks.split(lines, 50)
+        assertTrue(chunks.all { it.length <= 50 })
+        val words = { s: String -> s.split(Regex("\\s+")).filter { it.isNotEmpty() } }
+        assertEquals(lines.flatMap(words), chunks.flatMap(words))
+        assertEquals(listOf("one"), TextChunks.split(listOf("one"), 3000))
+    }
+
+    private fun wav(samples: ShortArray, rate: Int = 22050): ByteArray {
+        val data = ByteBuffer.allocate(samples.size * 2).order(ByteOrder.LITTLE_ENDIAN).apply { samples.forEach { putShort(it) } }.array()
+        val out = ByteArrayOutputStream()
+        fun i32(v: Int) = out.write(ByteBuffer.allocate(4).order(ByteOrder.LITTLE_ENDIAN).putInt(v).array())
+        fun i16(v: Int) = out.write(ByteBuffer.allocate(2).order(ByteOrder.LITTLE_ENDIAN).putShort(v.toShort()).array())
+        out.write("RIFF".toByteArray()); i32(36 + data.size); out.write("WAVE".toByteArray())
+        out.write("fmt ".toByteArray()); i32(16); i16(1); i16(1); i32(rate); i32(rate * 2); i16(2); i16(16)
+        out.write("LIST".toByteArray()); i32(4); out.write("INFO".toByteArray()) // extra chunk some engines add
+        out.write("data".toByteArray()); i32(data.size); out.write(data)
+        return out.toByteArray()
+    }
+
+    @Test fun wavJoinConcatenatesPcm() {
+        val joined = Wav.join(listOf(wav(shortArrayOf(1, 2, 3)), wav(shortArrayOf(4, 5))))
+        val p = Wav.parse(joined)
+        val expect = ByteBuffer.allocate(10).order(ByteOrder.LITTLE_ENDIAN).apply { shortArrayOf(1, 2, 3, 4, 5).forEach { putShort(it) } }.array()
+        assertArrayEquals(expect, p.data)
+        assertEquals(16, p.fmt.size)
+        assertEquals(joined.size - 8, ByteBuffer.wrap(joined, 4, 4).order(ByteOrder.LITTLE_ENDIAN).int)
+    }
+
+    @Test fun wavParseToleratesZeroDataLength() {
+        val w = wav(shortArrayOf(7, 8))
+        // zero out the data length like a streaming writer might
+        val idx = String(w, Charsets.ISO_8859_1).indexOf("data") + 4
+        for (i in 0 until 4) w[idx + i] = 0
+        assertEquals(4, Wav.parse(w).data.size)
     }
 }

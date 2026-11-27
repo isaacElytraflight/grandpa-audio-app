@@ -27,6 +27,15 @@
             </intent-filter>
         </activity>
 
+        <!-- Renames finished Bible downloads into place -->
+        <receiver
+            android:name=".DownloadReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.DOWNLOAD_COMPLETE" />
+            </intent-filter>
+        </receiver>
+
         <service
             android:name=".PlaybackService"
             android:exported="true"

@@ -2,10 +2,11 @@
  "generatedFrom": "https://archive.org/metadata/<id> (Internet Archive)",
  "baseUrl": "https://archive.org/download/",
  "bible": {
-  "id": "asv",
+  "id": "bible",
   "title": "Bible (ASV)",
-  "iaId": "bible_asv_complete_2112_librivox",
-  "credit": "Holy Bible, American Standard Version (1901). Read by Ron Altman for LibriVox. Public domain.",
+  "credit": "American Standard Version (1901), public domain. Read by the Kokoro open-source voice.",
+  "otBaseUrl": "https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/bible-audio-ot-v1/",
+  "ntBaseUrl": "https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/bible-audio-nt-v1/",
   "books": [
    {
     "name": "Genesis",
@@ -272,1039 +273,523 @@
     "chapters": 22
    }
   ],
-  "tracks": [
-   {
-    "file": "bible_001_asv_64kb.mp3",
-    "book": "Genesis",
-    "start": 1,
-    "end": 14,
-    "seconds": 4085,
-    "size": 32712707
-   },
-   {
-    "file": "bible_002_asv_64kb.mp3",
-    "book": "Genesis",
-    "start": 15,
-    "end": 25,
-    "seconds": 3785,
-    "size": 30311433
-   },
-   {
-    "file": "bible_003_asv_64kb.mp3",
-    "book": "Genesis",
-    "start": 26,
-    "end": 35,
-    "seconds": 3936,
-    "size": 31521588
-   },
-   {
-    "file": "bible_004_asv_64kb.mp3",
-    "book": "Genesis",
-    "start": 36,
-    "end": 44,
-    "seconds": 3609,
-    "size": 28898782
-   },
-   {
-    "file": "bible_005_asv_64kb.mp3",
-    "book": "Genesis",
-    "start": 45,
-    "end": 50,
-    "seconds": 2186,
-    "size": 17508256
-   },
-   {
-    "file": "bible_006_asv_64kb.mp3",
-    "book": "Exodus",
-    "start": 1,
-    "end": 11,
-    "seconds": 3738,
-    "size": 29935100
-   },
-   {
-    "file": "bible_007_asv_64kb.mp3",
-    "book": "Exodus",
-    "start": 12,
-    "end": 22,
-    "seconds": 4124,
-    "size": 33022725
-   },
-   {
-    "file": "bible_008_asv_64kb.mp3",
-    "book": "Exodus",
-    "start": 23,
-    "end": 32,
-    "seconds": 4157,
-    "size": 33291114
-   },
-   {
-    "file": "bible_009_asv_64kb.mp3",
-    "book": "Exodus",
-    "start": 33,
-    "end": 40,
-    "seconds": 3319,
-    "size": 26580553
-   },
-   {
-    "file": "bible_010_asv_64kb.mp3",
-    "book": "Leviticus",
-    "start": 1,
-    "end": 11,
-    "seconds": 3968,
-    "size": 31774918
-   },
-   {
-    "file": "bible_011_asv_64kb.mp3",
-    "book": "Leviticus",
-    "start": 12,
-    "end": 20,
-    "seconds": 4058,
-    "size": 32499757
-   },
-   {
-    "file": "bible_012_asv_64kb.mp3",
-    "book": "Leviticus",
-    "start": 21,
-    "end": 27,
-    "seconds": 3301,
-    "size": 26435800
-   },
-   {
-    "file": "bible_013_asv_64kb.mp3",
-    "book": "Numbers",
-    "start": 1,
-    "end": 7,
-    "seconds": 3978,
-    "size": 31859009
-   },
-   {
-    "file": "bible_014_asv_64kb.mp3",
-    "book": "Numbers",
-    "start": 8,
-    "end": 16,
-    "seconds": 3753,
-    "size": 30056850
-   },
-   {
-    "file": "bible_015_asv_64kb.mp3",
-    "book": "Numbers",
-    "start": 17,
-    "end": 26,
-    "seconds": 3948,
-    "size": 31617607
-   },
-   {
-    "file": "bible_016_asv_64kb.mp3",
-    "book": "Numbers",
-    "start": 27,
-    "end": 36,
-    "seconds": 3809,
-    "size": 30505980
-   },
-   {
-    "file": "bible_017_asv_64kb.mp3",
-    "book": "Deuteronomy",
-    "start": 1,
-    "end": 9,
-    "seconds": 4058,
-    "size": 32497039
-   },
-   {
-    "file": "bible_018_asv_64kb.mp3",
-    "book": "Deuteronomy",
-    "start": 10,
-    "end": 21,
-    "seconds": 4054,
-    "size": 32468172
-   },
-   {
-    "file": "bible_019_asv_64kb.mp3",
-    "book": "Deuteronomy",
-    "start": 22,
-    "end": 30,
-    "seconds": 3487,
-    "size": 27928779
-   },
-   {
-    "file": "bible_020_asv_64kb.mp3",
-    "book": "Deuteronomy",
-    "start": 31,
-    "end": 34,
-    "seconds": 1567,
-    "size": 12549236
-   },
-   {
-    "file": "bible_021_asv_64kb.mp3",
-    "book": "Joshua",
-    "start": 1,
-    "end": 12,
-    "seconds": 4289,
-    "size": 34348981
-   },
-   {
-    "file": "bible_022_asv_64kb.mp3",
-    "book": "Joshua",
-    "start": 13,
-    "end": 24,
-    "seconds": 4320,
-    "size": 34595405
-   },
-   {
-    "file": "bible_023_asv_64kb.mp3",
-    "book": "Judges",
-    "start": 1,
-    "end": 10,
-    "seconds": 4115,
-    "size": 32954948
-   },
-   {
-    "file": "bible_024_asv_64kb.mp3",
-    "book": "Judges",
-    "start": 11,
-    "end": 21,
-    "seconds": 4098,
-    "size": 32819813
-   },
-   {
-    "file": "bible_025_asv_64kb.mp3",
-    "book": "Ruth",
-    "start": 1,
-    "end": 4,
-    "seconds": 1131,
-    "size": 9059962
-   },
-   {
-    "file": "bible_026_asv_64kb.mp3",
-    "book": "1 Samuel",
-    "start": 1,
-    "end": 12,
-    "seconds": 3843,
-    "size": 30777506
-   },
-   {
-    "file": "bible_027_asv_64kb.mp3",
-    "book": "1 Samuel",
-    "start": 13,
-    "end": 21,
-    "seconds": 4002,
-    "size": 32050838
-   },
-   {
-    "file": "bible_028_asv_64kb.mp3",
-    "book": "1 Samuel",
-    "start": 22,
-    "end": 31,
-    "seconds": 3354,
-    "size": 26863798
-   },
-   {
-    "file": "bible_029_asv_64kb.mp3",
-    "book": "2 Samuel",
-    "start": 1,
-    "end": 12,
-    "seconds": 3962,
-    "size": 31732452
-   },
-   {
-    "file": "bible_030_asv_64kb.mp3",
-    "book": "2 Samuel",
-    "start": 13,
-    "end": 20,
-    "seconds": 3801,
-    "size": 30436320
-   },
-   {
-    "file": "bible_031_asv_64kb.mp3",
-    "book": "2 Samuel",
-    "start": 21,
-    "end": 24,
-    "seconds": 1630,
-    "size": 13053168
-   },
-   {
-    "file": "bible_032_asv_64kb.mp3",
-    "book": "1 Kings",
-    "start": 1,
-    "end": 7,
-    "seconds": 3450,
-    "size": 27628797
-   },
-   {
-    "file": "bible_033_asv_64kb.mp3",
-    "book": "1 Kings",
-    "start": 8,
-    "end": 15,
-    "seconds": 4227,
-    "size": 33852995
-   },
-   {
-    "file": "bible_034_asv_64kb.mp3",
-    "book": "1 Kings",
-    "start": 16,
-    "end": 22,
-    "seconds": 3465,
-    "size": 27748874
-   },
-   {
-    "file": "bible_035_asv_64kb.mp3",
-    "book": "2 Kings",
-    "start": 1,
-    "end": 9,
-    "seconds": 3738,
-    "size": 29931755
-   },
-   {
-    "file": "bible_036_asv_64kb.mp3",
-    "book": "2 Kings",
-    "start": 10,
-    "end": 18,
-    "seconds": 3781,
-    "size": 30279638
-   },
-   {
-    "file": "bible_037_asv_64kb.mp3",
-    "book": "2 Kings",
-    "start": 19,
-    "end": 25,
-    "seconds": 2820,
-    "size": 22584635
-   },
-   {
-    "file": "bible_038_asv_64kb.mp3",
-    "book": "1 Chronicles",
-    "start": 1,
-    "end": 10,
-    "seconds": 4135,
-    "size": 33114356
-   },
-   {
-    "file": "bible_039_asv_64kb.mp3",
-    "book": "1 Chronicles",
-    "start": 11,
-    "end": 22,
-    "seconds": 3872,
-    "size": 31009082
-   },
-   {
-    "file": "bible_040_asv_64kb.mp3",
-    "book": "1 Chronicles",
-    "start": 23,
-    "end": 29,
-    "seconds": 2590,
-    "size": 20743989
-   },
-   {
-    "file": "bible_041_asv_64kb.mp3",
-    "book": "2 Chronicles",
-    "start": 1,
-    "end": 14,
-    "seconds": 4150,
-    "size": 33231920
-   },
-   {
-    "file": "bible_042_asv_64kb.mp3",
-    "book": "2 Chronicles",
-    "start": 15,
-    "end": 26,
-    "seconds": 4054,
-    "size": 32467127
-   },
-   {
-    "file": "bible_043_asv_64kb.mp3",
-    "book": "2 Chronicles",
-    "start": 27,
-    "end": 36,
-    "seconds": 4082,
-    "size": 32690959
-   },
-   {
-    "file": "bible_044_asv_64kb.mp3",
-    "book": "Ezra",
-    "start": 1,
-    "end": 10,
-    "seconds": 3631,
-    "size": 29080560
-   },
-   {
-    "file": "bible_045_asv_64kb.mp3",
-    "book": "Nehemiah",
-    "start": 1,
-    "end": 10,
-    "seconds": 3687,
-    "size": 29526768
-   },
-   {
-    "file": "bible_046_asv_64kb.mp3",
-    "book": "Nehemiah",
-    "start": 11,
-    "end": 13,
-    "seconds": 1349,
-    "size": 10804810
-   },
-   {
-    "file": "bible_047_asv_64kb.mp3",
-    "book": "Esther",
-    "start": 1,
-    "end": 10,
-    "seconds": 2652,
-    "size": 21239552
-   },
-   {
-    "file": "bible_048_asv_64kb.mp3",
-    "book": "Job",
-    "start": 1,
-    "end": 20,
-    "seconds": 4088,
-    "size": 32739899
-   },
-   {
-    "file": "bible_049_asv_64kb.mp3",
-    "book": "Job",
-    "start": 21,
-    "end": 32,
-    "seconds": 2325,
-    "size": 18622600
-   },
-   {
-    "file": "bible_050_asv_64kb.mp3",
-    "book": "Job",
-    "start": 33,
-    "end": 42,
-    "seconds": 2329,
-    "size": 18652933
-   },
-   {
-    "file": "bible_051_asv_64kb.mp3",
-    "book": "Psalms",
-    "start": 1,
-    "end": 33,
-    "seconds": 4185,
-    "size": 33513900
-   },
-   {
-    "file": "bible_052_asv_64kb.mp3",
-    "book": "Psalms",
-    "start": 34,
-    "end": 61,
-    "seconds": 4162,
-    "size": 33331698
-   },
-   {
-    "file": "bible_053_asv_64kb.mp3",
-    "book": "Psalms",
-    "start": 62,
-    "end": 85,
-    "seconds": 4094,
-    "size": 32790109
-   },
-   {
-    "file": "bible_054_asv_64kb.mp3",
-    "book": "Psalms",
-    "start": 86,
-    "end": 110,
-    "seconds": 4295,
-    "size": 34394795
-   },
-   {
-    "file": "bible_055_asv_64kb.mp3",
-    "book": "Psalms",
-    "start": 111,
-    "end": 139,
-    "seconds": 3775,
-    "size": 30234663
-   },
-   {
-    "file": "bible_056_asv_64kb.mp3",
-    "book": "Psalms",
-    "start": 140,
-    "end": 150,
-    "seconds": 1267,
-    "size": 10144402
-   },
-   {
-    "file": "bible_057_asv_64kb.mp3",
-    "book": "Proverbs",
-    "start": 1,
-    "end": 18,
-    "seconds": 4196,
-    "size": 33599042
-   },
-   {
-    "file": "bible_058_asv_64kb.mp3",
-    "book": "Proverbs",
-    "start": 19,
-    "end": 31,
-    "seconds": 3297,
-    "size": 26402956
-   },
-   {
-    "file": "bible_059_asv_64kb.mp3",
-    "book": "Ecclesiastes",
-    "start": 1,
-    "end": 12,
-    "seconds": 2610,
-    "size": 20903182
-   },
-   {
-    "file": "bible_060_asv_64kb.mp3",
-    "book": "Song of Solomon",
-    "start": 1,
-    "end": 8,
-    "seconds": 1300,
-    "size": 10409030
-   },
-   {
-    "file": "bible_061_asv_64kb.mp3",
-    "book": "Isaiah",
-    "start": 1,
-    "end": 15,
-    "seconds": 4000,
-    "size": 32032427
-   },
-   {
-    "file": "bible_062_asv_64kb.mp3",
-    "book": "Isaiah",
-    "start": 16,
-    "end": 32,
-    "seconds": 4222,
-    "size": 33811994
-   },
-   {
-    "file": "bible_063_asv_64kb.mp3",
-    "book": "Isaiah",
-    "start": 33,
-    "end": 45,
-    "seconds": 4108,
-    "size": 32899514
-   },
-   {
-    "file": "bible_064_asv_64kb.mp3",
-    "book": "Isaiah",
-    "start": 46,
-    "end": 61,
-    "seconds": 3915,
-    "size": 31349007
-   },
-   {
-    "file": "bible_065_asv_64kb.mp3",
-    "book": "Isaiah",
-    "start": 62,
-    "end": 66,
-    "seconds": 1379,
-    "size": 11045584
-   },
-   {
-    "file": "bible_066_asv_64kb.mp3",
-    "book": "Jeremiah",
-    "start": 1,
-    "end": 10,
-    "seconds": 3972,
-    "size": 31809642
-   },
-   {
-    "file": "bible_067_asv_64kb.mp3",
-    "book": "Jeremiah",
-    "start": 11,
-    "end": 22,
-    "seconds": 3878,
-    "size": 31057402
-   },
-   {
-    "file": "bible_068_asv_64kb.mp3",
-    "book": "Jeremiah",
-    "start": 23,
-    "end": 32,
-    "seconds": 4263,
-    "size": 34140841
-   },
-   {
-    "file": "bible_069_asv_64kb.mp3",
-    "book": "Jeremiah",
-    "start": 33,
-    "end": 44,
-    "seconds": 4205,
-    "size": 33677696
-   },
-   {
-    "file": "bible_070_asv_64kb.mp3",
-    "book": "Jeremiah",
-    "start": 45,
-    "end": 52,
-    "seconds": 3824,
-    "size": 30623335
-   },
-   {
-    "file": "bible_071_asv_64kb.mp3",
-    "book": "Lamentations",
-    "start": 1,
-    "end": 5,
-    "seconds": 1650,
-    "size": 13211527
-   },
-   {
-    "file": "bible_072_asv_64kb.mp3",
-    "book": "Ezekiel",
-    "start": 1,
-    "end": 14,
-    "seconds": 4258,
-    "size": 34095863
-   },
-   {
-    "file": "bible_073_asv_64kb.mp3",
-    "book": "Ezekiel",
-    "start": 15,
-    "end": 23,
-    "seconds": 4208,
-    "size": 33696941
-   },
-   {
-    "file": "bible_074_asv_64kb.mp3",
-    "book": "Ezekiel",
-    "start": 24,
-    "end": 35,
-    "seconds": 4281,
-    "size": 34286645
-   },
-   {
-    "file": "bible_075_asv_64kb.mp3",
-    "book": "Ezekiel",
-    "start": 36,
-    "end": 44,
-    "seconds": 3871,
-    "size": 30997991
-   },
-   {
-    "file": "bible_076_asv_64kb.mp3",
-    "book": "Ezekiel",
-    "start": 45,
-    "end": 48,
-    "seconds": 1547,
-    "size": 12387739
-   },
-   {
-    "file": "bible_077_asv_64kb.mp3",
-    "book": "Daniel",
-    "start": 1,
-    "end": 8,
-    "seconds": 3749,
-    "size": 30023379
-   },
-   {
-    "file": "bible_078_asv_64kb.mp3",
-    "book": "Daniel",
-    "start": 9,
-    "end": 12,
-    "seconds": 1711,
-    "size": 13760537
-   },
-   {
-    "file": "bible_079_asv_64kb.mp3",
-    "book": "Hosea",
-    "start": 1,
-    "end": 14,
-    "seconds": 2558,
-    "size": 20487725
-   },
-   {
-    "file": "bible_080_asv_64kb.mp3",
-    "book": "Joel",
-    "start": 1,
-    "end": 3,
-    "seconds": 951,
-    "size": 7614468
-   },
-   {
-    "file": "bible_081_asv_64kb.mp3",
-    "book": "Amos",
-    "start": 1,
-    "end": 9,
-    "seconds": 2071,
-    "size": 16583220
-   },
-   {
-    "file": "bible_082_asv_64kb.mp3",
-    "book": "Obadiah",
-    "start": 1,
-    "end": 1,
-    "seconds": 325,
-    "size": 2603357
-   },
-   {
-    "file": "bible_083_asv_64kb.mp3",
-    "book": "Jonah",
-    "start": 1,
-    "end": 4,
-    "seconds": 649,
-    "size": 5198968
-   },
-   {
-    "file": "bible_084_asv_64kb.mp3",
-    "book": "Micah",
-    "start": 1,
-    "end": 7,
-    "seconds": 1548,
-    "size": 12395683
-   },
-   {
-    "file": "bible_085_asv_64kb.mp3",
-    "book": "Nahum",
-    "start": 1,
-    "end": 3,
-    "seconds": 667,
-    "size": 5342890
-   },
-   {
-    "file": "bible_086_asv_64kb.mp3",
-    "book": "Habakkuk",
-    "start": 1,
-    "end": 3,
-    "seconds": 772,
-    "size": 6180693
-   },
-   {
-    "file": "bible_087_asv_64kb.mp3",
-    "book": "Zephaniah",
-    "start": 1,
-    "end": 3,
-    "seconds": 822,
-    "size": 6582964
-   },
-   {
-    "file": "bible_088_asv_64kb.mp3",
-    "book": "Haggai",
-    "start": 1,
-    "end": 2,
-    "seconds": 547,
-    "size": 4378531
-   },
-   {
-    "file": "bible_089_asv_64kb.mp3",
-    "book": "Zechariah",
-    "start": 1,
-    "end": 14,
-    "seconds": 3112,
-    "size": 24925248
-   },
-   {
-    "file": "bible_090_asv_64kb.mp3",
-    "book": "Malachi",
-    "start": 1,
-    "end": 4,
-    "seconds": 924,
-    "size": 7399844
-   },
-   {
-    "file": "bible_091_asv_64kb.mp3",
-    "book": "Matthew",
-    "start": 1,
-    "end": 12,
-    "seconds": 4275,
-    "size": 34237066
-   },
-   {
-    "file": "bible_092_asv_64kb.mp3",
-    "book": "Matthew",
-    "start": 13,
-    "end": 22,
-    "seconds": 3924,
-    "size": 31425363
-   },
-   {
-    "file": "bible_093_asv_64kb.mp3",
-    "book": "Matthew",
-    "start": 23,
-    "end": 28,
-    "seconds": 2938,
-    "size": 23532260
-   },
-   {
-    "file": "bible_094_asv_64kb.mp3",
-    "book": "Mark",
-    "start": 1,
-    "end": 10,
-    "seconds": 4274,
-    "size": 34226604
-   },
-   {
-    "file": "bible_095_asv_64kb.mp3",
-    "book": "Mark",
-    "start": 11,
-    "end": 16,
-    "seconds": 2601,
-    "size": 20833723
-   },
-   {
-    "file": "bible_096_asv_64kb.mp3",
-    "book": "Luke",
-    "start": 1,
-    "end": 8,
-    "seconds": 4302,
-    "size": 34451062
-   },
-   {
-    "file": "bible_097_asv_64kb.mp3",
-    "book": "Luke",
-    "start": 9,
-    "end": 17,
-    "seconds": 4190,
-    "size": 33555735
-   },
-   {
-    "file": "bible_098_asv_64kb.mp3",
-    "book": "Luke",
-    "start": 18,
-    "end": 24,
-    "seconds": 3364,
-    "size": 26941194
-   },
-   {
-    "file": "bible_099_asv_64kb.mp3",
-    "book": "John",
-    "start": 1,
-    "end": 8,
-    "seconds": 3942,
-    "size": 31568025
-   },
-   {
-    "file": "bible_100_asv_64kb.mp3",
-    "book": "John",
-    "start": 9,
-    "end": 18,
-    "seconds": 3973,
-    "size": 31820308
-   },
-   {
-    "file": "bible_101_asv_64kb.mp3",
-    "book": "John",
-    "start": 19,
-    "end": 21,
-    "seconds": 1214,
-    "size": 9727068
-   },
-   {
-    "file": "bible_102_asv_64kb.mp3",
-    "book": "Acts",
-    "start": 1,
-    "end": 10,
-    "seconds": 4233,
-    "size": 33900688
-   },
-   {
-    "file": "bible_103_asv_64kb.mp3",
-    "book": "Acts",
-    "start": 11,
-    "end": 20,
-    "seconds": 4097,
-    "size": 32806423
-   },
-   {
-    "file": "bible_104_asv_64kb.mp3",
-    "book": "Acts",
-    "start": 21,
-    "end": 28,
-    "seconds": 3256,
-    "size": 26075364
-   },
-   {
-    "file": "bible_105_asv_64kb.mp3",
-    "book": "Romans",
-    "start": 1,
-    "end": 11,
-    "seconds": 3552,
-    "size": 28448818
-   },
-   {
-    "file": "bible_106_asv_64kb.mp3",
-    "book": "Romans",
-    "start": 12,
-    "end": 16,
-    "seconds": 1332,
-    "size": 10664652
-   },
-   {
-    "file": "bible_107_asv_64kb.mp3",
-    "book": "1 Corinthians",
-    "start": 1,
-    "end": 13,
-    "seconds": 3362,
-    "size": 26921330
-   },
-   {
-    "file": "bible_108_asv_64kb.mp3",
-    "book": "1 Corinthians",
-    "start": 14,
-    "end": 16,
-    "seconds": 1193,
-    "size": 9552404
-   },
-   {
-    "file": "bible_109_asv_64kb.mp3",
-    "book": "2 Corinthians",
-    "start": 1,
-    "end": 13,
-    "seconds": 3103,
-    "size": 24848689
-   },
-   {
-    "file": "bible_110_asv_64kb.mp3",
-    "book": "Galatians",
-    "start": 1,
-    "end": 6,
-    "seconds": 1557,
-    "size": 12470788
-   },
-   {
-    "file": "bible_111_asv_64kb.mp3",
-    "book": "Ephesians",
-    "start": 1,
-    "end": 6,
-    "seconds": 1513,
-    "size": 12116004
-   },
-   {
-    "file": "bible_112_asv_64kb.mp3",
-    "book": "Philippians",
-    "start": 1,
-    "end": 4,
-    "seconds": 1107,
-    "size": 8868979
-   },
-   {
-    "file": "bible_113_asv_64kb.mp3",
-    "book": "Colossians",
-    "start": 1,
-    "end": 4,
-    "seconds": 1007,
-    "size": 8069042
-   },
-   {
-    "file": "bible_114_asv_64kb.mp3",
-    "book": "1 Thessalonians",
-    "start": 1,
-    "end": 5,
-    "seconds": 933,
-    "size": 7470767
-   },
-   {
-    "file": "bible_115_asv_64kb.mp3",
-    "book": "2 Thessalonians",
-    "start": 1,
-    "end": 3,
-    "seconds": 531,
-    "size": 4252401
-   },
-   {
-    "file": "bible_116_asv_64kb.mp3",
-    "book": "1 Timothy",
-    "start": 1,
-    "end": 6,
-    "seconds": 1237,
-    "size": 9903834
-   },
-   {
-    "file": "bible_117_asv_64kb.mp3",
-    "book": "2 Timothy",
-    "start": 1,
-    "end": 4,
-    "seconds": 881,
-    "size": 7052594
-   },
-   {
-    "file": "bible_118_asv_64kb.mp3",
-    "book": "Titus",
-    "start": 1,
-    "end": 3,
-    "seconds": 526,
-    "size": 4210763
-   },
-   {
-    "file": "bible_119_asv_64kb.mp3",
-    "book": "Philemon",
-    "start": 1,
-    "end": 1,
-    "seconds": 245,
-    "size": 1960731
-   },
-   {
-    "file": "bible_120_asv_64kb.mp3",
-    "book": "Hebrews",
-    "start": 1,
-    "end": 13,
-    "seconds": 3531,
-    "size": 28275611
-   },
-   {
-    "file": "bible_121_asv_64kb.mp3",
-    "book": "James",
-    "start": 1,
-    "end": 5,
-    "seconds": 1152,
-    "size": 9224596
-   },
-   {
-    "file": "bible_122_asv_64kb.mp3",
-    "book": "1 Peter",
-    "start": 1,
-    "end": 5,
-    "seconds": 1273,
-    "size": 10198370
-   },
-   {
-    "file": "bible_123_asv_64kb.mp3",
-    "book": "2 Peter",
-    "start": 1,
-    "end": 3,
-    "seconds": 797,
-    "size": 6385489
-   },
-   {
-    "file": "bible_124_asv_64kb.mp3",
-    "book": "1 John",
-    "start": 1,
-    "end": 5,
-    "seconds": 1209,
-    "size": 9686067
-   },
-   {
-    "file": "bible_125_asv_64kb.mp3",
-    "book": "2 John",
-    "start": 1,
-    "end": 1,
-    "seconds": 162,
-    "size": 1296137
-   },
-   {
-    "file": "bible_126_asv_64kb.mp3",
-    "book": "3 John",
-    "start": 1,
-    "end": 1,
-    "seconds": 167,
-    "size": 1340276
-   },
-   {
-    "file": "bible_127_asv_64kb.mp3",
-    "book": "Jude",
-    "start": 1,
-    "end": 1,
-    "seconds": 354,
-    "size": 2832625
-   },
-   {
-    "file": "bible_128_asv_64kb.mp3",
-    "book": "Revelation",
-    "start": 1,
-    "end": 14,
-    "seconds": 3521,
-    "size": 28196541
-   },
-   {
-    "file": "bible_129_asv_64kb.mp3",
-    "book": "Revelation",
-    "start": 15,
-    "end": 22,
-    "seconds": 2219,
-    "size": 17775186
-   }
+  "legacyAsvStarts": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    15
+   ],
+   [
+    0,
+    26
+   ],
+   [
+    0,
+    36
+   ],
+   [
+    0,
+    45
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    12
+   ],
+   [
+    1,
+    23
+   ],
+   [
+    1,
+    33
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    12
+   ],
+   [
+    2,
+    21
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    3,
+    17
+   ],
+   [
+    3,
+    27
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    10
+   ],
+   [
+    4,
+    22
+   ],
+   [
+    4,
+    31
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    13
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    6,
+    11
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    8,
+    1
+   ],
+   [
+    8,
+    13
+   ],
+   [
+    8,
+    22
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    9,
+    13
+   ],
+   [
+    9,
+    21
+   ],
+   [
+    10,
+    1
+   ],
+   [
+    10,
+    8
+   ],
+   [
+    10,
+    16
+   ],
+   [
+    11,
+    1
+   ],
+   [
+    11,
+    10
+   ],
+   [
+    11,
+    19
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    12,
+    11
+   ],
+   [
+    12,
+    23
+   ],
+   [
+    13,
+    1
+   ],
+   [
+    13,
+    15
+   ],
+   [
+    13,
+    27
+   ],
+   [
+    14,
+    1
+   ],
+   [
+    15,
+    1
+   ],
+   [
+    15,
+    11
+   ],
+   [
+    16,
+    1
+   ],
+   [
+    17,
+    1
+   ],
+   [
+    17,
+    21
+   ],
+   [
+    17,
+    33
+   ],
+   [
+    18,
+    1
+   ],
+   [
+    18,
+    34
+   ],
+   [
+    18,
+    62
+   ],
+   [
+    18,
+    86
+   ],
+   [
+    18,
+    111
+   ],
+   [
+    18,
+    140
+   ],
+   [
+    19,
+    1
+   ],
+   [
+    19,
+    19
+   ],
+   [
+    20,
+    1
+   ],
+   [
+    21,
+    1
+   ],
+   [
+    22,
+    1
+   ],
+   [
+    22,
+    16
+   ],
+   [
+    22,
+    33
+   ],
+   [
+    22,
+    46
+   ],
+   [
+    22,
+    62
+   ],
+   [
+    23,
+    1
+   ],
+   [
+    23,
+    11
+   ],
+   [
+    23,
+    23
+   ],
+   [
+    23,
+    33
+   ],
+   [
+    23,
+    45
+   ],
+   [
+    24,
+    1
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    25,
+    15
+   ],
+   [
+    25,
+    24
+   ],
+   [
+    25,
+    36
+   ],
+   [
+    25,
+    45
+   ],
+   [
+    26,
+    1
+   ],
+   [
+    26,
+    9
+   ],
+   [
+    27,
+    1
+   ],
+   [
+    28,
+    1
+   ],
+   [
+    29,
+    1
+   ],
+   [
+    30,
+    1
+   ],
+   [
+    31,
+    1
+   ],
+   [
+    32,
+    1
+   ],
+   [
+    33,
+    1
+   ],
+   [
+    34,
+    1
+   ],
+   [
+    35,
+    1
+   ],
+   [
+    36,
+    1
+   ],
+   [
+    37,
+    1
+   ],
+   [
+    38,
+    1
+   ],
+   [
+    39,
+    1
+   ],
+   [
+    39,
+    13
+   ],
+   [
+    39,
+    23
+   ],
+   [
+    40,
+    1
+   ],
+   [
+    40,
+    11
+   ],
+   [
+    41,
+    1
+   ],
+   [
+    41,
+    9
+   ],
+   [
+    41,
+    18
+   ],
+   [
+    42,
+    1
+   ],
+   [
+    42,
+    9
+   ],
+   [
+    42,
+    19
+   ],
+   [
+    43,
+    1
+   ],
+   [
+    43,
+    11
+   ],
+   [
+    43,
+    21
+   ],
+   [
+    44,
+    1
+   ],
+   [
+    44,
+    12
+   ],
+   [
+    45,
+    1
+   ],
+   [
+    45,
+    14
+   ],
+   [
+    46,
+    1
+   ],
+   [
+    47,
+    1
+   ],
+   [
+    48,
+    1
+   ],
+   [
+    49,
+    1
+   ],
+   [
+    50,
+    1
+   ],
+   [
+    51,
+    1
+   ],
+   [
+    52,
+    1
+   ],
+   [
+    53,
+    1
+   ],
+   [
+    54,
+    1
+   ],
+   [
+    55,
+    1
+   ],
+   [
+    56,
+    1
+   ],
+   [
+    57,
+    1
+   ],
+   [
+    58,
+    1
+   ],
+   [
+    59,
+    1
+   ],
+   [
+    60,
+    1
+   ],
+   [
+    61,
+    1
+   ],
+   [
+    62,
+    1
+   ],
+   [
+    63,
+    1
+   ],
+   [
+    64,
+    1
+   ],
+   [
+    65,
+    1
+   ],
+   [
+    65,
+    15
+   ]
   ]
  },
  "egw": [
