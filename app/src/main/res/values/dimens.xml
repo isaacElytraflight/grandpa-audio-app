@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Every tap target is at least this tall -->
+    <dimen name="tap_min">120dp</dimen>
+    <dimen name="tap_big">170dp</dimen>
+    <dimen name="text_button">36sp</dimen>
+    <dimen name="text_big_button">52sp</dimen>
+    <dimen name="text_title">34sp</dimen>
+    <dimen name="text_track">44sp</dimen>
+    <dimen name="text_status">32sp</dimen>
+    <dimen name="gap">10dp</dimen>
+</resources>

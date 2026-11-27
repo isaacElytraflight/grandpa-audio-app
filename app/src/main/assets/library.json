@@ -1,0 +1,2841 @@
+{
+ "generatedFrom": "https://archive.org/metadata/<id> (Internet Archive)",
+ "baseUrl": "https://archive.org/download/",
+ "bible": {
+  "id": "asv",
+  "title": "Bible (ASV)",
+  "iaId": "bible_asv_complete_2112_librivox",
+  "credit": "Holy Bible, American Standard Version (1901). Read by Ron Altman for LibriVox. Public domain.",
+  "books": [
+   {
+    "name": "Genesis",
+    "chapters": 50
+   },
+   {
+    "name": "Exodus",
+    "chapters": 40
+   },
+   {
+    "name": "Leviticus",
+    "chapters": 27
+   },
+   {
+    "name": "Numbers",
+    "chapters": 36
+   },
+   {
+    "name": "Deuteronomy",
+    "chapters": 34
+   },
+   {
+    "name": "Joshua",
+    "chapters": 24
+   },
+   {
+    "name": "Judges",
+    "chapters": 21
+   },
+   {
+    "name": "Ruth",
+    "chapters": 4
+   },
+   {
+    "name": "1 Samuel",
+    "chapters": 31
+   },
+   {
+    "name": "2 Samuel",
+    "chapters": 24
+   },
+   {
+    "name": "1 Kings",
+    "chapters": 22
+   },
+   {
+    "name": "2 Kings",
+    "chapters": 25
+   },
+   {
+    "name": "1 Chronicles",
+    "chapters": 29
+   },
+   {
+    "name": "2 Chronicles",
+    "chapters": 36
+   },
+   {
+    "name": "Ezra",
+    "chapters": 10
+   },
+   {
+    "name": "Nehemiah",
+    "chapters": 13
+   },
+   {
+    "name": "Esther",
+    "chapters": 10
+   },
+   {
+    "name": "Job",
+    "chapters": 42
+   },
+   {
+    "name": "Psalms",
+    "chapters": 150
+   },
+   {
+    "name": "Proverbs",
+    "chapters": 31
+   },
+   {
+    "name": "Ecclesiastes",
+    "chapters": 12
+   },
+   {
+    "name": "Song of Solomon",
+    "chapters": 8
+   },
+   {
+    "name": "Isaiah",
+    "chapters": 66
+   },
+   {
+    "name": "Jeremiah",
+    "chapters": 52
+   },
+   {
+    "name": "Lamentations",
+    "chapters": 5
+   },
+   {
+    "name": "Ezekiel",
+    "chapters": 48
+   },
+   {
+    "name": "Daniel",
+    "chapters": 12
+   },
+   {
+    "name": "Hosea",
+    "chapters": 14
+   },
+   {
+    "name": "Joel",
+    "chapters": 3
+   },
+   {
+    "name": "Amos",
+    "chapters": 9
+   },
+   {
+    "name": "Obadiah",
+    "chapters": 1
+   },
+   {
+    "name": "Jonah",
+    "chapters": 4
+   },
+   {
+    "name": "Micah",
+    "chapters": 7
+   },
+   {
+    "name": "Nahum",
+    "chapters": 3
+   },
+   {
+    "name": "Habakkuk",
+    "chapters": 3
+   },
+   {
+    "name": "Zephaniah",
+    "chapters": 3
+   },
+   {
+    "name": "Haggai",
+    "chapters": 2
+   },
+   {
+    "name": "Zechariah",
+    "chapters": 14
+   },
+   {
+    "name": "Malachi",
+    "chapters": 4
+   },
+   {
+    "name": "Matthew",
+    "chapters": 28
+   },
+   {
+    "name": "Mark",
+    "chapters": 16
+   },
+   {
+    "name": "Luke",
+    "chapters": 24
+   },
+   {
+    "name": "John",
+    "chapters": 21
+   },
+   {
+    "name": "Acts",
+    "chapters": 28
+   },
+   {
+    "name": "Romans",
+    "chapters": 16
+   },
+   {
+    "name": "1 Corinthians",
+    "chapters": 16
+   },
+   {
+    "name": "2 Corinthians",
+    "chapters": 13
+   },
+   {
+    "name": "Galatians",
+    "chapters": 6
+   },
+   {
+    "name": "Ephesians",
+    "chapters": 6
+   },
+   {
+    "name": "Philippians",
+    "chapters": 4
+   },
+   {
+    "name": "Colossians",
+    "chapters": 4
+   },
+   {
+    "name": "1 Thessalonians",
+    "chapters": 5
+   },
+   {
+    "name": "2 Thessalonians",
+    "chapters": 3
+   },
+   {
+    "name": "1 Timothy",
+    "chapters": 6
+   },
+   {
+    "name": "2 Timothy",
+    "chapters": 4
+   },
+   {
+    "name": "Titus",
+    "chapters": 3
+   },
+   {
+    "name": "Philemon",
+    "chapters": 1
+   },
+   {
+    "name": "Hebrews",
+    "chapters": 13
+   },
+   {
+    "name": "James",
+    "chapters": 5
+   },
+   {
+    "name": "1 Peter",
+    "chapters": 5
+   },
+   {
+    "name": "2 Peter",
+    "chapters": 3
+   },
+   {
+    "name": "1 John",
+    "chapters": 5
+   },
+   {
+    "name": "2 John",
+    "chapters": 1
+   },
+   {
+    "name": "3 John",
+    "chapters": 1
+   },
+   {
+    "name": "Jude",
+    "chapters": 1
+   },
+   {
+    "name": "Revelation",
+    "chapters": 22
+   }
+  ],
+  "tracks": [
+   {
+    "file": "bible_001_asv_64kb.mp3",
+    "book": "Genesis",
+    "start": 1,
+    "end": 14,
+    "seconds": 4085,
+    "size": 32712707
+   },
+   {
+    "file": "bible_002_asv_64kb.mp3",
+    "book": "Genesis",
+    "start": 15,
+    "end": 25,
+    "seconds": 3785,
+    "size": 30311433
+   },
+   {
+    "file": "bible_003_asv_64kb.mp3",
+    "book": "Genesis",
+    "start": 26,
+    "end": 35,
+    "seconds": 3936,
+    "size": 31521588
+   },
+   {
+    "file": "bible_004_asv_64kb.mp3",
+    "book": "Genesis",
+    "start": 36,
+    "end": 44,
+    "seconds": 3609,
+    "size": 28898782
+   },
+   {
+    "file": "bible_005_asv_64kb.mp3",
+    "book": "Genesis",
+    "start": 45,
+    "end": 50,
+    "seconds": 2186,
+    "size": 17508256
+   },
+   {
+    "file": "bible_006_asv_64kb.mp3",
+    "book": "Exodus",
+    "start": 1,
+    "end": 11,
+    "seconds": 3738,
+    "size": 29935100
+   },
+   {
+    "file": "bible_007_asv_64kb.mp3",
+    "book": "Exodus",
+    "start": 12,
+    "end": 22,
+    "seconds": 4124,
+    "size": 33022725
+   },
+   {
+    "file": "bible_008_asv_64kb.mp3",
+    "book": "Exodus",
+    "start": 23,
+    "end": 32,
+    "seconds": 4157,
+    "size": 33291114
+   },
+   {
+    "file": "bible_009_asv_64kb.mp3",
+    "book": "Exodus",
+    "start": 33,
+    "end": 40,
+    "seconds": 3319,
+    "size": 26580553
+   },
+   {
+    "file": "bible_010_asv_64kb.mp3",
+    "book": "Leviticus",
+    "start": 1,
+    "end": 11,
+    "seconds": 3968,
+    "size": 31774918
+   },
+   {
+    "file": "bible_011_asv_64kb.mp3",
+    "book": "Leviticus",
+    "start": 12,
+    "end": 20,
+    "seconds": 4058,
+    "size": 32499757
+   },
+   {
+    "file": "bible_012_asv_64kb.mp3",
+    "book": "Leviticus",
+    "start": 21,
+    "end": 27,
+    "seconds": 3301,
+    "size": 26435800
+   },
+   {
+    "file": "bible_013_asv_64kb.mp3",
+    "book": "Numbers",
+    "start": 1,
+    "end": 7,
+    "seconds": 3978,
+    "size": 31859009
+   },
+   {
+    "file": "bible_014_asv_64kb.mp3",
+    "book": "Numbers",
+    "start": 8,
+    "end": 16,
+    "seconds": 3753,
+    "size": 30056850
+   },
+   {
+    "file": "bible_015_asv_64kb.mp3",
+    "book": "Numbers",
+    "start": 17,
+    "end": 26,
+    "seconds": 3948,
+    "size": 31617607
+   },
+   {
+    "file": "bible_016_asv_64kb.mp3",
+    "book": "Numbers",
+    "start": 27,
+    "end": 36,
+    "seconds": 3809,
+    "size": 30505980
+   },
+   {
+    "file": "bible_017_asv_64kb.mp3",
+    "book": "Deuteronomy",
+    "start": 1,
+    "end": 9,
+    "seconds": 4058,
+    "size": 32497039
+   },
+   {
+    "file": "bible_018_asv_64kb.mp3",
+    "book": "Deuteronomy",
+    "start": 10,
+    "end": 21,
+    "seconds": 4054,
+    "size": 32468172
+   },
+   {
+    "file": "bible_019_asv_64kb.mp3",
+    "book": "Deuteronomy",
+    "start": 22,
+    "end": 30,
+    "seconds": 3487,
+    "size": 27928779
+   },
+   {
+    "file": "bible_020_asv_64kb.mp3",
+    "book": "Deuteronomy",
+    "start": 31,
+    "end": 34,
+    "seconds": 1567,
+    "size": 12549236
+   },
+   {
+    "file": "bible_021_asv_64kb.mp3",
+    "book": "Joshua",
+    "start": 1,
+    "end": 12,
+    "seconds": 4289,
+    "size": 34348981
+   },
+   {
+    "file": "bible_022_asv_64kb.mp3",
+    "book": "Joshua",
+    "start": 13,
+    "end": 24,
+    "seconds": 4320,
+    "size": 34595405
+   },
+   {
+    "file": "bible_023_asv_64kb.mp3",
+    "book": "Judges",
+    "start": 1,
+    "end": 10,
+    "seconds": 4115,
+    "size": 32954948
+   },
+   {
+    "file": "bible_024_asv_64kb.mp3",
+    "book": "Judges",
+    "start": 11,
+    "end": 21,
+    "seconds": 4098,
+    "size": 32819813
+   },
+   {
+    "file": "bible_025_asv_64kb.mp3",
+    "book": "Ruth",
+    "start": 1,
+    "end": 4,
+    "seconds": 1131,
+    "size": 9059962
+   },
+   {
+    "file": "bible_026_asv_64kb.mp3",
+    "book": "1 Samuel",
+    "start": 1,
+    "end": 12,
+    "seconds": 3843,
+    "size": 30777506
+   },
+   {
+    "file": "bible_027_asv_64kb.mp3",
+    "book": "1 Samuel",
+    "start": 13,
+    "end": 21,
+    "seconds": 4002,
+    "size": 32050838
+   },
+   {
+    "file": "bible_028_asv_64kb.mp3",
+    "book": "1 Samuel",
+    "start": 22,
+    "end": 31,
+    "seconds": 3354,
+    "size": 26863798
+   },
+   {
+    "file": "bible_029_asv_64kb.mp3",
+    "book": "2 Samuel",
+    "start": 1,
+    "end": 12,
+    "seconds": 3962,
+    "size": 31732452
+   },
+   {
+    "file": "bible_030_asv_64kb.mp3",
+    "book": "2 Samuel",
+    "start": 13,
+    "end": 20,
+    "seconds": 3801,
+    "size": 30436320
+   },
+   {
+    "file": "bible_031_asv_64kb.mp3",
+    "book": "2 Samuel",
+    "start": 21,
+    "end": 24,
+    "seconds": 1630,
+    "size": 13053168
+   },
+   {
+    "file": "bible_032_asv_64kb.mp3",
+    "book": "1 Kings",
+    "start": 1,
+    "end": 7,
+    "seconds": 3450,
+    "size": 27628797
+   },
+   {
+    "file": "bible_033_asv_64kb.mp3",
+    "book": "1 Kings",
+    "start": 8,
+    "end": 15,
+    "seconds": 4227,
+    "size": 33852995
+   },
+   {
+    "file": "bible_034_asv_64kb.mp3",
+    "book": "1 Kings",
+    "start": 16,
+    "end": 22,
+    "seconds": 3465,
+    "size": 27748874
+   },
+   {
+    "file": "bible_035_asv_64kb.mp3",
+    "book": "2 Kings",
+    "start": 1,
+    "end": 9,
+    "seconds": 3738,
+    "size": 29931755
+   },
+   {
+    "file": "bible_036_asv_64kb.mp3",
+    "book": "2 Kings",
+    "start": 10,
+    "end": 18,
+    "seconds": 3781,
+    "size": 30279638
+   },
+   {
+    "file": "bible_037_asv_64kb.mp3",
+    "book": "2 Kings",
+    "start": 19,
+    "end": 25,
+    "seconds": 2820,
+    "size": 22584635
+   },
+   {
+    "file": "bible_038_asv_64kb.mp3",
+    "book": "1 Chronicles",
+    "start": 1,
+    "end": 10,
+    "seconds": 4135,
+    "size": 33114356
+   },
+   {
+    "file": "bible_039_asv_64kb.mp3",
+    "book": "1 Chronicles",
+    "start": 11,
+    "end": 22,
+    "seconds": 3872,
+    "size": 31009082
+   },
+   {
+    "file": "bible_040_asv_64kb.mp3",
+    "book": "1 Chronicles",
+    "start": 23,
+    "end": 29,
+    "seconds": 2590,
+    "size": 20743989
+   },
+   {
+    "file": "bible_041_asv_64kb.mp3",
+    "book": "2 Chronicles",
+    "start": 1,
+    "end": 14,
+    "seconds": 4150,
+    "size": 33231920
+   },
+   {
+    "file": "bible_042_asv_64kb.mp3",
+    "book": "2 Chronicles",
+    "start": 15,
+    "end": 26,
+    "seconds": 4054,
+    "size": 32467127
+   },
+   {
+    "file": "bible_043_asv_64kb.mp3",
+    "book": "2 Chronicles",
+    "start": 27,
+    "end": 36,
+    "seconds": 4082,
+    "size": 32690959
+   },
+   {
+    "file": "bible_044_asv_64kb.mp3",
+    "book": "Ezra",
+    "start": 1,
+    "end": 10,
+    "seconds": 3631,
+    "size": 29080560
+   },
+   {
+    "file": "bible_045_asv_64kb.mp3",
+    "book": "Nehemiah",
+    "start": 1,
+    "end": 10,
+    "seconds": 3687,
+    "size": 29526768
+   },
+   {
+    "file": "bible_046_asv_64kb.mp3",
+    "book": "Nehemiah",
+    "start": 11,
+    "end": 13,
+    "seconds": 1349,
+    "size": 10804810
+   },
+   {
+    "file": "bible_047_asv_64kb.mp3",
+    "book": "Esther",
+    "start": 1,
+    "end": 10,
+    "seconds": 2652,
+    "size": 21239552
+   },
+   {
+    "file": "bible_048_asv_64kb.mp3",
+    "book": "Job",
+    "start": 1,
+    "end": 20,
+    "seconds": 4088,
+    "size": 32739899
+   },
+   {
+    "file": "bible_049_asv_64kb.mp3",
+    "book": "Job",
+    "start": 21,
+    "end": 32,
+    "seconds": 2325,
+    "size": 18622600
+   },
+   {
+    "file": "bible_050_asv_64kb.mp3",
+    "book": "Job",
+    "start": 33,
+    "end": 42,
+    "seconds": 2329,
+    "size": 18652933
+   },
+   {
+    "file": "bible_051_asv_64kb.mp3",
+    "book": "Psalms",
+    "start": 1,
+    "end": 33,
+    "seconds": 4185,
+    "size": 33513900
+   },
+   {
+    "file": "bible_052_asv_64kb.mp3",
+    "book": "Psalms",
+    "start": 34,
+    "end": 61,
+    "seconds": 4162,
+    "size": 33331698
+   },
+   {
+    "file": "bible_053_asv_64kb.mp3",
+    "book": "Psalms",
+    "start": 62,
+    "end": 85,
+    "seconds": 4094,
+    "size": 32790109
+   },
+   {
+    "file": "bible_054_asv_64kb.mp3",
+    "book": "Psalms",
+    "start": 86,
+    "end": 110,
+    "seconds": 4295,
+    "size": 34394795
+   },
+   {
+    "file": "bible_055_asv_64kb.mp3",
+    "book": "Psalms",
+    "start": 111,
+    "end": 139,
+    "seconds": 3775,
+    "size": 30234663
+   },
+   {
+    "file": "bible_056_asv_64kb.mp3",
+    "book": "Psalms",
+    "start": 140,
+    "end": 150,
+    "seconds": 1267,
+    "size": 10144402
+   },
+   {
+    "file": "bible_057_asv_64kb.mp3",
+    "book": "Proverbs",
+    "start": 1,
+    "end": 18,
+    "seconds": 4196,
+    "size": 33599042
+   },
+   {
+    "file": "bible_058_asv_64kb.mp3",
+    "book": "Proverbs",
+    "start": 19,
+    "end": 31,
+    "seconds": 3297,
+    "size": 26402956
+   },
+   {
+    "file": "bible_059_asv_64kb.mp3",
+    "book": "Ecclesiastes",
+    "start": 1,
+    "end": 12,
+    "seconds": 2610,
+    "size": 20903182
+   },
+   {
+    "file": "bible_060_asv_64kb.mp3",
+    "book": "Song of Solomon",
+    "start": 1,
+    "end": 8,
+    "seconds": 1300,
+    "size": 10409030
+   },
+   {
+    "file": "bible_061_asv_64kb.mp3",
+    "book": "Isaiah",
+    "start": 1,
+    "end": 15,
+    "seconds": 4000,
+    "size": 32032427
+   },
+   {
+    "file": "bible_062_asv_64kb.mp3",
+    "book": "Isaiah",
+    "start": 16,
+    "end": 32,
+    "seconds": 4222,
+    "size": 33811994
+   },
+   {
+    "file": "bible_063_asv_64kb.mp3",
+    "book": "Isaiah",
+    "start": 33,
+    "end": 45,
+    "seconds": 4108,
+    "size": 32899514
+   },
+   {
+    "file": "bible_064_asv_64kb.mp3",
+    "book": "Isaiah",
+    "start": 46,
+    "end": 61,
+    "seconds": 3915,
+    "size": 31349007
+   },
+   {
+    "file": "bible_065_asv_64kb.mp3",
+    "book": "Isaiah",
+    "start": 62,
+    "end": 66,
+    "seconds": 1379,
+    "size": 11045584
+   },
+   {
+    "file": "bible_066_asv_64kb.mp3",
+    "book": "Jeremiah",
+    "start": 1,
+    "end": 10,
+    "seconds": 3972,
+    "size": 31809642
+   },
+   {
+    "file": "bible_067_asv_64kb.mp3",
+    "book": "Jeremiah",
+    "start": 11,
+    "end": 22,
+    "seconds": 3878,
+    "size": 31057402
+   },
+   {
+    "file": "bible_068_asv_64kb.mp3",
+    "book": "Jeremiah",
+    "start": 23,
+    "end": 32,
+    "seconds": 4263,
+    "size": 34140841
+   },
+   {
+    "file": "bible_069_asv_64kb.mp3",
+    "book": "Jeremiah",
+    "start": 33,
+    "end": 44,
+    "seconds": 4205,
+    "size": 33677696
+   },
+   {
+    "file": "bible_070_asv_64kb.mp3",
+    "book": "Jeremiah",
+    "start": 45,
+    "end": 52,
+    "seconds": 3824,
+    "size": 30623335
+   },
+   {
+    "file": "bible_071_asv_64kb.mp3",
+    "book": "Lamentations",
+    "start": 1,
+    "end": 5,
+    "seconds": 1650,
+    "size": 13211527
+   },
+   {
+    "file": "bible_072_asv_64kb.mp3",
+    "book": "Ezekiel",
+    "start": 1,
+    "end": 14,
+    "seconds": 4258,
+    "size": 34095863
+   },
+   {
+    "file": "bible_073_asv_64kb.mp3",
+    "book": "Ezekiel",
+    "start": 15,
+    "end": 23,
+    "seconds": 4208,
+    "size": 33696941
+   },
+   {
+    "file": "bible_074_asv_64kb.mp3",
+    "book": "Ezekiel",
+    "start": 24,
+    "end": 35,
+    "seconds": 4281,
+    "size": 34286645
+   },
+   {
+    "file": "bible_075_asv_64kb.mp3",
+    "book": "Ezekiel",
+    "start": 36,
+    "end": 44,
+    "seconds": 3871,
+    "size": 30997991
+   },
+   {
+    "file": "bible_076_asv_64kb.mp3",
+    "book": "Ezekiel",
+    "start": 45,
+    "end": 48,
+    "seconds": 1547,
+    "size": 12387739
+   },
+   {
+    "file": "bible_077_asv_64kb.mp3",
+    "book": "Daniel",
+    "start": 1,
+    "end": 8,
+    "seconds": 3749,
+    "size": 30023379
+   },
+   {
+    "file": "bible_078_asv_64kb.mp3",
+    "book": "Daniel",
+    "start": 9,
+    "end": 12,
+    "seconds": 1711,
+    "size": 13760537
+   },
+   {
+    "file": "bible_079_asv_64kb.mp3",
+    "book": "Hosea",
+    "start": 1,
+    "end": 14,
+    "seconds": 2558,
+    "size": 20487725
+   },
+   {
+    "file": "bible_080_asv_64kb.mp3",
+    "book": "Joel",
+    "start": 1,
+    "end": 3,
+    "seconds": 951,
+    "size": 7614468
+   },
+   {
+    "file": "bible_081_asv_64kb.mp3",
+    "book": "Amos",
+    "start": 1,
+    "end": 9,
+    "seconds": 2071,
+    "size": 16583220
+   },
+   {
+    "file": "bible_082_asv_64kb.mp3",
+    "book": "Obadiah",
+    "start": 1,
+    "end": 1,
+    "seconds": 325,
+    "size": 2603357
+   },
+   {
+    "file": "bible_083_asv_64kb.mp3",
+    "book": "Jonah",
+    "start": 1,
+    "end": 4,
+    "seconds": 649,
+    "size": 5198968
+   },
+   {
+    "file": "bible_084_asv_64kb.mp3",
+    "book": "Micah",
+    "start": 1,
+    "end": 7,
+    "seconds": 1548,
+    "size": 12395683
+   },
+   {
+    "file": "bible_085_asv_64kb.mp3",
+    "book": "Nahum",
+    "start": 1,
+    "end": 3,
+    "seconds": 667,
+    "size": 5342890
+   },
+   {
+    "file": "bible_086_asv_64kb.mp3",
+    "book": "Habakkuk",
+    "start": 1,
+    "end": 3,
+    "seconds": 772,
+    "size": 6180693
+   },
+   {
+    "file": "bible_087_asv_64kb.mp3",
+    "book": "Zephaniah",
+    "start": 1,
+    "end": 3,
+    "seconds": 822,
+    "size": 6582964
+   },
+   {
+    "file": "bible_088_asv_64kb.mp3",
+    "book": "Haggai",
+    "start": 1,
+    "end": 2,
+    "seconds": 547,
+    "size": 4378531
+   },
+   {
+    "file": "bible_089_asv_64kb.mp3",
+    "book": "Zechariah",
+    "start": 1,
+    "end": 14,
+    "seconds": 3112,
+    "size": 24925248
+   },
+   {
+    "file": "bible_090_asv_64kb.mp3",
+    "book": "Malachi",
+    "start": 1,
+    "end": 4,
+    "seconds": 924,
+    "size": 7399844
+   },
+   {
+    "file": "bible_091_asv_64kb.mp3",
+    "book": "Matthew",
+    "start": 1,
+    "end": 12,
+    "seconds": 4275,
+    "size": 34237066
+   },
+   {
+    "file": "bible_092_asv_64kb.mp3",
+    "book": "Matthew",
+    "start": 13,
+    "end": 22,
+    "seconds": 3924,
+    "size": 31425363
+   },
+   {
+    "file": "bible_093_asv_64kb.mp3",
+    "book": "Matthew",
+    "start": 23,
+    "end": 28,
+    "seconds": 2938,
+    "size": 23532260
+   },
+   {
+    "file": "bible_094_asv_64kb.mp3",
+    "book": "Mark",
+    "start": 1,
+    "end": 10,
+    "seconds": 4274,
+    "size": 34226604
+   },
+   {
+    "file": "bible_095_asv_64kb.mp3",
+    "book": "Mark",
+    "start": 11,
+    "end": 16,
+    "seconds": 2601,
+    "size": 20833723
+   },
+   {
+    "file": "bible_096_asv_64kb.mp3",
+    "book": "Luke",
+    "start": 1,
+    "end": 8,
+    "seconds": 4302,
+    "size": 34451062
+   },
+   {
+    "file": "bible_097_asv_64kb.mp3",
+    "book": "Luke",
+    "start": 9,
+    "end": 17,
+    "seconds": 4190,
+    "size": 33555735
+   },
+   {
+    "file": "bible_098_asv_64kb.mp3",
+    "book": "Luke",
+    "start": 18,
+    "end": 24,
+    "seconds": 3364,
+    "size": 26941194
+   },
+   {
+    "file": "bible_099_asv_64kb.mp3",
+    "book": "John",
+    "start": 1,
+    "end": 8,
+    "seconds": 3942,
+    "size": 31568025
+   },
+   {
+    "file": "bible_100_asv_64kb.mp3",
+    "book": "John",
+    "start": 9,
+    "end": 18,
+    "seconds": 3973,
+    "size": 31820308
+   },
+   {
+    "file": "bible_101_asv_64kb.mp3",
+    "book": "John",
+    "start": 19,
+    "end": 21,
+    "seconds": 1214,
+    "size": 9727068
+   },
+   {
+    "file": "bible_102_asv_64kb.mp3",
+    "book": "Acts",
+    "start": 1,
+    "end": 10,
+    "seconds": 4233,
+    "size": 33900688
+   },
+   {
+    "file": "bible_103_asv_64kb.mp3",
+    "book": "Acts",
+    "start": 11,
+    "end": 20,
+    "seconds": 4097,
+    "size": 32806423
+   },
+   {
+    "file": "bible_104_asv_64kb.mp3",
+    "book": "Acts",
+    "start": 21,
+    "end": 28,
+    "seconds": 3256,
+    "size": 26075364
+   },
+   {
+    "file": "bible_105_asv_64kb.mp3",
+    "book": "Romans",
+    "start": 1,
+    "end": 11,
+    "seconds": 3552,
+    "size": 28448818
+   },
+   {
+    "file": "bible_106_asv_64kb.mp3",
+    "book": "Romans",
+    "start": 12,
+    "end": 16,
+    "seconds": 1332,
+    "size": 10664652
+   },
+   {
+    "file": "bible_107_asv_64kb.mp3",
+    "book": "1 Corinthians",
+    "start": 1,
+    "end": 13,
+    "seconds": 3362,
+    "size": 26921330
+   },
+   {
+    "file": "bible_108_asv_64kb.mp3",
+    "book": "1 Corinthians",
+    "start": 14,
+    "end": 16,
+    "seconds": 1193,
+    "size": 9552404
+   },
+   {
+    "file": "bible_109_asv_64kb.mp3",
+    "book": "2 Corinthians",
+    "start": 1,
+    "end": 13,
+    "seconds": 3103,
+    "size": 24848689
+   },
+   {
+    "file": "bible_110_asv_64kb.mp3",
+    "book": "Galatians",
+    "start": 1,
+    "end": 6,
+    "seconds": 1557,
+    "size": 12470788
+   },
+   {
+    "file": "bible_111_asv_64kb.mp3",
+    "book": "Ephesians",
+    "start": 1,
+    "end": 6,
+    "seconds": 1513,
+    "size": 12116004
+   },
+   {
+    "file": "bible_112_asv_64kb.mp3",
+    "book": "Philippians",
+    "start": 1,
+    "end": 4,
+    "seconds": 1107,
+    "size": 8868979
+   },
+   {
+    "file": "bible_113_asv_64kb.mp3",
+    "book": "Colossians",
+    "start": 1,
+    "end": 4,
+    "seconds": 1007,
+    "size": 8069042
+   },
+   {
+    "file": "bible_114_asv_64kb.mp3",
+    "book": "1 Thessalonians",
+    "start": 1,
+    "end": 5,
+    "seconds": 933,
+    "size": 7470767
+   },
+   {
+    "file": "bible_115_asv_64kb.mp3",
+    "book": "2 Thessalonians",
+    "start": 1,
+    "end": 3,
+    "seconds": 531,
+    "size": 4252401
+   },
+   {
+    "file": "bible_116_asv_64kb.mp3",
+    "book": "1 Timothy",
+    "start": 1,
+    "end": 6,
+    "seconds": 1237,
+    "size": 9903834
+   },
+   {
+    "file": "bible_117_asv_64kb.mp3",
+    "book": "2 Timothy",
+    "start": 1,
+    "end": 4,
+    "seconds": 881,
+    "size": 7052594
+   },
+   {
+    "file": "bible_118_asv_64kb.mp3",
+    "book": "Titus",
+    "start": 1,
+    "end": 3,
+    "seconds": 526,
+    "size": 4210763
+   },
+   {
+    "file": "bible_119_asv_64kb.mp3",
+    "book": "Philemon",
+    "start": 1,
+    "end": 1,
+    "seconds": 245,
+    "size": 1960731
+   },
+   {
+    "file": "bible_120_asv_64kb.mp3",
+    "book": "Hebrews",
+    "start": 1,
+    "end": 13,
+    "seconds": 3531,
+    "size": 28275611
+   },
+   {
+    "file": "bible_121_asv_64kb.mp3",
+    "book": "James",
+    "start": 1,
+    "end": 5,
+    "seconds": 1152,
+    "size": 9224596
+   },
+   {
+    "file": "bible_122_asv_64kb.mp3",
+    "book": "1 Peter",
+    "start": 1,
+    "end": 5,
+    "seconds": 1273,
+    "size": 10198370
+   },
+   {
+    "file": "bible_123_asv_64kb.mp3",
+    "book": "2 Peter",
+    "start": 1,
+    "end": 3,
+    "seconds": 797,
+    "size": 6385489
+   },
+   {
+    "file": "bible_124_asv_64kb.mp3",
+    "book": "1 John",
+    "start": 1,
+    "end": 5,
+    "seconds": 1209,
+    "size": 9686067
+   },
+   {
+    "file": "bible_125_asv_64kb.mp3",
+    "book": "2 John",
+    "start": 1,
+    "end": 1,
+    "seconds": 162,
+    "size": 1296137
+   },
+   {
+    "file": "bible_126_asv_64kb.mp3",
+    "book": "3 John",
+    "start": 1,
+    "end": 1,
+    "seconds": 167,
+    "size": 1340276
+   },
+   {
+    "file": "bible_127_asv_64kb.mp3",
+    "book": "Jude",
+    "start": 1,
+    "end": 1,
+    "seconds": 354,
+    "size": 2832625
+   },
+   {
+    "file": "bible_128_asv_64kb.mp3",
+    "book": "Revelation",
+    "start": 1,
+    "end": 14,
+    "seconds": 3521,
+    "size": 28196541
+   },
+   {
+    "file": "bible_129_asv_64kb.mp3",
+    "book": "Revelation",
+    "start": 15,
+    "end": 22,
+    "seconds": 2219,
+    "size": 17775186
+   }
+  ]
+ },
+ "egw": [
+  {
+   "id": "steps_to_christ",
+   "title": "Steps to Christ",
+   "iaId": "steps_to_christ_1001_librivox",
+   "credit": "Steps to Christ by Ellen G. White. LibriVox public-domain recording.",
+   "license": "http://creativecommons.org/licenses/publicdomain/",
+   "chapters": [
+    {
+     "file": "stepstochrist_01_white_64kb.mp3",
+     "number": 1,
+     "title": "Gods Love For Men",
+     "seconds": 730,
+     "size": 5847267
+    },
+    {
+     "file": "stepstochrist_02_white_64kb.mp3",
+     "number": 2,
+     "title": "The Sinners Need Of Christ",
+     "seconds": 577,
+     "size": 4624118
+    },
+    {
+     "file": "stepstochrist_03_white_64kb.mp3",
+     "number": 3,
+     "title": "Repentance",
+     "seconds": 1415,
+     "size": 11326286
+    },
+    {
+     "file": "stepstochrist_04_white_64kb.mp3",
+     "number": 4,
+     "title": "Confession",
+     "seconds": 512,
+     "size": 4103952
+    },
+    {
+     "file": "stepstochrist_05_white_64kb.mp3",
+     "number": 5,
+     "title": "Consecration",
+     "seconds": 552,
+     "size": 4423484
+    },
+    {
+     "file": "stepstochrist_06_white_64kb.mp3",
+     "number": 6,
+     "title": "Faith and Acceptance",
+     "seconds": 707,
+     "size": 5656889
+    },
+    {
+     "file": "stepstochrist_07_white_64kb.mp3",
+     "number": 7,
+     "title": "The Test of Discipleship",
+     "seconds": 905,
+     "size": 7248482
+    },
+    {
+     "file": "stepstochrist_08_white_64kb.mp3",
+     "number": 8,
+     "title": "Growing Up Into Christ",
+     "seconds": 977,
+     "size": 7819203
+    },
+    {
+     "file": "stepstochrist_09_white_64kb.mp3",
+     "number": 9,
+     "title": "The Work and the Life",
+     "seconds": 707,
+     "size": 5664413
+    },
+    {
+     "file": "stepstochrist_10_white_64kb.mp3",
+     "number": 10,
+     "title": "A Knowledge of God",
+     "seconds": 744,
+     "size": 5955728
+    },
+    {
+     "file": "stepstochrist_11_white_64kb.mp3",
+     "number": 11,
+     "title": "The Privilege of Prayer",
+     "seconds": 1238,
+     "size": 9911508
+    },
+    {
+     "file": "stepstochrist_12_white_64kb.mp3",
+     "number": 12,
+     "title": "What to Do with Doubt",
+     "seconds": 902,
+     "size": 7220266
+    },
+    {
+     "file": "stepstochrist_13_white_64kb.mp3",
+     "number": 13,
+     "title": "Rejoicing in the Lord",
+     "seconds": 1166,
+     "size": 9336394
+    }
+   ]
+  },
+  {
+   "id": "desire_of_ages",
+   "title": "The Desire of Ages",
+   "iaId": "desireofages_1812_librivox",
+   "credit": "The Desire of Ages by Ellen G. White. LibriVox public-domain recording.",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "chapters": [
+    {
+     "file": "desireofages_01_white_64kb.mp3",
+     "number": 1,
+     "title": "God With Us",
+     "seconds": 1158,
+     "size": 9385505
+    },
+    {
+     "file": "desireofages_02_white_64kb.mp3",
+     "number": 2,
+     "title": "The Chosen People",
+     "seconds": 538,
+     "size": 4417282
+    },
+    {
+     "file": "desireofages_03_white_64kb.mp3",
+     "number": 3,
+     "title": "\"The Fullness of the Time\"",
+     "seconds": 791,
+     "size": 6447468
+    },
+    {
+     "file": "desireofages_04_white_64kb.mp3",
+     "number": 4,
+     "title": "Unto You a Saviour",
+     "seconds": 595,
+     "size": 4876661
+    },
+    {
+     "file": "desireofages_05_white_64kb.mp3",
+     "number": 5,
+     "title": "The Dedication",
+     "seconds": 940,
+     "size": 7634390
+    },
+    {
+     "file": "desireofages_06_white_64kb.mp3",
+     "number": 6,
+     "title": "\"We Have Seen His Star\"",
+     "seconds": 909,
+     "size": 7388395
+    },
+    {
+     "file": "desireofages_07_white_64kb.mp3",
+     "number": 7,
+     "title": "As a Child",
+     "seconds": 889,
+     "size": 7228979
+    },
+    {
+     "file": "desireofages_08_white_64kb.mp3",
+     "number": 8,
+     "title": "The Passover Visit",
+     "seconds": 1003,
+     "size": 8143141
+    },
+    {
+     "file": "desireofages_09_white_64kb.mp3",
+     "number": 9,
+     "title": "Days of Conflict",
+     "seconds": 1031,
+     "size": 8368018
+    },
+    {
+     "file": "desireofages_10_white_64kb.mp3",
+     "number": 10,
+     "title": "The Voice in the Wilderness",
+     "seconds": 1594,
+     "size": 12878136
+    },
+    {
+     "file": "desireofages_11_white_64kb.mp3",
+     "number": 11,
+     "title": "The Baptism",
+     "seconds": 623,
+     "size": 5102997
+    },
+    {
+     "file": "desireofages_12_white_64kb.mp3",
+     "number": 12,
+     "title": "The Temptation",
+     "seconds": 1493,
+     "size": 12066889
+    },
+    {
+     "file": "desireofages_13_white_64kb.mp3",
+     "number": 13,
+     "title": "The Victory",
+     "seconds": 822,
+     "size": 6695759
+    },
+    {
+     "file": "desireofages_14_white_64kb.mp3",
+     "number": 14,
+     "title": "\"We Have Found the Messias\"",
+     "seconds": 1588,
+     "size": 12828350
+    },
+    {
+     "file": "desireofages_15_white_64kb.mp3",
+     "number": 15,
+     "title": "At the Marriage Feast",
+     "seconds": 1323,
+     "size": 10703196
+    },
+    {
+     "file": "desireofages_16_white_64kb.mp3",
+     "number": 16,
+     "title": "In His Temple",
+     "seconds": 1566,
+     "size": 12646968
+    },
+    {
+     "file": "desireofages_17_white_64kb.mp3",
+     "number": 17,
+     "title": "Nicodemus",
+     "seconds": 1279,
+     "size": 10354676
+    },
+    {
+     "file": "desireofages_18_white_64kb.mp3",
+     "number": 18,
+     "title": "\"He Must Increase\"",
+     "seconds": 602,
+     "size": 4929171
+    },
+    {
+     "file": "desireofages_19_white_64kb.mp3",
+     "number": 19,
+     "title": "At Jacob's Well",
+     "seconds": 1608,
+     "size": 12988784
+    },
+    {
+     "file": "desireofages_20_white_64kb.mp3",
+     "number": 20,
+     "title": "\"Except Ye See Signs and Wonders\"",
+     "seconds": 533,
+     "size": 4378183
+    },
+    {
+     "file": "desireofages_21_white_64kb.mp3",
+     "number": 21,
+     "title": "Bethesda and the Sanhedrin",
+     "seconds": 1966,
+     "size": 15849867
+    },
+    {
+     "file": "desireofages_22_white_64kb.mp3",
+     "number": 22,
+     "title": "Imprisonment and Death of John",
+     "seconds": 1724,
+     "size": 13912364
+    },
+    {
+     "file": "desireofages_23_white_64kb.mp3",
+     "number": 23,
+     "title": "\"The Kingdom of God is at Hand\"",
+     "seconds": 669,
+     "size": 5465334
+    },
+    {
+     "file": "desireofages_24_white_64kb.mp3",
+     "number": 24,
+     "title": "\"Is Not This the Carpenter's Son?\"",
+     "seconds": 1057,
+     "size": 8572835
+    },
+    {
+     "file": "desireofages_25_white_64kb.mp3",
+     "number": 25,
+     "title": "The Call by the Sea",
+     "seconds": 854,
+     "size": 6951187
+    },
+    {
+     "file": "desireofages_26_white_64kb.mp3",
+     "number": 26,
+     "title": "At Capernaum",
+     "seconds": 1391,
+     "size": 11253143
+    },
+    {
+     "file": "desireofages_27_white_64kb.mp3",
+     "number": 27,
+     "title": "\"Thou Canst Make Me Clean\"",
+     "seconds": 1450,
+     "size": 11719650
+    },
+    {
+     "file": "desireofages_28_white_64kb.mp3",
+     "number": 28,
+     "title": "Levi-Matthew",
+     "seconds": 1292,
+     "size": 10458855
+    },
+    {
+     "file": "desireofages_29_white_64kb.mp3",
+     "number": 29,
+     "title": "The Sabbath",
+     "seconds": 1230,
+     "size": 9960984
+    },
+    {
+     "file": "desireofages_30_white_64kb.mp3",
+     "number": 30,
+     "title": "\"He Ordained Twelve\"",
+     "seconds": 1111,
+     "size": 9008141
+    },
+    {
+     "file": "desireofages_31_white_64kb.mp3",
+     "number": 31,
+     "title": "The Sermon on the Mount",
+     "seconds": 2316,
+     "size": 18654874
+    },
+    {
+     "file": "desireofages_32_white_64kb.mp3",
+     "number": 32,
+     "title": "The Centurion",
+     "seconds": 773,
+     "size": 6300604
+    },
+    {
+     "file": "desireofages_33_white_64kb.mp3",
+     "number": 33,
+     "title": "Who Are My Brethren?",
+     "seconds": 1002,
+     "size": 8134986
+    },
+    {
+     "file": "desireofages_34_white_64kb.mp3",
+     "number": 34,
+     "title": "The Invitation",
+     "seconds": 652,
+     "size": 5331644
+    },
+    {
+     "file": "desireofages_35_white_64kb.mp3",
+     "number": 35,
+     "title": "\"Peace, Be Still\"",
+     "seconds": 1250,
+     "size": 10118929
+    },
+    {
+     "file": "desireofages_36_white_64kb.mp3",
+     "number": 36,
+     "title": "The Touch of Faith",
+     "seconds": 636,
+     "size": 5206134
+    },
+    {
+     "file": "desireofages_37_white_64kb.mp3",
+     "number": 37,
+     "title": "The First Evangelists",
+     "seconds": 1413,
+     "size": 11424059
+    },
+    {
+     "file": "desireofages_38_white_64kb.mp3",
+     "number": 38,
+     "title": "Come Rest Awhile",
+     "seconds": 719,
+     "size": 5866750
+    },
+    {
+     "file": "desireofages_39_white_64kb.mp3",
+     "number": 39,
+     "title": "\"Give Ye Them to Eat\"",
+     "seconds": 1009,
+     "size": 8190006
+    },
+    {
+     "file": "desireofages_40_white_64kb.mp3",
+     "number": 40,
+     "title": "A Night on the Lake",
+     "seconds": 825,
+     "size": 6715013
+    },
+    {
+     "file": "desireofages_41_white_64kb.mp3",
+     "number": 41,
+     "title": "The Crisis in Galilee",
+     "seconds": 1756,
+     "size": 14173215
+    },
+    {
+     "file": "desireofages_42_white_64kb.mp3",
+     "number": 42,
+     "title": "Tradition",
+     "seconds": 581,
+     "size": 4766620
+    },
+    {
+     "file": "desireofages_43_white_64kb.mp3",
+     "number": 43,
+     "title": "Barriers Broken Down",
+     "seconds": 710,
+     "size": 5799186
+    },
+    {
+     "file": "desireofages_44_white_64kb.mp3",
+     "number": 44,
+     "title": "The True Sign",
+     "seconds": 854,
+     "size": 6950970
+    },
+    {
+     "file": "desireofages_45_white_64kb.mp3",
+     "number": 45,
+     "title": "The Foreshadowing of the Cross",
+     "seconds": 1329,
+     "size": 10756756
+    },
+    {
+     "file": "desireofages_46_white_64kb.mp3",
+     "number": 46,
+     "title": "He Was Transfigured",
+     "seconds": 673,
+     "size": 5499626
+    },
+    {
+     "file": "desireofages_47_white_64kb.mp3",
+     "number": 47,
+     "title": "Ministry",
+     "seconds": 699,
+     "size": 5704829
+    },
+    {
+     "file": "desireofages_48_white_64kb.mp3",
+     "number": 48,
+     "title": "Who is the Greatest?",
+     "seconds": 1577,
+     "size": 12737762
+    },
+    {
+     "file": "desireofages_49_white_64kb.mp3",
+     "number": 49,
+     "title": "At the Feast of Tabernacles",
+     "seconds": 952,
+     "size": 7734605
+    },
+    {
+     "file": "desireofages_50_white_64kb.mp3",
+     "number": 50,
+     "title": "Among Snares",
+     "seconds": 1149,
+     "size": 9311873
+    },
+    {
+     "file": "desireofages_51_white_64kb.mp3",
+     "number": 51,
+     "title": "\"The Light of Life\"",
+     "seconds": 1852,
+     "size": 14936963
+    },
+    {
+     "file": "desireofages_52_white_64kb.mp3",
+     "number": 52,
+     "title": "The Divine Shepherd",
+     "seconds": 893,
+     "size": 7260367
+    },
+    {
+     "file": "desireofages_53_white_64kb.mp3",
+     "number": 53,
+     "title": "The Last Journey From Galilee",
+     "seconds": 1349,
+     "size": 10911973
+    },
+    {
+     "file": "desireofages_54_white_64kb.mp3",
+     "number": 54,
+     "title": "The Good Samaritan",
+     "seconds": 871,
+     "size": 7081091
+    },
+    {
+     "file": "desireofages_55_white_64kb.mp3",
+     "number": 55,
+     "title": "Not With Outward Show",
+     "seconds": 623,
+     "size": 5101123
+    },
+    {
+     "file": "desireofages_56_white_64kb.mp3",
+     "number": 56,
+     "title": "Blessing the Children",
+     "seconds": 608,
+     "size": 4982515
+    },
+    {
+     "file": "desireofages_57_white_64kb.mp3",
+     "number": 57,
+     "title": "\"One Thing Thou Lackest\"",
+     "seconds": 607,
+     "size": 4973525
+    },
+    {
+     "file": "desireofages_58_white_64kb.mp3",
+     "number": 58,
+     "title": "\"Lazarus, Come Forth\"",
+     "seconds": 1637,
+     "size": 13216598
+    },
+    {
+     "file": "desireofages_59_white_64kb.mp3",
+     "number": 59,
+     "title": "Priestly Plottings",
+     "seconds": 750,
+     "size": 6119677
+    },
+    {
+     "file": "desireofages_60_white_64kb.mp3",
+     "number": 60,
+     "title": "The Law of the New Kingdom",
+     "seconds": 664,
+     "size": 5427463
+    },
+    {
+     "file": "desireofages_61_white_64kb.mp3",
+     "number": 61,
+     "title": "Zacchaeus",
+     "seconds": 618,
+     "size": 5055091
+    },
+    {
+     "file": "desireofages_62_white_64kb.mp3",
+     "number": 62,
+     "title": "The Feast at Simon's House",
+     "seconds": 1521,
+     "size": 12291151
+    },
+    {
+     "file": "desireofages_63_white_64kb.mp3",
+     "number": 63,
+     "title": "\"Thy King Cometh\"",
+     "seconds": 1306,
+     "size": 10571614
+    },
+    {
+     "file": "desireofages_64_white_64kb.mp3",
+     "number": 64,
+     "title": "A Doomed People",
+     "seconds": 943,
+     "size": 7661795
+    },
+    {
+     "file": "desireofages_65_white_64kb.mp3",
+     "number": 65,
+     "title": "The Temple Cleansed Again",
+     "seconds": 1761,
+     "size": 14215476
+    },
+    {
+     "file": "desireofages_66_white_64kb.mp3",
+     "number": 66,
+     "title": "Controversy",
+     "seconds": 1112,
+     "size": 9012315
+    },
+    {
+     "file": "desireofages_67_white_64kb.mp3",
+     "number": 67,
+     "title": "Woes on the Pharisees",
+     "seconds": 1565,
+     "size": 12643628
+    },
+    {
+     "file": "desireofages_68_white_64kb.mp3",
+     "number": 68,
+     "title": "In the Outer Court",
+     "seconds": 885,
+     "size": 7199701
+    },
+    {
+     "file": "desireofages_69_white_64kb.mp3",
+     "number": 69,
+     "title": "On the Mount of Olives",
+     "seconds": 1441,
+     "size": 11649774
+    },
+    {
+     "file": "desireofages_70_white_64kb.mp3",
+     "number": 70,
+     "title": "\"The Least of These My Brethren\"",
+     "seconds": 759,
+     "size": 6188709
+    },
+    {
+     "file": "desireofages_71_white_64kb.mp3",
+     "number": 71,
+     "title": "A Servant of Servants",
+     "seconds": 1388,
+     "size": 11221983
+    },
+    {
+     "file": "desireofages_72_white_64kb.mp3",
+     "number": 72,
+     "title": "\"In Remembrance of Me\"",
+     "seconds": 1246,
+     "size": 10090067
+    },
+    {
+     "file": "desireofages_73_white_64kb.mp3",
+     "number": 73,
+     "title": "\"Let Not Your Heart Be Troubled\"",
+     "seconds": 2588,
+     "size": 20832746
+    },
+    {
+     "file": "desireofages_74_white_64kb.mp3",
+     "number": 74,
+     "title": "Gethsemane",
+     "seconds": 1465,
+     "size": 11844099
+    },
+    {
+     "file": "desireofages_75_white_64kb.mp3",
+     "number": 75,
+     "title": "Before Annas and the Court of Caiaphas",
+     "seconds": 2092,
+     "size": 16860678
+    },
+    {
+     "file": "desireofages_76_white_64kb.mp3",
+     "number": 76,
+     "title": "Judas",
+     "seconds": 994,
+     "size": 8069913
+    },
+    {
+     "file": "desireofages_77_white_64kb.mp3",
+     "number": 77,
+     "title": "In Pilate's Judgment Hall",
+     "seconds": 2460,
+     "size": 19811897
+    },
+    {
+     "file": "desireofages_78_white_64kb.mp3",
+     "number": 78,
+     "title": "Calvary",
+     "seconds": 2235,
+     "size": 18011602
+    },
+    {
+     "file": "desireofages_79_white_64kb.mp3",
+     "number": 79,
+     "title": "\"It is Finished\"",
+     "seconds": 1038,
+     "size": 8422618
+    },
+    {
+     "file": "desireofages_80_white_64kb.mp3",
+     "number": 80,
+     "title": "In Joseph's Tomb",
+     "seconds": 1407,
+     "size": 11377196
+    },
+    {
+     "file": "desireofages_81_white_64kb.mp3",
+     "number": 81,
+     "title": "\"The Lord is Risen\"",
+     "seconds": 908,
+     "size": 7380025
+    },
+    {
+     "file": "desireofages_82_white_64kb.mp3",
+     "number": 82,
+     "title": "\"Why Weepest Thou?\"",
+     "seconds": 743,
+     "size": 6061091
+    },
+    {
+     "file": "desireofages_83_white_64kb.mp3",
+     "number": 83,
+     "title": "The Walk to Emmaus",
+     "seconds": 648,
+     "size": 5299223
+    },
+    {
+     "file": "desireofages_84_white_64kb.mp3",
+     "number": 84,
+     "title": "\"Peace Be Unto You\"",
+     "seconds": 818,
+     "size": 6662508
+    },
+    {
+     "file": "desireofages_85_white_64kb.mp3",
+     "number": 85,
+     "title": "By the Sea Once More",
+     "seconds": 1005,
+     "size": 8158416
+    },
+    {
+     "file": "desireofages_86_white_64kb.mp3",
+     "number": 86,
+     "title": "Go Teach All Nations",
+     "seconds": 1626,
+     "size": 13132083
+    },
+    {
+     "file": "desireofages_87_white_64kb.mp3",
+     "number": 87,
+     "title": "\"My Father, and Your Father\"",
+     "seconds": 822,
+     "size": 6692431
+    }
+   ]
+  },
+  {
+   "id": "great_controversy",
+   "title": "The Great Controversy",
+   "iaId": "greatcontroversy_1510_librivox",
+   "credit": "The Great Controversy by Ellen G. White. LibriVox public-domain recording.",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "chapters": [
+    {
+     "file": "greatcontroversy_00_white_64kb.mp3",
+     "number": 0,
+     "title": "Preface",
+     "seconds": 259,
+     "size": 2075136
+    },
+    {
+     "file": "greatcontroversy_01_white_64kb.mp3",
+     "number": 1,
+     "title": "Introduction",
+     "seconds": 985,
+     "size": 7881728
+    },
+    {
+     "file": "greatcontroversy_02_white_64kb.mp3",
+     "number": 2,
+     "title": "The Destruction of Jerusalem",
+     "seconds": 2581,
+     "size": 20649984
+    },
+    {
+     "file": "greatcontroversy_03_white_64kb.mp3",
+     "number": 3,
+     "title": "Persecution in the First Centuries",
+     "seconds": 1164,
+     "size": 9315328
+    },
+    {
+     "file": "greatcontroversy_04_white_64kb.mp3",
+     "number": 4,
+     "title": "The Apostasy",
+     "seconds": 1433,
+     "size": 11466240
+    },
+    {
+     "file": "greatcontroversy_05_white_64kb.mp3",
+     "number": 5,
+     "title": "The Waldenses",
+     "seconds": 2089,
+     "size": 16714752
+    },
+    {
+     "file": "greatcontroversy_06_white_64kb.mp3",
+     "number": 6,
+     "title": "John Wycliffe",
+     "seconds": 2050,
+     "size": 16408576
+    },
+    {
+     "file": "greatcontroversy_07_white_64kb.mp3",
+     "number": 7,
+     "title": "Huss and Jerome",
+     "seconds": 2781,
+     "size": 22252544
+    },
+    {
+     "file": "greatcontroversy_08_white_64kb.mp3",
+     "number": 8,
+     "title": "Luther's Separation From Rome",
+     "seconds": 2988,
+     "size": 23908352
+    },
+    {
+     "file": "greatcontroversy_09_white_64kb.mp3",
+     "number": 9,
+     "title": "Luther Before the Diet",
+     "seconds": 3105,
+     "size": 24843776
+    },
+    {
+     "file": "greatcontroversy_10_white_64kb.mp3",
+     "number": 10,
+     "title": "The Swiss Reformer",
+     "seconds": 1627,
+     "size": 13017088
+    },
+    {
+     "file": "greatcontroversy_11_white_64kb.mp3",
+     "number": 11,
+     "title": "Progress of Reform in Germany",
+     "seconds": 1466,
+     "size": 11736064
+    },
+    {
+     "file": "greatcontroversy_12_white_64kb.mp3",
+     "number": 12,
+     "title": "Protest of the Princes",
+     "seconds": 1758,
+     "size": 14068224
+    },
+    {
+     "file": "greatcontroversy_13_white_64kb.mp3",
+     "number": 13,
+     "title": "The French Reformation",
+     "seconds": 3341,
+     "size": 26729984
+    },
+    {
+     "file": "greatcontroversy_14_white_64kb.mp3",
+     "number": 14,
+     "title": "The Netherlands and Scandinavia",
+     "seconds": 952,
+     "size": 7622656
+    },
+    {
+     "file": "greatcontroversy_15_white_64kb.mp3",
+     "number": 15,
+     "title": "Later English Reformers",
+     "seconds": 2423,
+     "size": 19391488
+    },
+    {
+     "file": "greatcontroversy_16_white_64kb.mp3",
+     "number": 16,
+     "title": "The Bible and the French Revolution",
+     "seconds": 2903,
+     "size": 23229952
+    },
+    {
+     "file": "greatcontroversy_17_white_64kb.mp3",
+     "number": 17,
+     "title": "The Pilgrim Fathers",
+     "seconds": 1167,
+     "size": 9338368
+    },
+    {
+     "file": "greatcontroversy_18_white_64kb.mp3",
+     "number": 18,
+     "title": "Heralds of the Morning",
+     "seconds": 2107,
+     "size": 16861696
+    },
+    {
+     "file": "greatcontroversy_19_white_64kb.mp3",
+     "number": 19,
+     "title": "An American Reformer",
+     "seconds": 3166,
+     "size": 25334784
+    },
+    {
+     "file": "greatcontroversy_20_white_64kb.mp3",
+     "number": 20,
+     "title": "Light Through Darkness",
+     "seconds": 1422,
+     "size": 11384320
+    },
+    {
+     "file": "greatcontroversy_21_white_64kb.mp3",
+     "number": 21,
+     "title": "A Great Religious Awakening",
+     "seconds": 2392,
+     "size": 19139584
+    },
+    {
+     "file": "greatcontroversy_22_white_64kb.mp3",
+     "number": 22,
+     "title": "A Warning Rejected",
+     "seconds": 1933,
+     "size": 15469056
+    },
+    {
+     "file": "greatcontroversy_23_white_64kb.mp3",
+     "number": 23,
+     "title": "Prophecies Fulfilled",
+     "seconds": 2196,
+     "size": 17576448
+    },
+    {
+     "file": "greatcontroversy_24_white_64kb.mp3",
+     "number": 24,
+     "title": "What Is the Sanctuary?",
+     "seconds": 1737,
+     "size": 13902336
+    },
+    {
+     "file": "greatcontroversy_25_white_64kb.mp3",
+     "number": 25,
+     "title": "In the Holy of Holies",
+     "seconds": 1118,
+     "size": 8950272
+    },
+    {
+     "file": "greatcontroversy_26_white_64kb.mp3",
+     "number": 26,
+     "title": "God's Law Immutable",
+     "seconds": 2162,
+     "size": 17303040
+    },
+    {
+     "file": "greatcontroversy_27_white_64kb.mp3",
+     "number": 27,
+     "title": "A Work of Reform",
+     "seconds": 1202,
+     "size": 9624064
+    },
+    {
+     "file": "greatcontroversy_28_white_64kb.mp3",
+     "number": 28,
+     "title": "Modern Revivals",
+     "seconds": 2284,
+     "size": 18279424
+    },
+    {
+     "file": "greatcontroversy_29_white_64kb.mp3",
+     "number": 29,
+     "title": "The Investigative Judgement",
+     "seconds": 1584,
+     "size": 12674048
+    },
+    {
+     "file": "greatcontroversy_30_white_64kb.mp3",
+     "number": 30,
+     "title": "The Origin of Evil",
+     "seconds": 1623,
+     "size": 12986368
+    },
+    {
+     "file": "greatcontroversy_31_white_64kb.mp3",
+     "number": 31,
+     "title": "Enmity Between Man and Satan",
+     "seconds": 765,
+     "size": 6124544
+    },
+    {
+     "file": "greatcontroversy_32_white_64kb.mp3",
+     "number": 32,
+     "title": "Agency of Evil Spirits",
+     "seconds": 804,
+     "size": 6434304
+    },
+    {
+     "file": "greatcontroversy_33_white_64kb.mp3",
+     "number": 33,
+     "title": "Snares of Satan",
+     "seconds": 1569,
+     "size": 12560384
+    },
+    {
+     "file": "greatcontroversy_34_white_64kb.mp3",
+     "number": 34,
+     "title": "The First Great Deception",
+     "seconds": 2389,
+     "size": 19118080
+    },
+    {
+     "file": "greatcontroversy_35_white_64kb.mp3",
+     "number": 35,
+     "title": "Spiritualism",
+     "seconds": 1389,
+     "size": 11117056
+    },
+    {
+     "file": "greatcontroversy_36_white_64kb.mp3",
+     "number": 36,
+     "title": "Aims of the Papacy",
+     "seconds": 2301,
+     "size": 18414592
+    },
+    {
+     "file": "greatcontroversy_37_white_64kb.mp3",
+     "number": 37,
+     "title": "The Impending Conflict",
+     "seconds": 1365,
+     "size": 10925056
+    },
+    {
+     "file": "greatcontroversy_38_white_64kb.mp3",
+     "number": 38,
+     "title": "The Scriptures a Safeguard",
+     "seconds": 1198,
+     "size": 9591296
+    },
+    {
+     "file": "greatcontroversy_39_white_64kb.mp3",
+     "number": 39,
+     "title": "The Final Warning",
+     "seconds": 1166,
+     "size": 9331712
+    },
+    {
+     "file": "greatcontroversy_40_white_64kb.mp3",
+     "number": 40,
+     "title": "The Time of Trouble",
+     "seconds": 2685,
+     "size": 21488128
+    },
+    {
+     "file": "greatcontroversy_41_white_64kb.mp3",
+     "number": 41,
+     "title": "God's People Delivered",
+     "seconds": 2152,
+     "size": 17219584
+    },
+    {
+     "file": "greatcontroversy_42_white_64kb.mp3",
+     "number": 42,
+     "title": "Desolation of the Earth",
+     "seconds": 1051,
+     "size": 8413184
+    },
+    {
+     "file": "greatcontroversy_43_white_64kb.mp3",
+     "number": 43,
+     "title": "The Controversy Ended",
+     "seconds": 2114,
+     "size": 16920576
+    },
+    {
+     "file": "greatcontroversy_44_white_64kb.mp3",
+     "number": 44,
+     "title": "Appendix",
+     "seconds": 2455,
+     "size": 19643392
+    }
+   ]
+  },
+  {
+   "id": "christs_object_lessons",
+   "title": "Christ's Object Lessons",
+   "iaId": "christsobjectlessons_1803_librivox",
+   "credit": "Christ's Object Lessons by Ellen G. White. LibriVox public-domain recording.",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "chapters": [
+    {
+     "file": "christsobjectlessons_00_white_64kb.mp3",
+     "number": 0,
+     "title": "Preface",
+     "seconds": 123,
+     "size": 986313
+    },
+    {
+     "file": "christsobjectlessons_01_white_64kb.mp3",
+     "number": 1,
+     "title": "Teaching In Parables",
+     "seconds": 829,
+     "size": 6645085
+    },
+    {
+     "file": "christsobjectlessons_02_white_64kb.mp3",
+     "number": 2,
+     "title": "The Sower Went Forth to Sow",
+     "seconds": 2922,
+     "size": 23405491
+    },
+    {
+     "file": "christsobjectlessons_03_white_64kb.mp3",
+     "number": 3,
+     "title": "First the Blade, then the Ear",
+     "seconds": 687,
+     "size": 5503971
+    },
+    {
+     "file": "christsobjectlessons_04_white_64kb.mp3",
+     "number": 4,
+     "title": "Tares",
+     "seconds": 486,
+     "size": 3894869
+    },
+    {
+     "file": "christsobjectlessons_05_white_64kb.mp3",
+     "number": 5,
+     "title": "Like a Grain of Mustard Seed",
+     "seconds": 430,
+     "size": 3445555
+    },
+    {
+     "file": "christsobjectlessons_06_white_64kb.mp3",
+     "number": 6,
+     "title": "Other Lessons from Seed-Sowing",
+     "seconds": 932,
+     "size": 7465743
+    },
+    {
+     "file": "christsobjectlessons_07_white_64kb.mp3",
+     "number": 7,
+     "title": "Like Unto Leaven",
+     "seconds": 666,
+     "size": 5336189
+    },
+    {
+     "file": "christsobjectlessons_08_white_64kb.mp3",
+     "number": 8,
+     "title": "Hidden Treasure",
+     "seconds": 1195,
+     "size": 9573095
+    },
+    {
+     "file": "christsobjectlessons_09_white_64kb.mp3",
+     "number": 9,
+     "title": "The Pearl",
+     "seconds": 712,
+     "size": 5707702
+    },
+    {
+     "file": "christsobjectlessons_10_white_64kb.mp3",
+     "number": 10,
+     "title": "The Net",
+     "seconds": 162,
+     "size": 1299051
+    },
+    {
+     "file": "christsobjectlessons_11_white_64kb.mp3",
+     "number": 11,
+     "title": "Things New and Old",
+     "seconds": 1099,
+     "size": 8803076
+    },
+    {
+     "file": "christsobjectlessons_12_white_64kb.mp3",
+     "number": 12,
+     "title": "Asking to Give",
+     "seconds": 1146,
+     "size": 9181075
+    },
+    {
+     "file": "christsobjectlessons_13_white_64kb.mp3",
+     "number": 13,
+     "title": "Two Worshipers",
+     "seconds": 1390,
+     "size": 11137197
+    },
+    {
+     "file": "christsobjectlessons_14_white_64kb.mp3",
+     "number": 14,
+     "title": "Shall not God Avenge His Own?",
+     "seconds": 1692,
+     "size": 13553968
+    },
+    {
+     "file": "christsobjectlessons_15_white_64kb.mp3",
+     "number": 15,
+     "title": "This Man Receiveth Sinners",
+     "seconds": 1313,
+     "size": 10518012
+    },
+    {
+     "file": "christsobjectlessons_16_white_64kb.mp3",
+     "number": 16,
+     "title": "Lost and Is Found",
+     "seconds": 1229,
+     "size": 9850063
+    },
+    {
+     "file": "christsobjectlessons_17_white_64kb.mp3",
+     "number": 17,
+     "title": "Spare It This Year Also",
+     "seconds": 641,
+     "size": 5139978
+    },
+    {
+     "file": "christsobjectlessons_18_white_64kb.mp3",
+     "number": 18,
+     "title": "Go Into the Highways and Hedges",
+     "seconds": 2135,
+     "size": 17104109
+    },
+    {
+     "file": "christsobjectlessons_19_white_64kb.mp3",
+     "number": 19,
+     "title": "The Measure of Forgiveness",
+     "seconds": 823,
+     "size": 6598863
+    },
+    {
+     "file": "christsobjectlessons_20_white_64kb.mp3",
+     "number": 20,
+     "title": "Gain That Is Loss",
+     "seconds": 943,
+     "size": 7555473
+    },
+    {
+     "file": "christsobjectlessons_21_white_64kb.mp3",
+     "number": 21,
+     "title": "A Great Gulf Fixed",
+     "seconds": 1216,
+     "size": 9742123
+    },
+    {
+     "file": "christsobjectlessons_22_white_64kb.mp3",
+     "number": 22,
+     "title": "Saying and Doing",
+     "seconds": 1157,
+     "size": 9267054
+    },
+    {
+     "file": "christsobjectlessons_23_white_64kb.mp3",
+     "number": 23,
+     "title": "The Lord's Vineyard",
+     "seconds": 2385,
+     "size": 19105823
+    },
+    {
+     "file": "christsobjectlessons_24_white_64kb.mp3",
+     "number": 24,
+     "title": "Without a Wedding Garment",
+     "seconds": 1249,
+     "size": 10005708
+    },
+    {
+     "file": "christsobjectlessons_25_white_64kb.mp3",
+     "number": 25,
+     "title": "Talents, Part 1",
+     "seconds": 2194,
+     "size": 17578324
+    },
+    {
+     "file": "christsobjectlessons_26_white_64kb.mp3",
+     "number": 26,
+     "title": "Talents, Part 2",
+     "seconds": 1959,
+     "size": 15694163
+    },
+    {
+     "file": "christsobjectlessons_27_white_64kb.mp3",
+     "number": 27,
+     "title": "Friends by the Mammon of Unrighteousness",
+     "seconds": 878,
+     "size": 7034407
+    },
+    {
+     "file": "christsobjectlessons_28_white_64kb.mp3",
+     "number": 28,
+     "title": "Who Is My Neighbour?",
+     "seconds": 1360,
+     "size": 10899565
+    },
+    {
+     "file": "christsobjectlessons_29_white_64kb.mp3",
+     "number": 29,
+     "title": "The Reward of Grace",
+     "seconds": 1445,
+     "size": 11575034
+    },
+    {
+     "file": "christsobjectlessons_30_white_64kb.mp3",
+     "number": 30,
+     "title": "To Meet the Bridegroom",
+     "seconds": 1433,
+     "size": 11479229
+    },
+    {
+     "file": "christsobjectlessons_31_white_64kb.mp3",
+     "number": 31,
+     "title": "The Marriage Feast",
+     "seconds": 148,
+     "size": 1190074
+    }
+   ]
+  },
+  {
+   "id": "education",
+   "title": "Education",
+   "iaId": "education_1502_librivox",
+   "credit": "Education by Ellen G. White. LibriVox public-domain recording.",
+   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "chapters": [
+    {
+     "file": "education_01_white_64kb.mp3",
+     "number": 1,
+     "title": "First Principles: Source and Aim of True Education",
+     "seconds": 804,
+     "size": 6440448
+    },
+    {
+     "file": "education_02_white_64kb.mp3",
+     "number": 2,
+     "title": "First Principles: The Eden School",
+     "seconds": 327,
+     "size": 2625024
+    },
+    {
+     "file": "education_03_white_64kb.mp3",
+     "number": 3,
+     "title": "First Principles: The Knowledge of Good and Evil",
+     "seconds": 574,
+     "size": 4597248
+    },
+    {
+     "file": "education_04_white_64kb.mp3",
+     "number": 4,
+     "title": "First Principles: Relation of Education to Redemption",
+     "seconds": 355,
+     "size": 2842112
+    },
+    {
+     "file": "education_05_white_64kb.mp3",
+     "number": 5,
+     "title": "Illustrations: The Education of Israel",
+     "seconds": 1100,
+     "size": 8808960
+    },
+    {
+     "file": "education_06_white_64kb.mp3",
+     "number": 6,
+     "title": "Illustrations: The Schools of the Prophets",
+     "seconds": 539,
+     "size": 4316160
+    },
+    {
+     "file": "education_07_white_64kb.mp3",
+     "number": 7,
+     "title": "Illustrations: Lives of Great Men",
+     "seconds": 2319,
+     "size": 18557952
+    },
+    {
+     "file": "education_08_white_64kb.mp3",
+     "number": 8,
+     "title": "The Master Teacher: The Teacher Sent From God",
+     "seconds": 1345,
+     "size": 10765824
+    },
+    {
+     "file": "education_09_white_64kb.mp3",
+     "number": 9,
+     "title": "The Master Teacher: An Illustration of His Methods",
+     "seconds": 1423,
+     "size": 11390976
+    },
+    {
+     "file": "education_10_white_64kb.mp3",
+     "number": 10,
+     "title": "Nature Teaching: God in Nature",
+     "seconds": 370,
+     "size": 2962432
+    },
+    {
+     "file": "education_11_white_64kb.mp3",
+     "number": 11,
+     "title": "Nature Teaching: Lessons of Life",
+     "seconds": 1210,
+     "size": 9688576
+    },
+    {
+     "file": "education_12_white_64kb.mp3",
+     "number": 12,
+     "title": "Nature Teaching: Other Object Lessons",
+     "seconds": 873,
+     "size": 6990336
+    },
+    {
+     "file": "education_13_white_64kb.mp3",
+     "number": 13,
+     "title": "The Bible as an Educator: Mental and Spiritual Culture",
+     "seconds": 570,
+     "size": 4562944
+    },
+    {
+     "file": "education_14_white_64kb.mp3",
+     "number": 14,
+     "title": "The Bible as an Educator: Science and the Bible",
+     "seconds": 634,
+     "size": 5079040
+    },
+    {
+     "file": "education_15_white_64kb.mp3",
+     "number": 15,
+     "title": "The Bible as an Educator: Business Principles and Methods",
+     "seconds": 912,
+     "size": 7301120
+    },
+    {
+     "file": "education_16_white_64kb.mp3",
+     "number": 16,
+     "title": "The Bible as an Educator: Bible Biographies",
+     "seconds": 1153,
+     "size": 9232896
+    },
+    {
+     "file": "education_17_white_64kb.mp3",
+     "number": 17,
+     "title": "The Bible as an Educator: Poetry and Song",
+     "seconds": 827,
+     "size": 6620672
+    },
+    {
+     "file": "education_18_white_64kb.mp3",
+     "number": 18,
+     "title": "The Bible as an Educator: Mysteries of the Bible",
+     "seconds": 528,
+     "size": 4230144
+    },
+    {
+     "file": "education_19_white_64kb.mp3",
+     "number": 19,
+     "title": "The Bible as an Educator: History and Prophesy",
+     "seconds": 1473,
+     "size": 11789312
+    },
+    {
+     "file": "education_20_white_64kb.mp3",
+     "number": 20,
+     "title": "The Bible as an Educator: Bible Teaching and Study",
+     "seconds": 905,
+     "size": 7242240
+    },
+    {
+     "file": "education_21_white_64kb.mp3",
+     "number": 21,
+     "title": "Physical Culture: Study of Physiology",
+     "seconds": 748,
+     "size": 5991936
+    },
+    {
+     "file": "education_22_white_64kb.mp3",
+     "number": 22,
+     "title": "Physical Culture: Temperance and Dietetics",
+     "seconds": 563,
+     "size": 4508160
+    },
+    {
+     "file": "education_23_white_64kb.mp3",
+     "number": 23,
+     "title": "Physical Culture: Recreation",
+     "seconds": 825,
+     "size": 6603776
+    },
+    {
+     "file": "education_24_white_64kb.mp3",
+     "number": 24,
+     "title": "Physical Culture: Manual Training",
+     "seconds": 1065,
+     "size": 8527360
+    },
+    {
+     "file": "education_25_white_64kb.mp3",
+     "number": 25,
+     "title": "Character Building: Education and Character",
+     "seconds": 597,
+     "size": 4778496
+    },
+    {
+     "file": "education_26_white_64kb.mp3",
+     "number": 26,
+     "title": "Character Building: Methods of Teaching",
+     "seconds": 1146,
+     "size": 9175040
+    },
+    {
+     "file": "education_27_white_64kb.mp3",
+     "number": 27,
+     "title": "Character Building: Deportment",
+     "seconds": 662,
+     "size": 5301248
+    },
+    {
+     "file": "education_28_white_64kb.mp3",
+     "number": 28,
+     "title": "Character Building: Relation of Dress to Education",
+     "seconds": 455,
+     "size": 3642368
+    },
+    {
+     "file": "education_29_white_64kb.mp3",
+     "number": 29,
+     "title": "Character Building: The Sabbath",
+     "seconds": 341,
+     "size": 2733568
+    },
+    {
+     "file": "education_30_white_64kb.mp3",
+     "number": 30,
+     "title": "Character Building: Faith and Prayer",
+     "seconds": 760,
+     "size": 6083072
+    },
+    {
+     "file": "education_31_white_64kb.mp3",
+     "number": 31,
+     "title": "Character Building: The Lifework",
+     "seconds": 1197,
+     "size": 9577984
+    },
+    {
+     "file": "education_32_white_64kb.mp3",
+     "number": 32,
+     "title": "The Underteacher: Preparation",
+     "seconds": 652,
+     "size": 5218304
+    },
+    {
+     "file": "education_33_white_64kb.mp3",
+     "number": 33,
+     "title": "The Underteacher: Co-operation",
+     "seconds": 477,
+     "size": 3819520
+    },
+    {
+     "file": "education_34_white_64kb.mp3",
+     "number": 34,
+     "title": "The Underteacher: Discipline",
+     "seconds": 897,
+     "size": 7177728
+    },
+    {
+     "file": "education_35_white_64kb.mp3",
+     "number": 35,
+     "title": "The Higher Course: The School of the Hereafter",
+     "seconds": 771,
+     "size": 6171648
+    }
+   ]
+  }
+ ]
+}

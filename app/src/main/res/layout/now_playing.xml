@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/black" android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <TextView android:id="@+id/workTitle"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/yellow" android:textSize="@dimen/text_title"
+            android:accessibilityHeading="true" android:textStyle="bold" />
+
+        <TextView android:id="@+id/trackTitle"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/white" android:textSize="@dimen/text_track" android:textStyle="bold" />
+
+        <TextView android:id="@+id/note"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/white" android:textSize="@dimen/text_status" />
+
+        <TextView android:id="@+id/status"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/yellow" android:textSize="@dimen/text_status" />
+
+        <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:minHeight="16dp" />
+
+        <Button android:id="@+id/playPause" style="@style/HugeButton" android:text="@string/play" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/previous" style="@style/BigButton"
+                android:layout_width="0dp" android:layout_weight="1" android:text="@string/previous" />
+            <Button android:id="@+id/next" style="@style/BigButton"
+                android:layout_width="0dp" android:layout_weight="1" android:text="@string/next" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/back30" style="@style/BigButton"
+                android:layout_width="0dp" android:layout_weight="1" android:text="@string/back30" />
+            <Button android:id="@+id/choose" style="@style/BigButton"
+                android:layout_width="0dp" android:layout_weight="1" android:text="@string/choose" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

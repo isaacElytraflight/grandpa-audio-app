@@ -1,0 +1,1828 @@
+<?xml version="1.0" ?><rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:creativeCommons="http://backend.userland.com/creativeCommonsRssModule" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<channel>
+  <title><![CDATA[Bible (ASV), Complete by American Standard Version]]></title>
+  <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+  <atom:link rel="self" href="https://librivox.org/rss/15545" />
+  <description><![CDATA[What can be said?  It's the ASV Bible, copyrighted 1901 by Thomas Nelson & Sons.  I have previously recorded the New Living Translation of the Bible and would now like to do this version in order to make the Holy Scriptures more available on LibriVox. (Summary by the reader)]]></description>
+  <!--<genre>project element=Genre</genre>-->
+  <language><![CDATA[en]]></language>
+  <itunes:type>serial</itunes:type>
+  <itunes:author>LibriVox</itunes:author>
+  <itunes:summary><![CDATA[What can be said?  It's the ASV Bible, copyrighted 1901 by Thomas Nelson & Sons.  I have previously recorded the New Living Translation of the Bible and would now like to do this version in order to make the Holy Scriptures more available on LibriVox. (Summary by the reader)]]></itunes:summary>
+  <itunes:owner>
+    <itunes:name>LibriVox</itunes:name>
+    <itunes:email>info@librivox.org</itunes:email>
+  </itunes:owner>
+  <itunes:category text="Arts">
+    <itunes:category text="Literature" />
+  </itunes:category>
+  <itunes:image href="https://archive.org/download/bible_asv_complete_2112_librivox/bibleasv_2201.jpg" />  <!-- file loop -->
+    <item>
+    <title><![CDATA[Genesis 1-14]]></title>
+    <itunes:episode><![CDATA[1]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_001_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:08:05]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_001_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Genesis 15-25]]></title>
+    <itunes:episode><![CDATA[2]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_002_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:03:05]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_002_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Genesis 26-35]]></title>
+    <itunes:episode><![CDATA[3]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_003_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:05:36]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_003_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Genesis 36-44]]></title>
+    <itunes:episode><![CDATA[4]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_004_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:00:09]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_004_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Genesis 45-50]]></title>
+    <itunes:episode><![CDATA[5]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_005_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:36:26]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_005_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Exodus 1-11]]></title>
+    <itunes:episode><![CDATA[6]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_006_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:02:18]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_006_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Exodus 12-22]]></title>
+    <itunes:episode><![CDATA[7]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_007_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:08:44]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_007_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Exodus 23-32]]></title>
+    <itunes:episode><![CDATA[8]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_008_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:09:17]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_008_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Exodus 33-40]]></title>
+    <itunes:episode><![CDATA[9]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_009_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:55:19]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_009_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Leviticus 1-11]]></title>
+    <itunes:episode><![CDATA[10]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_010_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:06:08]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_010_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Leviticus 12-20]]></title>
+    <itunes:episode><![CDATA[11]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_011_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:07:38]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_011_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Leviticus 21-27]]></title>
+    <itunes:episode><![CDATA[12]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_012_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:55:01]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_012_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Numbers 1-7]]></title>
+    <itunes:episode><![CDATA[13]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_013_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:06:18]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_013_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Numbers 8-16]]></title>
+    <itunes:episode><![CDATA[14]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_014_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:02:33]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_014_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Numbers 17-26]]></title>
+    <itunes:episode><![CDATA[15]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_015_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:05:48]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_015_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Numbers 27-36]]></title>
+    <itunes:episode><![CDATA[16]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_016_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:03:29]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_016_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Deuteronomy 1-09]]></title>
+    <itunes:episode><![CDATA[17]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_017_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:07:38]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_017_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Deuteronomy 10-21]]></title>
+    <itunes:episode><![CDATA[18]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_018_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:07:34]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_018_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Deuteronomy 22-30]]></title>
+    <itunes:episode><![CDATA[19]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_019_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:58:07]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_019_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Deuteronomy 31-34]]></title>
+    <itunes:episode><![CDATA[20]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_020_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:26:07]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_020_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Joshua 1-12]]></title>
+    <itunes:episode><![CDATA[21]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_021_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:11:29]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_021_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Joshua 13-24]]></title>
+    <itunes:episode><![CDATA[22]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_022_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:12:00]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_022_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Judges 1-10]]></title>
+    <itunes:episode><![CDATA[23]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_023_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:08:35]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_023_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Judges 11-21]]></title>
+    <itunes:episode><![CDATA[24]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_024_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:08:18]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_024_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Ruth 1-4]]></title>
+    <itunes:episode><![CDATA[25]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_025_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:18:51]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_025_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Samuel 1-12]]></title>
+    <itunes:episode><![CDATA[26]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_026_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:04:03]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_026_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Samuel 13-21]]></title>
+    <itunes:episode><![CDATA[27]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_027_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:06:42]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_027_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Samuel 22-31]]></title>
+    <itunes:episode><![CDATA[28]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_028_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:55:54]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_028_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 Samuel 1-12]]></title>
+    <itunes:episode><![CDATA[29]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_029_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:06:02]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_029_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 Samuel 13-20]]></title>
+    <itunes:episode><![CDATA[30]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_030_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:03:21]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_030_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 Samuel 21-24]]></title>
+    <itunes:episode><![CDATA[31]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_031_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:27:10]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_031_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Kings 1-7]]></title>
+    <itunes:episode><![CDATA[32]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_032_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:57:30]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_032_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Kings 8-15]]></title>
+    <itunes:episode><![CDATA[33]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_033_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:10:27]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_033_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Kings 16-22]]></title>
+    <itunes:episode><![CDATA[34]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_034_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:57:45]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_034_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 Kings 1-9]]></title>
+    <itunes:episode><![CDATA[35]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_035_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:02:18]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_035_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 Kings 10-18]]></title>
+    <itunes:episode><![CDATA[36]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_036_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:03:01]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_036_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 Kings 19-25]]></title>
+    <itunes:episode><![CDATA[37]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_037_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:47:00]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_037_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Chronicles 1-10]]></title>
+    <itunes:episode><![CDATA[38]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_038_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:08:55]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_038_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Chronicles 11-22]]></title>
+    <itunes:episode><![CDATA[39]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_039_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:04:32]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_039_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Chronicles 23-29]]></title>
+    <itunes:episode><![CDATA[40]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_040_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:43:10]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_040_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 Chronicles 1-14]]></title>
+    <itunes:episode><![CDATA[41]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_041_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:09:10]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_041_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 Chronicles 15-26]]></title>
+    <itunes:episode><![CDATA[42]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_042_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:07:34]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_042_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 Chronicles 27-36]]></title>
+    <itunes:episode><![CDATA[43]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_043_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:08:02]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_043_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Ezra]]></title>
+    <itunes:episode><![CDATA[44]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_044_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:00:31]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_044_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Nehemiah 1-10]]></title>
+    <itunes:episode><![CDATA[45]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_045_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:01:27]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_045_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Nehemiah 11-13]]></title>
+    <itunes:episode><![CDATA[46]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_046_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:22:29]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_046_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Esther 1-10]]></title>
+    <itunes:episode><![CDATA[47]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_047_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:44:12]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_047_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Job 1-20]]></title>
+    <itunes:episode><![CDATA[48]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_048_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:08:08]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_048_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Job 21-32]]></title>
+    <itunes:episode><![CDATA[49]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_049_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:38:45]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_049_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Job 33-42]]></title>
+    <itunes:episode><![CDATA[50]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_050_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:38:49]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_050_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Psalms 1-33]]></title>
+    <itunes:episode><![CDATA[51]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_051_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:09:45]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_051_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Psalms 34-61]]></title>
+    <itunes:episode><![CDATA[52]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_052_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:09:22]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_052_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Psalms 62-85]]></title>
+    <itunes:episode><![CDATA[53]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_053_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:08:14]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_053_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Psalms 86-110]]></title>
+    <itunes:episode><![CDATA[54]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_054_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:11:35]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_054_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Psalms 111-139]]></title>
+    <itunes:episode><![CDATA[55]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_055_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:02:55]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_055_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Psalms 140-150]]></title>
+    <itunes:episode><![CDATA[56]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_056_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:21:07]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_056_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Proverbs 1-18]]></title>
+    <itunes:episode><![CDATA[57]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_057_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:09:55]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_057_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Proverbs 19-31]]></title>
+    <itunes:episode><![CDATA[58]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_058_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:54:57]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_058_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Ecclesiastes 1-12]]></title>
+    <itunes:episode><![CDATA[59]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_059_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:43:30]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_059_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Song of Solomon 1-8]]></title>
+    <itunes:episode><![CDATA[60]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_060_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:21:40]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_060_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Isaiah 1-15]]></title>
+    <itunes:episode><![CDATA[61]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_061_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:06:40]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_061_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Isaiah 16-32]]></title>
+    <itunes:episode><![CDATA[62]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_062_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:10:22]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_062_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Isaiah 33-45]]></title>
+    <itunes:episode><![CDATA[63]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_063_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:08:28]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_063_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Isaiah 46-61]]></title>
+    <itunes:episode><![CDATA[64]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_064_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:05:15]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_064_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Isaiah 62-66]]></title>
+    <itunes:episode><![CDATA[65]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_065_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:22:59]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_065_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Jeremiah 1-10]]></title>
+    <itunes:episode><![CDATA[66]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_066_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:06:12]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_066_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Jeremiah 11-22]]></title>
+    <itunes:episode><![CDATA[67]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_067_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:04:38]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_067_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Jeremiah 23-32]]></title>
+    <itunes:episode><![CDATA[68]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_068_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:11:03]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_068_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Jeremiah 33-44]]></title>
+    <itunes:episode><![CDATA[69]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_069_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:10:05]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_069_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Jeremiah 45-52]]></title>
+    <itunes:episode><![CDATA[70]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_070_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:03:44]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_070_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Lamentations 1-5]]></title>
+    <itunes:episode><![CDATA[71]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_071_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:27:30]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_071_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Ezekiel 1-14]]></title>
+    <itunes:episode><![CDATA[72]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_072_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:10:58]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_072_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Ezekiel 15-23]]></title>
+    <itunes:episode><![CDATA[73]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_073_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:10:08]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_073_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Ezekiel 24-35]]></title>
+    <itunes:episode><![CDATA[74]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_074_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:11:21]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_074_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Ezekiel 36-44]]></title>
+    <itunes:episode><![CDATA[75]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_075_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:04:31]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_075_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Ezekiel 45-48]]></title>
+    <itunes:episode><![CDATA[76]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_076_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:25:47]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_076_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Daniel 1-8]]></title>
+    <itunes:episode><![CDATA[77]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_077_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:02:29]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_077_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Daniel 9-12]]></title>
+    <itunes:episode><![CDATA[78]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_078_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:28:31]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_078_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Hosea 1-14]]></title>
+    <itunes:episode><![CDATA[79]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_079_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:42:38]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_079_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Joel 1-3]]></title>
+    <itunes:episode><![CDATA[80]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_080_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:15:51]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_080_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Amos 1-9]]></title>
+    <itunes:episode><![CDATA[81]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_081_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:34:31]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_081_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Obadiah 1]]></title>
+    <itunes:episode><![CDATA[82]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_082_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:05:25]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_082_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Jonah 1-4]]></title>
+    <itunes:episode><![CDATA[83]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_083_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:10:49]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_083_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Micah 1-7]]></title>
+    <itunes:episode><![CDATA[84]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_084_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:25:48]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_084_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Nahum 1-3]]></title>
+    <itunes:episode><![CDATA[85]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_085_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:11:07]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_085_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Habakkuk 1-3]]></title>
+    <itunes:episode><![CDATA[86]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_086_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:12:52]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_086_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Zephaniah 1-3]]></title>
+    <itunes:episode><![CDATA[87]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_087_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:13:42]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_087_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Haggai 1-2]]></title>
+    <itunes:episode><![CDATA[88]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_088_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:09:07]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_088_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Zechariah 1-14]]></title>
+    <itunes:episode><![CDATA[89]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_089_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:51:52]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_089_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Malachi 1-4]]></title>
+    <itunes:episode><![CDATA[90]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_090_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:15:24]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_090_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Matthew 1-12]]></title>
+    <itunes:episode><![CDATA[91]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_091_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:11:15]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_091_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Matthew 13-22]]></title>
+    <itunes:episode><![CDATA[92]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_092_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:05:24]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_092_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Matthew 23-28]]></title>
+    <itunes:episode><![CDATA[93]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_093_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:48:58]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_093_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Mark 1-10]]></title>
+    <itunes:episode><![CDATA[94]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_094_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:11:14]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_094_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Mark 11-16]]></title>
+    <itunes:episode><![CDATA[95]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_095_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:43:21]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_095_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Luke 1-8]]></title>
+    <itunes:episode><![CDATA[96]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_096_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:11:42]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_096_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Luke 9-17]]></title>
+    <itunes:episode><![CDATA[97]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_097_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:09:50]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_097_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Luke 18-24]]></title>
+    <itunes:episode><![CDATA[98]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_098_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:56:04]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_098_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[John 1-8]]></title>
+    <itunes:episode><![CDATA[99]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_099_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:05:42]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_099_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[John 9-18]]></title>
+    <itunes:episode><![CDATA[100]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_100_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:06:13]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_100_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[John 19-21]]></title>
+    <itunes:episode><![CDATA[101]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_101_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:20:14]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_101_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Acts 1-10]]></title>
+    <itunes:episode><![CDATA[102]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_102_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:10:33]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_102_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Acts 11-20]]></title>
+    <itunes:episode><![CDATA[103]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_103_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[01:08:16]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_103_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Acts 21-28]]></title>
+    <itunes:episode><![CDATA[104]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_104_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:54:16]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_104_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Romans 1-11]]></title>
+    <itunes:episode><![CDATA[105]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_105_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:59:12]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_105_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Romans 12-16]]></title>
+    <itunes:episode><![CDATA[106]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_106_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:22:12]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_106_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Corinthians 1-13]]></title>
+    <itunes:episode><![CDATA[107]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_107_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:56:02]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_107_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Corinthians 14-16]]></title>
+    <itunes:episode><![CDATA[108]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_108_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:19:53]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_108_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 Corinthians 1-13]]></title>
+    <itunes:episode><![CDATA[109]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_109_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:51:43]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_109_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Galatians 1-6]]></title>
+    <itunes:episode><![CDATA[110]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_110_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:25:57]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_110_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Ephesians 1-6]]></title>
+    <itunes:episode><![CDATA[111]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_111_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:25:13]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_111_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Philippians 1-4]]></title>
+    <itunes:episode><![CDATA[112]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_112_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:18:27]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_112_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Colossians 1-4]]></title>
+    <itunes:episode><![CDATA[113]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_113_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:16:47]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_113_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Thessalonians 1-5]]></title>
+    <itunes:episode><![CDATA[114]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_114_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:15:33]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_114_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 Thessalonians 1-3]]></title>
+    <itunes:episode><![CDATA[115]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_115_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:08:51]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_115_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Timothy 1-6]]></title>
+    <itunes:episode><![CDATA[116]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_116_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:20:37]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_116_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 Timothy 1-4]]></title>
+    <itunes:episode><![CDATA[117]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_117_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:14:40]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_117_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Titus 1-3]]></title>
+    <itunes:episode><![CDATA[118]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_118_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:08:46]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_118_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Philemon 1]]></title>
+    <itunes:episode><![CDATA[119]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_119_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:04:05]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_119_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Hebrews 1-13]]></title>
+    <itunes:episode><![CDATA[120]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_120_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:58:51]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_120_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[James 1-5]]></title>
+    <itunes:episode><![CDATA[121]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_121_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:19:12]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_121_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 Peter 1-5]]></title>
+    <itunes:episode><![CDATA[122]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_122_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:21:13]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_122_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 Peter 1-3]]></title>
+    <itunes:episode><![CDATA[123]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_123_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:13:17]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_123_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[1 John 1-5]]></title>
+    <itunes:episode><![CDATA[124]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_124_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:20:09]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_124_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[2 John 1]]></title>
+    <itunes:episode><![CDATA[125]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_125_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:02:42]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_125_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[3 John 1]]></title>
+    <itunes:episode><![CDATA[126]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_126_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:02:47]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_126_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Jude 1]]></title>
+    <itunes:episode><![CDATA[127]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_127_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:05:54]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_127_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Revelation 1-14]]></title>
+    <itunes:episode><![CDATA[128]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_128_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:58:41]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_128_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <item>
+    <title><![CDATA[Revelation 15-22]]></title>
+    <itunes:episode><![CDATA[129]]></itunes:episode>
+    <!--<reader>file element=reader</reader> -->
+    <link><![CDATA[https://librivox.org/holy-bible-complete-american-standard-version/]]></link>
+            <enclosure url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_129_asv_64kb.mp3" length="0" type="audio/mpeg" />
+  <itunes:explicit>No</itunes:explicit>
+  <itunes:block>No</itunes:block>
+  <itunes:duration>
+    <![CDATA[00:36:59]]>
+  </itunes:duration>
+  <!--<pubDate>file element=rss.pubDate</pubDate>-->
+  <media:content url="https://www.archive.org/download/bible_asv_complete_2112_librivox/bible_129_asv_64kb.mp3" type="audio/mpeg" />
+ </item>
+    <!-- end file loop -->
+</channel>
+</rss>

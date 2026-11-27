@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GrandpaAudio" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:colorBackground">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="colorPrimary">@color/yellow</item>
+        <item name="colorAccent">@color/yellow</item>
+    </style>
+
+    <!-- Default big button: black with thick yellow border, white bold text -->
+    <style name="BigButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/tap_min</item>
+        <item name="android:layout_margin">@dimen/gap</item>
+        <item name="android:background">@drawable/btn_outline</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/text_button</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- The main Play/Pause button: solid yellow, black text, extra tall -->
+    <style name="HugeButton" parent="BigButton">
+        <item name="android:minHeight">@dimen/tap_big</item>
+        <item name="android:background">@drawable/btn_solid</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/text_big_button</item>
+    </style>
+</resources>

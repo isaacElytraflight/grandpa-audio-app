@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grandpa Audio</string>
+    <string name="play">▶  PLAY</string>
+    <string name="pause">❚❚  PAUSE</string>
+    <string name="previous">◀◀  Previous</string>
+    <string name="next">Next  ▶▶</string>
+    <string name="back30">↺  Back 30 sec</string>
+    <string name="choose">☰  Choose</string>
+    <string name="back">◀  Back</string>
+</resources>
