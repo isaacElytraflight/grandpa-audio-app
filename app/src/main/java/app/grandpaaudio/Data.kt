@@ -180,7 +180,7 @@ object Playlists {
             .setMediaId(t.mediaId)
             .setUri(store.uriFor(t))
             .setMediaMetadata(meta)
-        if (!t.isBible) b.setMimeType("audio/mpeg") // Bible may be MP3 or a phone-voice WAV
+        if (t.playUri == null) b.setMimeType("audio/mpeg") // Bible and Kokoro books may be MP3 or a phone-voice WAV
         return b.build()
     }
 
@@ -196,30 +196,50 @@ object Playlists {
     }
 }
 
+/** A text bundle in assets, copied once to app storage so it can be read as a zip. */
+class TextBundle(private val asset: String, private val version: Int) {
+    @Synchronized
+    private fun zipFile(context: Context): File {
+        val base = asset.removeSuffix(".zip")
+        val f = File(context.filesDir, "${base}_v$version.zip")
+        if (!f.isFile || f.length() == 0L) {
+            val tmp = File(context.filesDir, "$base.tmp")
+            context.assets.open(asset).use { input -> tmp.outputStream().use { input.copyTo(it) } }
+            tmp.renameTo(f)
+            // remove copies from older versions
+            context.filesDir.listFiles { x -> x.name.startsWith("${base}_v") && x != f }?.forEach { it.delete() }
+        }
+        return f
+    }
+
+    /** Non-empty trimmed lines of one entry, or empty when the entry is missing. */
+    fun lines(context: Context, entry: String): List<String> =
+        ZipFile(zipFile(context)).use { z ->
+            val e = z.getEntry(entry) ?: return emptyList()
+            z.getInputStream(e).bufferedReader().readLines()
+                .map { it.replace("\uFEFF", "").trim() }.filter { it.isNotEmpty() }
+        }
+}
+
 /**
  * Text for the phone-voice fallback: eBible.org's public-domain ASV text, repacked as
  * assets/asv_text.zip with entries "<bookIndex>_<chapter>.txt".
  */
 object AsvText {
-    private const val ASSET = "asv_text.zip"
-    private const val VERSION = 1
-
-    @Synchronized
-    private fun zipFile(context: Context): File {
-        val f = File(context.filesDir, "asv_text_v$VERSION.zip")
-        if (!f.isFile || f.length() == 0L) {
-            val tmp = File(context.filesDir, "asv_text.tmp")
-            context.assets.open(ASSET).use { input -> tmp.outputStream().use { input.copyTo(it) } }
-            tmp.renameTo(f)
-        }
-        return f
-    }
+    private val bundle = TextBundle("asv_text.zip", 1)
 
     /** Lines to speak (book heading, "Chapter N.", then one verse per line). */
     fun chapter(context: Context, bookIndex: Int, chapter: Int): List<String> =
-        ZipFile(zipFile(context)).use { z ->
-            val e = z.getEntry("${bookIndex}_$chapter.txt") ?: return emptyList()
-            z.getInputStream(e).bufferedReader().readLines()
-                .map { it.replace("\uFEFF", "").trim() }.filter { it.isNotEmpty() }
-        }
+        bundle.lines(context, "${bookIndex}_$chapter.txt")
+}
+
+/**
+ * Text of the public-domain Ellen White books, for the phone-voice fallback: assets/egw_text.zip,
+ * entries "<workId>/<chapter index>.txt", one paragraph per line.
+ */
+object EgwText {
+    private val bundle = TextBundle("egw_text.zip", 1)
+
+    fun chapter(context: Context, workId: String, index: Int): List<String> =
+        bundle.lines(context, "$workId/$index.txt")
 }

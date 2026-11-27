@@ -41,7 +41,7 @@ class PlaybackService : MediaSessionService() {
         positions = PositionStore(this)
         deviceTts = DeviceTts(this)
         val http = DefaultHttpDataSource.Factory()
-            .setUserAgent("GrandpaAudio/1.1 (Android)")
+            .setUserAgent("GrandpaAudio/1.2 (Android)")
             .setAllowCrossProtocolRedirects(true)
             .setConnectTimeoutMs(10_000)
         val sources = ChapterDataSource.Factory(this, DefaultDataSource.Factory(this, http), deviceTts)

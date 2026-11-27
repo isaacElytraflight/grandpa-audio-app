@@ -96,6 +96,42 @@ class LibraryTest {
         assertTrue(lib.egw.all { w -> w.tracks.all { it.remoteUrl.endsWith("_64kb.mp3") && it.size > 0 } })
     }
 
+    @Test fun kokoroEllenWhiteBooksAreChapterByChapter() {
+        val counts = lib.egwTts.associate { it.id to it.tracks.size }
+        assertEquals(
+            mapOf(
+                "spirit_of_prophecy_1" to 36, "spirit_of_prophecy_2" to 33, "spirit_of_prophecy_3" to 31,
+                "spirit_of_prophecy_4" to 37, "early_writings" to 41, "patriarchs_and_prophets" to 73,
+                "prophets_and_kings" to 60, "desire_of_ages_kokoro" to 87, "acts_of_the_apostles" to 58,
+                "great_controversy_kokoro" to 42, "steps_to_christ_kokoro" to 13,
+            ), counts
+        )
+        // Spirit of Prophecy and Early Writings are listed first
+        assertEquals(
+            listOf("spirit_of_prophecy_1", "spirit_of_prophecy_2", "spirit_of_prophecy_3", "spirit_of_prophecy_4", "early_writings"),
+            lib.egwTts.take(5).map { it.id }
+        )
+        val t = lib.work("patriarchs_and_prophets")!!.tracks[2]
+        assertEquals("3. The Temptation and Fall", t.title)
+        assertEquals("Chapter 3, The Temptation and Fall", t.spoken)
+        assertEquals("egw://work/patriarchs_and_prophets/2", t.playUri)
+        assertEquals("https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/egw-patriarchs_and_prophets-v1/patriarchs_and_prophets-002.mp3", t.remoteUrl)
+        assertEquals("egw-kokoro/patriarchs_and_prophets-002.mp3", t.localPath)
+        assertTrue(t.hasText && t.seconds > 0)
+        assertTrue(lib.egwTts.all { w -> w.tracks.all { it.remoteUrl.endsWith(".mp3") && "archive.org" !in it.remoteUrl } })
+        // titles are plain and numbered
+        assertTrue(lib.egwTts.all { w -> w.tracks.all { it.title.matches(Regex("^\\d+\\. \\S.*")) && it.title.length < 70 } })
+    }
+
+    @Test fun olderLibriVoxRecordingsAreSeparate() {
+        assertEquals(setOf("steps_to_christ", "desire_of_ages", "great_controversy"), lib.egwOlder.map { it.id }.toSet())
+        val shown = lib.egwShown.map { it.id }
+        assertTrue("christs_object_lessons" in shown && "education" in shown)
+        assertTrue(lib.egwOlder.none { it.id in shown })
+        assertTrue(lib.works.size == 1 + 11 + 5) // still resolvable, so saved places keep working
+        assertEquals("desire_of_ages", lib.track("desire_of_ages:3")!!.workId)
+    }
+
     @Test fun mediaIdRoundTrip() {
         for (w in lib.works) for (t in w.tracks) assertEquals(t, lib.track(t.mediaId))
         assertNull(lib.track("nope:1"))
@@ -108,6 +144,17 @@ class LibraryTest {
         val f = listOf("src/main/assets/asv_text.zip", "app/src/main/assets/asv_text.zip").map(::File).first { it.isFile }
         java.util.zip.ZipFile(f).use { z ->
             for (b in lib.books) for (ch in 1..b.chapters) assertTrue("${b.name} $ch", z.getEntry("${b.index}_$ch.txt") != null)
+        }
+    }
+
+    @Test fun egwTextCoversEveryKokoroChapter() {
+        val f = listOf("src/main/assets/egw_text.zip", "app/src/main/assets/egw_text.zip").map(::File).first { it.isFile }
+        java.util.zip.ZipFile(f).use { z ->
+            for (w in lib.egwTts) for (t in w.tracks) {
+                val e = z.getEntry("${w.id}/${t.index}.txt")
+                assertTrue("${w.id} ${t.index}", e != null)
+                assertTrue("${w.id} ${t.index} has text", e!!.size > 500)
+            }
         }
     }
 

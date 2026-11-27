@@ -29,6 +29,8 @@ class MainActivity : AppCompatActivity() {
         data object NowPlaying : Screen
         data object Library : Screen
         data object BibleBooks : Screen
+        data object EgwBooks : Screen
+        data object OlderBooks : Screen
         data class BibleChapters(val book: Int) : Screen
         data class WorkChapters(val workId: String) : Screen
         data object ConfirmDownloadAll : Screen
@@ -159,8 +161,17 @@ class MainActivity : AppCompatActivity() {
     private fun goTo(s: Screen) { screen = s; gridMessage = null; render() }
 
     private fun goUp() = goTo(
-        when (screen) {
+        when (val s = screen) {
             is Screen.BibleChapters -> Screen.BibleBooks
+            is Screen.WorkChapters -> {
+                val w = lib.work(s.workId)
+                when {
+                    w == null -> Screen.Library
+                    w.older -> Screen.OlderBooks
+                    else -> Screen.EgwBooks
+                }
+            }
+            Screen.OlderBooks -> Screen.EgwBooks
             Screen.NowPlaying, Screen.Library -> Screen.NowPlaying
             else -> Screen.Library
         }
@@ -171,6 +182,8 @@ class MainActivity : AppCompatActivity() {
             Screen.NowPlaying -> renderNowPlaying()
             Screen.Library -> renderLibrary()
             Screen.BibleBooks -> renderBibleBooks()
+            Screen.EgwBooks -> renderEgwBooks(older = false)
+            Screen.OlderBooks -> renderEgwBooks(older = true)
             is Screen.BibleChapters -> renderBibleChapters(s.book)
             is Screen.WorkChapters -> renderWorkChapters(s.workId)
             Screen.ConfirmDownloadAll -> renderConfirmAll()
@@ -278,18 +291,34 @@ class MainActivity : AppCompatActivity() {
         items += GridItem("Bible (ASV)", "Bible, American Standard Version", selected = currentTrack()?.workId == lib.bible.id) {
             goTo(Screen.BibleBooks)
         }
-        for (w in lib.egw) {
-            items += GridItem(w.title, "${w.title}, by Ellen White", selected = currentTrack()?.workId == w.id) {
-                goTo(Screen.WorkChapters(w.id))
-            }
-        }
+        val curWork = currentTrack()?.workId
+        items += GridItem("Ellen White books", "Ellen White books, chapter by chapter",
+            selected = lib.egwShown.any { it.id == curWork }) { goTo(Screen.EgwBooks) }
         items += GridItem("⬇  Download everything for offline", wide = true) { goTo(Screen.ConfirmDownloadAll) }
         items += GridItem("◀  Back to player", wide = true) { goTo(Screen.NowPlaying) }
         showGrid("Choose what to hear", 380, items)
     }
 
+    /** Ellen White books. [older] = the earlier LibriVox recordings of books that now have a chapter-by-chapter edition. */
+    private fun renderEgwBooks(older: Boolean) {
+        val cur = currentTrack()?.workId
+        val items = ArrayList<GridItem>()
+        for (w in if (older) lib.egwOlder else lib.egwShown) {
+            val label = if (w.id in lib.egw.map { it.id } && !older) "${w.title} (LibriVox)" else w.title
+            items += GridItem(label, "${w.title}, by Ellen White", selected = cur == w.id) {
+                goTo(Screen.WorkChapters(w.id))
+            }
+        }
+        if (!older && lib.egwOlder.isNotEmpty()) {
+            items += GridItem("Older recordings", "Older recordings of books that are also read chapter by chapter", wide = true) {
+                goTo(Screen.OlderBooks)
+            }
+        }
+        showGrid(if (older) "Older recordings" else "Ellen White – pick a book", 440, items)
+    }
+
     private fun renderConfirmAll() {
-        val all = lib.works.flatMap { it.tracks }
+        val all = lib.works.filterNot { it.older }.flatMap { it.tracks }
         val missing = all.filterNot { store.isDownloaded(it) }
         gridMessage = if (missing.isEmpty()) "Everything is already saved on this tablet."
         else "This saves ${missing.size} files (about ${bigSize(missing)}). Use Wi-Fi. It can take a few hours."
@@ -303,9 +332,9 @@ class MainActivity : AppCompatActivity() {
         showGrid("Download everything?", 380, items)
     }
 
-    /** Ellen White sizes are known; Bible chapters average about 1.2 MB each. */
+    /** LibriVox sizes are known; Kokoro MP3s are about 6 KB per second; Bible chapters average about 1.2 MB. */
     private fun bigSize(tracks: List<Track>): String =
-        Labels.megabytes(tracks.sumOf { if (it.size > 0) it.size else BIBLE_CHAPTER_BYTES })
+        Labels.megabytes(tracks.sumOf { Labels.estimatedBytes(it) ?: BIBLE_CHAPTER_BYTES })
 
     private fun renderBibleBooks() {
         val cur = currentTrack()?.takeIf { it.isBible }

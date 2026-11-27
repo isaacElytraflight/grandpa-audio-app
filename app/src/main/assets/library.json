@@ -792,6 +792,2662 @@
    ]
   ]
  },
+ "egwTts": [
+  {
+   "id": "spirit_of_prophecy_1",
+   "title": "The Spirit of Prophecy, Volume 1",
+   "year": 1870,
+   "credit": "The Spirit of Prophecy, Volume 1 (1870) by Ellen G. White. Public domain. Read by the Kokoro open-source voice. Text: Internet Archive item SpiritOfProphecyVolume1 (Review and Herald, 1870; Public Domain Mark).",
+   "baseUrl": "https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/egw-spirit_of_prophecy_1-v1/",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "The Fall of Satan",
+     "seconds": 818
+    },
+    {
+     "number": 2,
+     "title": "The Creation",
+     "seconds": 352
+    },
+    {
+     "number": 3,
+     "title": "The Temptation and Fall",
+     "seconds": 2162
+    },
+    {
+     "number": 4,
+     "title": "The Plan of Salvation",
+     "seconds": 1102
+    },
+    {
+     "number": 5,
+     "title": "Cain and Abel",
+     "seconds": 662
+    },
+    {
+     "number": 6,
+     "title": "Seth and Enoch",
+     "seconds": 666
+    },
+    {
+     "number": 7,
+     "title": "The Flood",
+     "seconds": 2330
+    },
+    {
+     "number": 8,
+     "title": "Disguised Infidelity",
+     "seconds": 639
+    },
+    {
+     "number": 9,
+     "title": "The Tower of Babel",
+     "seconds": 231
+    },
+    {
+     "number": 10,
+     "title": "Abraham",
+     "seconds": 1047
+    },
+    {
+     "number": 11,
+     "title": "Isaac",
+     "seconds": 447
+    },
+    {
+     "number": 12,
+     "title": "Jacob and Esau",
+     "seconds": 1556
+    },
+    {
+     "number": 13,
+     "title": "Jacob and the Angel",
+     "seconds": 979
+    },
+    {
+     "number": 14,
+     "title": "Joseph and his Brethren",
+     "seconds": 4491
+    },
+    {
+     "number": 15,
+     "title": "Moses",
+     "seconds": 2338
+    },
+    {
+     "number": 16,
+     "title": "The Plagues on Egypt",
+     "seconds": 2140
+    },
+    {
+     "number": 17,
+     "title": "The Passover",
+     "seconds": 600
+    },
+    {
+     "number": 18,
+     "title": "Israel Leaves Egypt",
+     "seconds": 2090
+    },
+    {
+     "number": 19,
+     "title": "Their Journeyings",
+     "seconds": 1404
+    },
+    {
+     "number": 20,
+     "title": "The Law of God",
+     "seconds": 4557
+    },
+    {
+     "number": 21,
+     "title": "The Sanctuary",
+     "seconds": 878
+    },
+    {
+     "number": 22,
+     "title": "Strange Fire",
+     "seconds": 522
+    },
+    {
+     "number": 23,
+     "title": "The Quails",
+     "seconds": 540
+    },
+    {
+     "number": 24,
+     "title": "Miriam",
+     "seconds": 376
+    },
+    {
+     "number": 25,
+     "title": "Caleb and Joshua",
+     "seconds": 891
+    },
+    {
+     "number": 26,
+     "title": "Korah, Dathan, and Abiram",
+     "seconds": 1086
+    },
+    {
+     "number": 27,
+     "title": "Aaron’s Rod",
+     "seconds": 438
+    },
+    {
+     "number": 28,
+     "title": "The Sin of Moses",
+     "seconds": 613
+    },
+    {
+     "number": 29,
+     "title": "Fiery Serpents",
+     "seconds": 609
+    },
+    {
+     "number": 30,
+     "title": "Balaam",
+     "seconds": 1392
+    },
+    {
+     "number": 31,
+     "title": "Death of Moses",
+     "seconds": 1691
+    },
+    {
+     "number": 32,
+     "title": "Joshua",
+     "seconds": 998
+    },
+    {
+     "number": 33,
+     "title": "Samuel and Saul",
+     "seconds": 2964
+    },
+    {
+     "number": 34,
+     "title": "David",
+     "seconds": 1613
+    },
+    {
+     "number": 35,
+     "title": "Solomon",
+     "seconds": 878
+    },
+    {
+     "number": 36,
+     "title": "The Ark of God",
+     "seconds": 2026
+    }
+   ]
+  },
+  {
+   "id": "spirit_of_prophecy_2",
+   "title": "The Spirit of Prophecy, Volume 2",
+   "year": 1877,
+   "credit": "The Spirit of Prophecy, Volume 2 (1877) by Ellen G. White. Public domain. Read by the Kokoro open-source voice. Text: Internet Archive item SpiritOfProphecyVolumeII (1877; Public Domain Mark).",
+   "baseUrl": "https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/egw-spirit_of_prophecy_2-v1/",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "The First Advent of Christ",
+     "seconds": 2481
+    },
+    {
+     "number": 2,
+     "title": "The Life of Christ",
+     "seconds": 1330
+    },
+    {
+     "number": 3,
+     "title": "Life and Mission of John",
+     "seconds": 2050
+    },
+    {
+     "number": 4,
+     "title": "The Mission of Christ",
+     "seconds": 2022
+    },
+    {
+     "number": 5,
+     "title": "The Death of John",
+     "seconds": 1214
+    },
+    {
+     "number": 6,
+     "title": "Temptation of Christ",
+     "seconds": 1477
+    },
+    {
+     "number": 7,
+     "title": "The Marriage at Cana",
+     "seconds": 1914
+    },
+    {
+     "number": 8,
+     "title": "Cleansing the Temple",
+     "seconds": 984
+    },
+    {
+     "number": 9,
+     "title": "Nicodemus Comes to Christ",
+     "seconds": 1787
+    },
+    {
+     "number": 10,
+     "title": "The Woman of Samaria",
+     "seconds": 1283
+    },
+    {
+     "number": 11,
+     "title": "The Centurion’s Son",
+     "seconds": 636
+    },
+    {
+     "number": 12,
+     "title": "Jesus at Bethesda",
+     "seconds": 1986
+    },
+    {
+     "number": 13,
+     "title": "Jesus at Capernaum",
+     "seconds": 1082
+    },
+    {
+     "number": 14,
+     "title": "Choosing the Disciples",
+     "seconds": 1264
+    },
+    {
+     "number": 15,
+     "title": "The Sabbath",
+     "seconds": 771
+    },
+    {
+     "number": 16,
+     "title": "Sermon on the Mount",
+     "seconds": 2980
+    },
+    {
+     "number": 17,
+     "title": "The Leper Healed",
+     "seconds": 764
+    },
+    {
+     "number": 18,
+     "title": "Parable of the Sower",
+     "seconds": 1209
+    },
+    {
+     "number": 19,
+     "title": "Other Parables",
+     "seconds": 1969
+    },
+    {
+     "number": 20,
+     "title": "The Loaves and Fishes",
+     "seconds": 974
+    },
+    {
+     "number": 21,
+     "title": "Walking on the Water",
+     "seconds": 856
+    },
+    {
+     "number": 22,
+     "title": "Christ in the Synagogue",
+     "seconds": 2087
+    },
+    {
+     "number": 23,
+     "title": "The Paralytic",
+     "seconds": 1116
+    },
+    {
+     "number": 24,
+     "title": "Woman of Canaan",
+     "seconds": 458
+    },
+    {
+     "number": 25,
+     "title": "Christ Stills the Tempest",
+     "seconds": 629
+    },
+    {
+     "number": 26,
+     "title": "Men from the Tombs",
+     "seconds": 836
+    },
+    {
+     "number": 27,
+     "title": "Jairus’ Daughter",
+     "seconds": 728
+    },
+    {
+     "number": 28,
+     "title": "The Transfiguration",
+     "seconds": 1495
+    },
+    {
+     "number": 29,
+     "title": "Feast of Tabernacles",
+     "seconds": 1458
+    },
+    {
+     "number": 30,
+     "title": "Go and Sin no More",
+     "seconds": 1061
+    },
+    {
+     "number": 31,
+     "title": "Resurrection of Lazarus",
+     "seconds": 1624
+    },
+    {
+     "number": 32,
+     "title": "Mary’s Offering",
+     "seconds": 1312
+    },
+    {
+     "number": 33,
+     "title": "Riding into Jerusalem",
+     "seconds": 1553
+    }
+   ]
+  },
+  {
+   "id": "spirit_of_prophecy_3",
+   "title": "The Spirit of Prophecy, Volume 3",
+   "year": 1878,
+   "credit": "The Spirit of Prophecy, Volume 3 (1878) by Ellen G. White. Public domain. Read by the Kokoro open-source voice. Text: Internet Archive item SpiritOfProphecyVolumeIII (1878; Public Domain Mark).",
+   "baseUrl": "https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/egw-spirit_of_prophecy_3-v1/",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "Weeping over Jerusalem",
+     "seconds": 1313
+    },
+    {
+     "number": 2,
+     "title": "Cleansing the Temple",
+     "seconds": 1837
+    },
+    {
+     "number": 3,
+     "title": "Jesus and the Pharisees",
+     "seconds": 2312
+    },
+    {
+     "number": 4,
+     "title": "Denouncing the Pharisees",
+     "seconds": 2046
+    },
+    {
+     "number": 5,
+     "title": "In the Outer Court",
+     "seconds": 875
+    },
+    {
+     "number": 6,
+     "title": "The Passover Supper",
+     "seconds": 1511
+    },
+    {
+     "number": 7,
+     "title": "In the Garden",
+     "seconds": 1514
+    },
+    {
+     "number": 8,
+     "title": "In the Judgment Hall",
+     "seconds": 2372
+    },
+    {
+     "number": 9,
+     "title": "Condemnation of Jesus",
+     "seconds": 2555
+    },
+    {
+     "number": 10,
+     "title": "Calvary",
+     "seconds": 2756
+    },
+    {
+     "number": 11,
+     "title": "At the Sepulcher",
+     "seconds": 1150
+    },
+    {
+     "number": 12,
+     "title": "The Conflict Ended",
+     "seconds": 956
+    },
+    {
+     "number": 13,
+     "title": "The Resurrection",
+     "seconds": 657
+    },
+    {
+     "number": 14,
+     "title": "The Women at the Tomb",
+     "seconds": 813
+    },
+    {
+     "number": 15,
+     "title": "Jesus at Emmaus",
+     "seconds": 1127
+    },
+    {
+     "number": 16,
+     "title": "In the Upper Chamber",
+     "seconds": 770
+    },
+    {
+     "number": 17,
+     "title": "Jesus at Galilee",
+     "seconds": 1320
+    },
+    {
+     "number": 18,
+     "title": "Meeting of the Brethren",
+     "seconds": 1750
+    },
+    {
+     "number": 19,
+     "title": "Ascension of Christ",
+     "seconds": 1709
+    },
+    {
+     "number": 20,
+     "title": "The Pentecost",
+     "seconds": 1367
+    },
+    {
+     "number": 21,
+     "title": "The Cripple Healed",
+     "seconds": 1911
+    },
+    {
+     "number": 22,
+     "title": "The Seven Deacons",
+     "seconds": 1642
+    },
+    {
+     "number": 23,
+     "title": "Conversion of Saul",
+     "seconds": 1334
+    },
+    {
+     "number": 24,
+     "title": "Paul Commences his Ministry",
+     "seconds": 716
+    },
+    {
+     "number": 25,
+     "title": "The Ministry of Peter",
+     "seconds": 1258
+    },
+    {
+     "number": 26,
+     "title": "Deliverance of Peter",
+     "seconds": 1274
+    },
+    {
+     "number": 27,
+     "title": "Ordination of Paul and Barnabas",
+     "seconds": 1444
+    },
+    {
+     "number": 28,
+     "title": "Preaching among the Heathen",
+     "seconds": 1137
+    },
+    {
+     "number": 29,
+     "title": "Jew and Gentile",
+     "seconds": 1134
+    },
+    {
+     "number": 30,
+     "title": "Imprisonment of Paul and Silas",
+     "seconds": 1066
+    },
+    {
+     "number": 31,
+     "title": "Opposition at Thessalonica",
+     "seconds": 588
+    }
+   ]
+  },
+  {
+   "id": "spirit_of_prophecy_4",
+   "title": "The Spirit of Prophecy, Volume 4",
+   "year": 1884,
+   "credit": "The Spirit of Prophecy, Volume 4 (1884) by Ellen G. White. Public domain. Read by the Kokoro open-source voice. Text: Internet Archive item SpiritOfProphecyVolumeIV (1884; Public Domain Mark).",
+   "baseUrl": "https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/egw-spirit_of_prophecy_4-v1/",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "Destruction of Jerusalem",
+     "seconds": 2500
+    },
+    {
+     "number": 2,
+     "title": "Persecution in the First Centuries",
+     "seconds": 1268
+    },
+    {
+     "number": 3,
+     "title": "The Roman Church",
+     "seconds": 1562
+    },
+    {
+     "number": 4,
+     "title": "The Waldenses",
+     "seconds": 2174
+    },
+    {
+     "number": 5,
+     "title": "Early Reformers",
+     "seconds": 969
+    },
+    {
+     "number": 6,
+     "title": "Luther's Separation from Rome",
+     "seconds": 2790
+    },
+    {
+     "number": 7,
+     "title": "Luther Before the Diet",
+     "seconds": 2860
+    },
+    {
+     "number": 8,
+     "title": "Progress of the Reformation",
+     "seconds": 1300
+    },
+    {
+     "number": 9,
+     "title": "Protest of the Princes",
+     "seconds": 1530
+    },
+    {
+     "number": 10,
+     "title": "Later Reformers",
+     "seconds": 1955
+    },
+    {
+     "number": 11,
+     "title": "The Two Witnesses",
+     "seconds": 620
+    },
+    {
+     "number": 12,
+     "title": "God Honors the Humble",
+     "seconds": 836
+    },
+    {
+     "number": 13,
+     "title": "William Miller",
+     "seconds": 2278
+    },
+    {
+     "number": 14,
+     "title": "The First Angel's Message",
+     "seconds": 794
+    },
+    {
+     "number": 15,
+     "title": "The Second Angel's Message",
+     "seconds": 1163
+    },
+    {
+     "number": 16,
+     "title": "The Tarrying Time",
+     "seconds": 798
+    },
+    {
+     "number": 17,
+     "title": "The Midnight Cry",
+     "seconds": 1092
+    },
+    {
+     "number": 18,
+     "title": "The Sanctuary",
+     "seconds": 1047
+    },
+    {
+     "number": 19,
+     "title": "An Open and a Shut Door",
+     "seconds": 478
+    },
+    {
+     "number": 20,
+     "title": "The Third Angel's Message",
+     "seconds": 1567
+    },
+    {
+     "number": 21,
+     "title": "The Third Message Rejected",
+     "seconds": 790
+    },
+    {
+     "number": 22,
+     "title": "Modern Revivals",
+     "seconds": 1403
+    },
+    {
+     "number": 23,
+     "title": "The Investigative Judgment",
+     "seconds": 1000
+    },
+    {
+     "number": 24,
+     "title": "Origin of Evil",
+     "seconds": 860
+    },
+    {
+     "number": 25,
+     "title": "Enmity Between Man and Satan",
+     "seconds": 705
+    },
+    {
+     "number": 26,
+     "title": "Agency of Evil Spirits",
+     "seconds": 625
+    },
+    {
+     "number": 27,
+     "title": "The Snares of Satan",
+     "seconds": 1594
+    },
+    {
+     "number": 28,
+     "title": "The First Great Deception",
+     "seconds": 2167
+    },
+    {
+     "number": 29,
+     "title": "Spiritualism",
+     "seconds": 1089
+    },
+    {
+     "number": 30,
+     "title": "Character and Aims of the Papacy",
+     "seconds": 2007
+    },
+    {
+     "number": 31,
+     "title": "The Coming Conflict",
+     "seconds": 1451
+    },
+    {
+     "number": 32,
+     "title": "The Scriptures a Safeguard",
+     "seconds": 1126
+    },
+    {
+     "number": 33,
+     "title": "The Loud Cry",
+     "seconds": 1101
+    },
+    {
+     "number": 34,
+     "title": "The Time of Trouble",
+     "seconds": 2377
+    },
+    {
+     "number": 35,
+     "title": "God's People Delivered",
+     "seconds": 2053
+    },
+    {
+     "number": 36,
+     "title": "Desolation of the Earth",
+     "seconds": 672
+    },
+    {
+     "number": 37,
+     "title": "The Controversy Ended",
+     "seconds": 1921
+    }
+   ]
+  },
+  {
+   "id": "early_writings",
+   "title": "Early Writings",
+   "year": 1882,
+   "credit": "Early Writings (1882) by Ellen G. White. Public domain. Read by the Kokoro open-source voice. Text: Internet Archive item earlywritingsofm00whit (1893 printing of the 1882 book).",
+   "baseUrl": "https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/egw-early_writings-v1/",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "The Fall of Satan",
+     "seconds": 270
+    },
+    {
+     "number": 2,
+     "title": "The Fall of Man",
+     "seconds": 231
+    },
+    {
+     "number": 3,
+     "title": "The Plan of Salvation",
+     "seconds": 540
+    },
+    {
+     "number": 4,
+     "title": "The First Advent of Christ",
+     "seconds": 694
+    },
+    {
+     "number": 5,
+     "title": "The Ministry of Christ",
+     "seconds": 437
+    },
+    {
+     "number": 6,
+     "title": "The Transfiguration",
+     "seconds": 376
+    },
+    {
+     "number": 7,
+     "title": "The Betrayal of Christ",
+     "seconds": 503
+    },
+    {
+     "number": 8,
+     "title": "The Trial of Christ",
+     "seconds": 807
+    },
+    {
+     "number": 9,
+     "title": "The Crucifixion of Christ",
+     "seconds": 804
+    },
+    {
+     "number": 10,
+     "title": "The Resurrection of Christ",
+     "seconds": 1236
+    },
+    {
+     "number": 11,
+     "title": "The Ascension of Christ",
+     "seconds": 202
+    },
+    {
+     "number": 12,
+     "title": "The Disciples of Christ",
+     "seconds": 696
+    },
+    {
+     "number": 13,
+     "title": "The Death of Stephen",
+     "seconds": 298
+    },
+    {
+     "number": 14,
+     "title": "The Conversion of Saul",
+     "seconds": 275
+    },
+    {
+     "number": 15,
+     "title": "The Jews Decide to Kill Paul",
+     "seconds": 484
+    },
+    {
+     "number": 16,
+     "title": "Paul Visits Jerusalem",
+     "seconds": 496
+    },
+    {
+     "number": 17,
+     "title": "The Great Apostasy",
+     "seconds": 444
+    },
+    {
+     "number": 18,
+     "title": "The Mystery of Iniquity",
+     "seconds": 545
+    },
+    {
+     "number": 19,
+     "title": "Death not Eternal Life in Misery",
+     "seconds": 584
+    },
+    {
+     "number": 20,
+     "title": "The Reformation",
+     "seconds": 490
+    },
+    {
+     "number": 21,
+     "title": "The Church and the World United",
+     "seconds": 358
+    },
+    {
+     "number": 22,
+     "title": "William Miller",
+     "seconds": 432
+    },
+    {
+     "number": 23,
+     "title": "The First Angel's Message",
+     "seconds": 679
+    },
+    {
+     "number": 24,
+     "title": "The Second Angel's Message",
+     "seconds": 324
+    },
+    {
+     "number": 25,
+     "title": "The Advent Movement Illustrated",
+     "seconds": 662
+    },
+    {
+     "number": 26,
+     "title": "Another Illustration",
+     "seconds": 657
+    },
+    {
+     "number": 27,
+     "title": "The Sanctuary",
+     "seconds": 458
+    },
+    {
+     "number": 28,
+     "title": "The Third Angel's Message",
+     "seconds": 597
+    },
+    {
+     "number": 29,
+     "title": "A Firm Platform",
+     "seconds": 427
+    },
+    {
+     "number": 30,
+     "title": "Spiritualism",
+     "seconds": 591
+    },
+    {
+     "number": 31,
+     "title": "Covetousness",
+     "seconds": 389
+    },
+    {
+     "number": 32,
+     "title": "The Shaking",
+     "seconds": 496
+    },
+    {
+     "number": 33,
+     "title": "The Sins of Babylon",
+     "seconds": 437
+    },
+    {
+     "number": 34,
+     "title": "The Loud Cry",
+     "seconds": 297
+    },
+    {
+     "number": 35,
+     "title": "The Third Message Closed",
+     "seconds": 420
+    },
+    {
+     "number": 36,
+     "title": "The Time of Trouble",
+     "seconds": 329
+    },
+    {
+     "number": 37,
+     "title": "Deliverance of the Saints",
+     "seconds": 407
+    },
+    {
+     "number": 38,
+     "title": "The Saints' Reward",
+     "seconds": 182
+    },
+    {
+     "number": 39,
+     "title": "The Earth Desolated",
+     "seconds": 271
+    },
+    {
+     "number": 40,
+     "title": "The Second Resurrection",
+     "seconds": 321
+    },
+    {
+     "number": 41,
+     "title": "The Second Death",
+     "seconds": 165
+    }
+   ]
+  },
+  {
+   "id": "patriarchs_and_prophets",
+   "title": "Patriarchs and Prophets",
+   "year": 1890,
+   "credit": "Patriarchs and Prophets (1890) by Ellen G. White. Public domain. Read by the Kokoro open-source voice. Text: Project Gutenberg #79498 (1890 edition).",
+   "baseUrl": "https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/egw-patriarchs_and_prophets-v1/",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "Why Was Sin Permitted?",
+     "seconds": 1698
+    },
+    {
+     "number": 2,
+     "title": "The Creation",
+     "seconds": 1278
+    },
+    {
+     "number": 3,
+     "title": "The Temptation and Fall",
+     "seconds": 1873
+    },
+    {
+     "number": 4,
+     "title": "The Plan of Redemption",
+     "seconds": 1320
+    },
+    {
+     "number": 5,
+     "title": "Cain and Abel Tested",
+     "seconds": 1090
+    },
+    {
+     "number": 6,
+     "title": "Seth and Enoch",
+     "seconds": 1614
+    },
+    {
+     "number": 7,
+     "title": "The Flood",
+     "seconds": 2142
+    },
+    {
+     "number": 8,
+     "title": "After the Flood",
+     "seconds": 948
+    },
+    {
+     "number": 9,
+     "title": "The Literal Week",
+     "seconds": 916
+    },
+    {
+     "number": 10,
+     "title": "The Tower of Babel",
+     "seconds": 943
+    },
+    {
+     "number": 11,
+     "title": "The Call of Abraham",
+     "seconds": 1111
+    },
+    {
+     "number": 12,
+     "title": "Abraham in Canaan",
+     "seconds": 2157
+    },
+    {
+     "number": 13,
+     "title": "The Test of Faith",
+     "seconds": 1524
+    },
+    {
+     "number": 14,
+     "title": "Destruction of Sodom",
+     "seconds": 2192
+    },
+    {
+     "number": 15,
+     "title": "The Marriage of Isaac",
+     "seconds": 1001
+    },
+    {
+     "number": 16,
+     "title": "Jacob and Esau",
+     "seconds": 910
+    },
+    {
+     "number": 17,
+     "title": "Jacob’s Flight and Exile",
+     "seconds": 1614
+    },
+    {
+     "number": 18,
+     "title": "The Night of Wrestling",
+     "seconds": 1147
+    },
+    {
+     "number": 19,
+     "title": "The Return to Canaan",
+     "seconds": 1453
+    },
+    {
+     "number": 20,
+     "title": "Joseph in Egypt",
+     "seconds": 1439
+    },
+    {
+     "number": 21,
+     "title": "Joseph and His Brothers",
+     "seconds": 2876
+    },
+    {
+     "number": 22,
+     "title": "Moses",
+     "seconds": 2299
+    },
+    {
+     "number": 23,
+     "title": "The Plagues of Egypt",
+     "seconds": 2415
+    },
+    {
+     "number": 24,
+     "title": "The Passover",
+     "seconds": 912
+    },
+    {
+     "number": 25,
+     "title": "The Exodus",
+     "seconds": 1319
+    },
+    {
+     "number": 26,
+     "title": "From the Red Sea to Sinai",
+     "seconds": 1942
+    },
+    {
+     "number": 27,
+     "title": "The Law Given to Israel",
+     "seconds": 2000
+    },
+    {
+     "number": 28,
+     "title": "Idolatry at Sinai",
+     "seconds": 2377
+    },
+    {
+     "number": 29,
+     "title": "Satan’s Enmity Against the Law",
+     "seconds": 1944
+    },
+    {
+     "number": 30,
+     "title": "The Tabernacle and Its Services",
+     "seconds": 2271
+    },
+    {
+     "number": 31,
+     "title": "The Sin of Nadab and Abihu",
+     "seconds": 648
+    },
+    {
+     "number": 32,
+     "title": "The Law and the Covenants",
+     "seconds": 1814
+    },
+    {
+     "number": 33,
+     "title": "From Sinai to Kadesh",
+     "seconds": 2071
+    },
+    {
+     "number": 34,
+     "title": "The Twelve Spies",
+     "seconds": 1352
+    },
+    {
+     "number": 35,
+     "title": "The Rebellion of Korah",
+     "seconds": 1814
+    },
+    {
+     "number": 36,
+     "title": "In the Wilderness",
+     "seconds": 754
+    },
+    {
+     "number": 37,
+     "title": "The Smitten Rock",
+     "seconds": 1489
+    },
+    {
+     "number": 38,
+     "title": "The Journey Around Edom",
+     "seconds": 1824
+    },
+    {
+     "number": 39,
+     "title": "The Conquest of Bashan",
+     "seconds": 811
+    },
+    {
+     "number": 40,
+     "title": "Balaam",
+     "seconds": 2139
+    },
+    {
+     "number": 41,
+     "title": "Apostasy at the Jordan",
+     "seconds": 1422
+    },
+    {
+     "number": 42,
+     "title": "The Law Repeated",
+     "seconds": 1166
+    },
+    {
+     "number": 43,
+     "title": "The Death of Moses",
+     "seconds": 1574
+    },
+    {
+     "number": 44,
+     "title": "Crossing the Jordan",
+     "seconds": 919
+    },
+    {
+     "number": 45,
+     "title": "The Fall of Jericho",
+     "seconds": 1669
+    },
+    {
+     "number": 46,
+     "title": "The Blessing and the Curses",
+     "seconds": 602
+    },
+    {
+     "number": 47,
+     "title": "League with the Gibeonites",
+     "seconds": 798
+    },
+    {
+     "number": 48,
+     "title": "The Division of Canaan",
+     "seconds": 1842
+    },
+    {
+     "number": 49,
+     "title": "The Last Words of Joshua",
+     "seconds": 657
+    },
+    {
+     "number": 50,
+     "title": "Tithes and Offerings",
+     "seconds": 798
+    },
+    {
+     "number": 51,
+     "title": "God’s Care for the Poor",
+     "seconds": 1069
+    },
+    {
+     "number": 52,
+     "title": "The Annual Feasts",
+     "seconds": 898
+    },
+    {
+     "number": 53,
+     "title": "The Earlier Judges",
+     "seconds": 2455
+    },
+    {
+     "number": 54,
+     "title": "Samson",
+     "seconds": 1434
+    },
+    {
+     "number": 55,
+     "title": "The Child Samuel",
+     "seconds": 940
+    },
+    {
+     "number": 56,
+     "title": "Eli and His Sons",
+     "seconds": 1013
+    },
+    {
+     "number": 57,
+     "title": "The Ark Taken by the Philistines",
+     "seconds": 1825
+    },
+    {
+     "number": 58,
+     "title": "The Schools of the Prophets",
+     "seconds": 1411
+    },
+    {
+     "number": 59,
+     "title": "The First King of Israel",
+     "seconds": 2232
+    },
+    {
+     "number": 60,
+     "title": "The Presumption of Saul",
+     "seconds": 1377
+    },
+    {
+     "number": 61,
+     "title": "Saul Rejected",
+     "seconds": 1669
+    },
+    {
+     "number": 62,
+     "title": "The Anointing of David",
+     "seconds": 662
+    },
+    {
+     "number": 63,
+     "title": "David and Goliath",
+     "seconds": 1036
+    },
+    {
+     "number": 64,
+     "title": "David a Fugitive",
+     "seconds": 1903
+    },
+    {
+     "number": 65,
+     "title": "The Magnanimity of David",
+     "seconds": 2150
+    },
+    {
+     "number": 66,
+     "title": "The Death of Saul",
+     "seconds": 974
+    },
+    {
+     "number": 67,
+     "title": "Ancient and Modern Sorcery",
+     "seconds": 1022
+    },
+    {
+     "number": 68,
+     "title": "David at Ziklag",
+     "seconds": 1096
+    },
+    {
+     "number": 69,
+     "title": "David Called to the Throne",
+     "seconds": 888
+    },
+    {
+     "number": 70,
+     "title": "The Reign of David",
+     "seconds": 1945
+    },
+    {
+     "number": 71,
+     "title": "David’s Sin and Repentance",
+     "seconds": 1631
+    },
+    {
+     "number": 72,
+     "title": "The Rebellion of Absalom",
+     "seconds": 2905
+    },
+    {
+     "number": 73,
+     "title": "The Last Years of David",
+     "seconds": 1620
+    }
+   ]
+  },
+  {
+   "id": "prophets_and_kings",
+   "title": "Prophets and Kings",
+   "year": 1917,
+   "credit": "Prophets and Kings (1917) by Ellen G. White. Public domain. Read by the Kokoro open-source voice. Text: Christian Classics Ethereal Library, white/prophets (1917 edition, Public Domain).",
+   "baseUrl": "https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/egw-prophets_and_kings-v1/",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "Solomon",
+     "seconds": 1064
+    },
+    {
+     "number": 2,
+     "title": "The Temple and Its Dedication",
+     "seconds": 1579
+    },
+    {
+     "number": 3,
+     "title": "Pride of Prosperity",
+     "seconds": 1079
+    },
+    {
+     "number": 4,
+     "title": "Results of Transgression",
+     "seconds": 1486
+    },
+    {
+     "number": 5,
+     "title": "Solomon's Repentance",
+     "seconds": 1230
+    },
+    {
+     "number": 6,
+     "title": "The Rending of the Kingdom",
+     "seconds": 1172
+    },
+    {
+     "number": 7,
+     "title": "Jeroboam",
+     "seconds": 912
+    },
+    {
+     "number": 8,
+     "title": "National Apostasy",
+     "seconds": 916
+    },
+    {
+     "number": 9,
+     "title": "Elijah the Tishbite",
+     "seconds": 965
+    },
+    {
+     "number": 10,
+     "title": "The Voice of Stern Rebuke",
+     "seconds": 1608
+    },
+    {
+     "number": 11,
+     "title": "Carmel",
+     "seconds": 1056
+    },
+    {
+     "number": 12,
+     "title": "From Jezreel to Horeb",
+     "seconds": 1148
+    },
+    {
+     "number": 13,
+     "title": "What Doest Thou Here?",
+     "seconds": 1143
+    },
+    {
+     "number": 14,
+     "title": "In the Spirit and Power of Elias",
+     "seconds": 1351
+    },
+    {
+     "number": 15,
+     "title": "Jehoshaphat",
+     "seconds": 1320
+    },
+    {
+     "number": 16,
+     "title": "The Fall of the House of Ahab",
+     "seconds": 1422
+    },
+    {
+     "number": 17,
+     "title": "The Call of Elisha",
+     "seconds": 1339
+    },
+    {
+     "number": 18,
+     "title": "The Healing of the Waters",
+     "seconds": 640
+    },
+    {
+     "number": 19,
+     "title": "A Prophet of Peace",
+     "seconds": 943
+    },
+    {
+     "number": 20,
+     "title": "Naaman",
+     "seconds": 873
+    },
+    {
+     "number": 21,
+     "title": "Elisha's Closing Ministry",
+     "seconds": 1160
+    },
+    {
+     "number": 22,
+     "title": "Nineveh, That Great City",
+     "seconds": 1502
+    },
+    {
+     "number": 23,
+     "title": "The Assyrian Captivity",
+     "seconds": 1352
+    },
+    {
+     "number": 24,
+     "title": "Destroyed for Lack of Knowledge",
+     "seconds": 877
+    },
+    {
+     "number": 25,
+     "title": "The Call of Isaiah",
+     "seconds": 819
+    },
+    {
+     "number": 26,
+     "title": "Behold Your God!",
+     "seconds": 1013
+    },
+    {
+     "number": 27,
+     "title": "Ahaz",
+     "seconds": 953
+    },
+    {
+     "number": 28,
+     "title": "Hezekiah",
+     "seconds": 882
+    },
+    {
+     "number": 29,
+     "title": "The Ambassadors From Babylon",
+     "seconds": 919
+    },
+    {
+     "number": 30,
+     "title": "Deliverance From Assyria",
+     "seconds": 1873
+    },
+    {
+     "number": 31,
+     "title": "Hope for the Heathen",
+     "seconds": 1284
+    },
+    {
+     "number": 32,
+     "title": "Manasseh and Josiah",
+     "seconds": 1086
+    },
+    {
+     "number": 33,
+     "title": "The Book of the Law",
+     "seconds": 1305
+    },
+    {
+     "number": 34,
+     "title": "Jeremiah",
+     "seconds": 1614
+    },
+    {
+     "number": 35,
+     "title": "Approaching Doom",
+     "seconds": 1852
+    },
+    {
+     "number": 36,
+     "title": "The Last King of Judah",
+     "seconds": 1270
+    },
+    {
+     "number": 37,
+     "title": "Carried Captive Into Babylon",
+     "seconds": 1279
+    },
+    {
+     "number": 38,
+     "title": "Light Through Darkness",
+     "seconds": 1310
+    },
+    {
+     "number": 39,
+     "title": "In the Court of Babylon",
+     "seconds": 1278
+    },
+    {
+     "number": 40,
+     "title": "Nebuchadnezzar's Dream",
+     "seconds": 1123
+    },
+    {
+     "number": 41,
+     "title": "The Fiery Furnace",
+     "seconds": 1096
+    },
+    {
+     "number": 42,
+     "title": "True Greatness",
+     "seconds": 884
+    },
+    {
+     "number": 43,
+     "title": "The Unseen Watcher",
+     "seconds": 1658
+    },
+    {
+     "number": 44,
+     "title": "In the Lions' Den",
+     "seconds": 1051
+    },
+    {
+     "number": 45,
+     "title": "The Return of the Exiles",
+     "seconds": 1525
+    },
+    {
+     "number": 46,
+     "title": "The Prophets of God Helping Them",
+     "seconds": 1703
+    },
+    {
+     "number": 47,
+     "title": "Joshua and the Angel",
+     "seconds": 1184
+    },
+    {
+     "number": 48,
+     "title": "Not by Might, nor by Power",
+     "seconds": 537
+    },
+    {
+     "number": 49,
+     "title": "In the Days of Queen Esther",
+     "seconds": 700
+    },
+    {
+     "number": 50,
+     "title": "Ezra, the Priest and Scribe",
+     "seconds": 1128
+    },
+    {
+     "number": 51,
+     "title": "A Spiritual Revival",
+     "seconds": 1122
+    },
+    {
+     "number": 52,
+     "title": "A Man of Opportunity",
+     "seconds": 647
+    },
+    {
+     "number": 53,
+     "title": "The Builders on the Wall",
+     "seconds": 1041
+    },
+    {
+     "number": 54,
+     "title": "A Rebuke Against Extortion",
+     "seconds": 781
+    },
+    {
+     "number": 55,
+     "title": "Heathen Plots",
+     "seconds": 809
+    },
+    {
+     "number": 56,
+     "title": "Instructed in the Law of God",
+     "seconds": 626
+    },
+    {
+     "number": 57,
+     "title": "Reformation",
+     "seconds": 1030
+    },
+    {
+     "number": 58,
+     "title": "The Coming of a Deliverer",
+     "seconds": 2219
+    },
+    {
+     "number": 59,
+     "title": "The House of Israel",
+     "seconds": 1978
+    },
+    {
+     "number": 60,
+     "title": "Visions of Future Glory",
+     "seconds": 1269
+    }
+   ]
+  },
+  {
+   "id": "desire_of_ages_kokoro",
+   "title": "The Desire of Ages",
+   "year": 1898,
+   "credit": "The Desire of Ages (1898) by Ellen G. White. Public domain. Read by the Kokoro open-source voice. Text: Christian Classics Ethereal Library, white/desire (1898 edition, Public Domain).",
+   "baseUrl": "https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/egw-desire_of_ages_kokoro-v1/",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "God With Us",
+     "seconds": 1261
+    },
+    {
+     "number": 2,
+     "title": "The Chosen People",
+     "seconds": 600
+    },
+    {
+     "number": 3,
+     "title": "The Fullness of the Time",
+     "seconds": 902
+    },
+    {
+     "number": 4,
+     "title": "Unto You a Saviour",
+     "seconds": 694
+    },
+    {
+     "number": 5,
+     "title": "The Dedication",
+     "seconds": 1107
+    },
+    {
+     "number": 6,
+     "title": "We Have Seen His Star",
+     "seconds": 1100
+    },
+    {
+     "number": 7,
+     "title": "As a Child",
+     "seconds": 1040
+    },
+    {
+     "number": 8,
+     "title": "The Passover Visit",
+     "seconds": 1206
+    },
+    {
+     "number": 9,
+     "title": "Days of Conflict",
+     "seconds": 1184
+    },
+    {
+     "number": 10,
+     "title": "The Voice in the Wilderness",
+     "seconds": 1864
+    },
+    {
+     "number": 11,
+     "title": "The Baptism",
+     "seconds": 719
+    },
+    {
+     "number": 12,
+     "title": "The Temptation",
+     "seconds": 1705
+    },
+    {
+     "number": 13,
+     "title": "The Victory",
+     "seconds": 933
+    },
+    {
+     "number": 14,
+     "title": "We Have Found the Messias",
+     "seconds": 1762
+    },
+    {
+     "number": 15,
+     "title": "At the Marriage Feast",
+     "seconds": 1533
+    },
+    {
+     "number": 16,
+     "title": "In His Temple",
+     "seconds": 1768
+    },
+    {
+     "number": 17,
+     "title": "Nicodemus",
+     "seconds": 1447
+    },
+    {
+     "number": 18,
+     "title": "He Must Increase",
+     "seconds": 665
+    },
+    {
+     "number": 19,
+     "title": "At Jacob's Well",
+     "seconds": 1876
+    },
+    {
+     "number": 20,
+     "title": "Except Ye See Signs and Wonders",
+     "seconds": 616
+    },
+    {
+     "number": 21,
+     "title": "Bethesda and the Sanhedrin",
+     "seconds": 2278
+    },
+    {
+     "number": 22,
+     "title": "Imprisonment and Death of John",
+     "seconds": 1963
+    },
+    {
+     "number": 23,
+     "title": "The Kingdom of God Is at Hand",
+     "seconds": 728
+    },
+    {
+     "number": 24,
+     "title": "Is Not This the Carpenter's Son?",
+     "seconds": 1222
+    },
+    {
+     "number": 25,
+     "title": "The Call by the Sea",
+     "seconds": 947
+    },
+    {
+     "number": 26,
+     "title": "At Capernaum",
+     "seconds": 1553
+    },
+    {
+     "number": 27,
+     "title": "Thou Canst Make Me Clean",
+     "seconds": 1635
+    },
+    {
+     "number": 28,
+     "title": "Levi-Matthew",
+     "seconds": 1467
+    },
+    {
+     "number": 29,
+     "title": "The Sabbath",
+     "seconds": 1395
+    },
+    {
+     "number": 30,
+     "title": "He Ordained Twelve",
+     "seconds": 1242
+    },
+    {
+     "number": 31,
+     "title": "The Sermon on the Mount",
+     "seconds": 2656
+    },
+    {
+     "number": 32,
+     "title": "The Centurion",
+     "seconds": 864
+    },
+    {
+     "number": 33,
+     "title": "Who Are My Brethren?",
+     "seconds": 1129
+    },
+    {
+     "number": 34,
+     "title": "The Invitation",
+     "seconds": 738
+    },
+    {
+     "number": 35,
+     "title": "Peace, Be Still",
+     "seconds": 1397
+    },
+    {
+     "number": 36,
+     "title": "The Touch of Faith",
+     "seconds": 703
+    },
+    {
+     "number": 37,
+     "title": "The First Evangelists",
+     "seconds": 1640
+    },
+    {
+     "number": 38,
+     "title": "Come Rest Awhile",
+     "seconds": 857
+    },
+    {
+     "number": 39,
+     "title": "Give Ye Them to Eat",
+     "seconds": 1222
+    },
+    {
+     "number": 40,
+     "title": "A Night on the Lake",
+     "seconds": 964
+    },
+    {
+     "number": 41,
+     "title": "The Crisis in Galilee",
+     "seconds": 2070
+    },
+    {
+     "number": 42,
+     "title": "Tradition",
+     "seconds": 661
+    },
+    {
+     "number": 43,
+     "title": "Barriers Broken Down",
+     "seconds": 845
+    },
+    {
+     "number": 44,
+     "title": "The True Sign",
+     "seconds": 990
+    },
+    {
+     "number": 45,
+     "title": "The Foreshadowing of the Cross",
+     "seconds": 1542
+    },
+    {
+     "number": 46,
+     "title": "He Was Transfigured",
+     "seconds": 754
+    },
+    {
+     "number": 47,
+     "title": "Ministry",
+     "seconds": 802
+    },
+    {
+     "number": 48,
+     "title": "Who Is the Greatest?",
+     "seconds": 1896
+    },
+    {
+     "number": 49,
+     "title": "At the Feast of Tabernacles",
+     "seconds": 1193
+    },
+    {
+     "number": 50,
+     "title": "Among Snares",
+     "seconds": 1353
+    },
+    {
+     "number": 51,
+     "title": "The Light of Life",
+     "seconds": 2238
+    },
+    {
+     "number": 52,
+     "title": "The Divine Shepherd",
+     "seconds": 1089
+    },
+    {
+     "number": 53,
+     "title": "The Last Journey From Galilee",
+     "seconds": 1671
+    },
+    {
+     "number": 54,
+     "title": "The Good Samaritan",
+     "seconds": 1088
+    },
+    {
+     "number": 55,
+     "title": "Not With Outward Show",
+     "seconds": 750
+    },
+    {
+     "number": 56,
+     "title": "Blessing the Children",
+     "seconds": 791
+    },
+    {
+     "number": 57,
+     "title": "One Thing Thou Lackest",
+     "seconds": 727
+    },
+    {
+     "number": 58,
+     "title": "Lazarus, Come Forth",
+     "seconds": 1973
+    },
+    {
+     "number": 59,
+     "title": "Priestly Plottings",
+     "seconds": 868
+    },
+    {
+     "number": 60,
+     "title": "The Law of the New Kingdom",
+     "seconds": 769
+    },
+    {
+     "number": 61,
+     "title": "Zacchaeus",
+     "seconds": 702
+    },
+    {
+     "number": 62,
+     "title": "The Feast at Simon's House",
+     "seconds": 1835
+    },
+    {
+     "number": 63,
+     "title": "Thy King Cometh",
+     "seconds": 1479
+    },
+    {
+     "number": 64,
+     "title": "A Doomed People",
+     "seconds": 1082
+    },
+    {
+     "number": 65,
+     "title": "The Temple Cleansed Again",
+     "seconds": 2020
+    },
+    {
+     "number": 66,
+     "title": "Controversy",
+     "seconds": 1355
+    },
+    {
+     "number": 67,
+     "title": "Woes on the Pharisees",
+     "seconds": 1813
+    },
+    {
+     "number": 68,
+     "title": "In the Outer Court",
+     "seconds": 1023
+    },
+    {
+     "number": 69,
+     "title": "On the Mount of Olives",
+     "seconds": 1661
+    },
+    {
+     "number": 70,
+     "title": "The Least of These My Brethren",
+     "seconds": 862
+    },
+    {
+     "number": 71,
+     "title": "A Servant of Servants",
+     "seconds": 1487
+    },
+    {
+     "number": 72,
+     "title": "In Remembrance of Me",
+     "seconds": 1428
+    },
+    {
+     "number": 73,
+     "title": "Let Not Your Heart Be Troubled",
+     "seconds": 3104
+    },
+    {
+     "number": 74,
+     "title": "Gethsemane",
+     "seconds": 1702
+    },
+    {
+     "number": 75,
+     "title": "Before Annas and the Court of Caiaphas",
+     "seconds": 2462
+    },
+    {
+     "number": 76,
+     "title": "Judas",
+     "seconds": 1176
+    },
+    {
+     "number": 77,
+     "title": "In Pilate's Judgment Hall",
+     "seconds": 2953
+    },
+    {
+     "number": 78,
+     "title": "Calvary",
+     "seconds": 2550
+    },
+    {
+     "number": 79,
+     "title": "It is Finished",
+     "seconds": 1192
+    },
+    {
+     "number": 80,
+     "title": "In Joseph's Tomb",
+     "seconds": 1725
+    },
+    {
+     "number": 81,
+     "title": "The Lord Is Risen",
+     "seconds": 1084
+    },
+    {
+     "number": 82,
+     "title": "Why Weepest Thou?",
+     "seconds": 907
+    },
+    {
+     "number": 83,
+     "title": "The Walk to Emmaus",
+     "seconds": 789
+    },
+    {
+     "number": 84,
+     "title": "Peace Be Unto You",
+     "seconds": 960
+    },
+    {
+     "number": 85,
+     "title": "By the Sea Once More",
+     "seconds": 1171
+    },
+    {
+     "number": 86,
+     "title": "Go Teach All Nations",
+     "seconds": 1948
+    },
+    {
+     "number": 87,
+     "title": "To My Father, and Your Father",
+     "seconds": 933
+    }
+   ]
+  },
+  {
+   "id": "acts_of_the_apostles",
+   "title": "The Acts of the Apostles",
+   "year": 1911,
+   "credit": "The Acts of the Apostles (1911) by Ellen G. White. Public domain. Read by the Kokoro open-source voice. Text: Christian Classics Ethereal Library, white/acts (1911 edition, Public Domain).",
+   "baseUrl": "https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/egw-acts_of_the_apostles-v1/",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "God's Purpose for His Church",
+     "seconds": 847
+    },
+    {
+     "number": 2,
+     "title": "The Training of the Twelve",
+     "seconds": 834
+    },
+    {
+     "number": 3,
+     "title": "The Great Commission",
+     "seconds": 1025
+    },
+    {
+     "number": 4,
+     "title": "Pentecost",
+     "seconds": 1307
+    },
+    {
+     "number": 5,
+     "title": "The Gift of the Spirit",
+     "seconds": 1111
+    },
+    {
+     "number": 6,
+     "title": "At the Temple Gate",
+     "seconds": 1440
+    },
+    {
+     "number": 7,
+     "title": "A Warning Against Hypocrisy",
+     "seconds": 753
+    },
+    {
+     "number": 8,
+     "title": "Before the Sanhedrin",
+     "seconds": 1038
+    },
+    {
+     "number": 9,
+     "title": "The Seven Deacons",
+     "seconds": 1082
+    },
+    {
+     "number": 10,
+     "title": "The First Christian Martyr",
+     "seconds": 608
+    },
+    {
+     "number": 11,
+     "title": "The Gospel in Samaria",
+     "seconds": 958
+    },
+    {
+     "number": 12,
+     "title": "From Persecutor to Disciple",
+     "seconds": 1215
+    },
+    {
+     "number": 13,
+     "title": "Days of Preparation",
+     "seconds": 869
+    },
+    {
+     "number": 14,
+     "title": "A Seeker for Truth",
+     "seconds": 1239
+    },
+    {
+     "number": 15,
+     "title": "Delivered From Prison",
+     "seconds": 1300
+    },
+    {
+     "number": 16,
+     "title": "The Gospel Message in Antioch",
+     "seconds": 1196
+    },
+    {
+     "number": 17,
+     "title": "Heralds of the Gospel",
+     "seconds": 1180
+    },
+    {
+     "number": 18,
+     "title": "Preaching Among the Heathen",
+     "seconds": 1107
+    },
+    {
+     "number": 19,
+     "title": "Jew and Gentile",
+     "seconds": 1440
+    },
+    {
+     "number": 20,
+     "title": "Exalting the Cross",
+     "seconds": 1046
+    },
+    {
+     "number": 21,
+     "title": "In the Regions Beyond",
+     "seconds": 989
+    },
+    {
+     "number": 22,
+     "title": "Thessalonica",
+     "seconds": 1077
+    },
+    {
+     "number": 23,
+     "title": "Berea and Athens",
+     "seconds": 1273
+    },
+    {
+     "number": 24,
+     "title": "Corinth",
+     "seconds": 1241
+    },
+    {
+     "number": 25,
+     "title": "The Thessalonian Letters",
+     "seconds": 1480
+    },
+    {
+     "number": 26,
+     "title": "Apollos at Corinth",
+     "seconds": 1341
+    },
+    {
+     "number": 27,
+     "title": "Ephesus",
+     "seconds": 1058
+    },
+    {
+     "number": 28,
+     "title": "Days of Toil and Trial",
+     "seconds": 661
+    },
+    {
+     "number": 29,
+     "title": "A Message of Warning and Entreaty",
+     "seconds": 1123
+    },
+    {
+     "number": 30,
+     "title": "Called to Reach a Higher Standard",
+     "seconds": 1514
+    },
+    {
+     "number": 31,
+     "title": "The Message Heeded",
+     "seconds": 1296
+    },
+    {
+     "number": 32,
+     "title": "A Liberal Church",
+     "seconds": 1195
+    },
+    {
+     "number": 33,
+     "title": "Laboring Under Difficulties",
+     "seconds": 1354
+    },
+    {
+     "number": 34,
+     "title": "A Consecrated Ministry",
+     "seconds": 1418
+    },
+    {
+     "number": 35,
+     "title": "Salvation to the Jews",
+     "seconds": 1146
+    },
+    {
+     "number": 36,
+     "title": "Apostasy in Galatia",
+     "seconds": 614
+    },
+    {
+     "number": 37,
+     "title": "Paul's Last Journey to Jerusalem",
+     "seconds": 1096
+    },
+    {
+     "number": 38,
+     "title": "Paul a Prisoner",
+     "seconds": 2170
+    },
+    {
+     "number": 39,
+     "title": "The Trial at Caesarea",
+     "seconds": 971
+    },
+    {
+     "number": 40,
+     "title": "Paul Appeals to Caesar",
+     "seconds": 455
+    },
+    {
+     "number": 41,
+     "title": "Almost Thou Persuadest Me",
+     "seconds": 620
+    },
+    {
+     "number": 42,
+     "title": "The Voyage and Shipwreck",
+     "seconds": 867
+    },
+    {
+     "number": 43,
+     "title": "In Rome",
+     "seconds": 1460
+    },
+    {
+     "number": 44,
+     "title": "Caesar's Household",
+     "seconds": 776
+    },
+    {
+     "number": 45,
+     "title": "Written From Rome",
+     "seconds": 1804
+    },
+    {
+     "number": 46,
+     "title": "At Liberty",
+     "seconds": 350
+    },
+    {
+     "number": 47,
+     "title": "The Final Arrest",
+     "seconds": 233
+    },
+    {
+     "number": 48,
+     "title": "Paul Before Nero",
+     "seconds": 612
+    },
+    {
+     "number": 49,
+     "title": "Paul's Last Letter",
+     "seconds": 1167
+    },
+    {
+     "number": 50,
+     "title": "Condemned to Die",
+     "seconds": 510
+    },
+    {
+     "number": 51,
+     "title": "A Faithful Undershepherd",
+     "seconds": 1641
+    },
+    {
+     "number": 52,
+     "title": "Steadfast Unto the End",
+     "seconds": 1049
+    },
+    {
+     "number": 53,
+     "title": "John the Beloved",
+     "seconds": 747
+    },
+    {
+     "number": 54,
+     "title": "A Faithful Witness",
+     "seconds": 1129
+    },
+    {
+     "number": 55,
+     "title": "Transformed by Grace",
+     "seconds": 1145
+    },
+    {
+     "number": 56,
+     "title": "Patmos",
+     "seconds": 1005
+    },
+    {
+     "number": 57,
+     "title": "The Revelation",
+     "seconds": 1707
+    },
+    {
+     "number": 58,
+     "title": "The Church Triumphant",
+     "seconds": 1100
+    }
+   ]
+  },
+  {
+   "id": "great_controversy_kokoro",
+   "title": "The Great Controversy",
+   "year": 1911,
+   "credit": "The Great Controversy (1911) by Ellen G. White. Public domain. Read by the Kokoro open-source voice. Text: Project Gutenberg #25833 (1911 edition).",
+   "baseUrl": "https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/egw-great_controversy_kokoro-v1/",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "The Destruction of Jerusalem",
+     "seconds": 2989
+    },
+    {
+     "number": 2,
+     "title": "Persecution in the First Centuries",
+     "seconds": 1304
+    },
+    {
+     "number": 3,
+     "title": "The Apostasy",
+     "seconds": 1611
+    },
+    {
+     "number": 4,
+     "title": "The Waldenses",
+     "seconds": 2401
+    },
+    {
+     "number": 5,
+     "title": "John Wycliffe",
+     "seconds": 2422
+    },
+    {
+     "number": 6,
+     "title": "Huss and Jerome",
+     "seconds": 3279
+    },
+    {
+     "number": 7,
+     "title": "Luther’s Separation from Rome",
+     "seconds": 3476
+    },
+    {
+     "number": 8,
+     "title": "Luther Before the Diet",
+     "seconds": 3581
+    },
+    {
+     "number": 9,
+     "title": "The Swiss Reformer",
+     "seconds": 1837
+    },
+    {
+     "number": 10,
+     "title": "Progress of Reform in Germany",
+     "seconds": 1620
+    },
+    {
+     "number": 11,
+     "title": "Protest of the Princes",
+     "seconds": 1944
+    },
+    {
+     "number": 12,
+     "title": "The French Reformation",
+     "seconds": 3676
+    },
+    {
+     "number": 13,
+     "title": "The Netherlands and Scandinavia",
+     "seconds": 1072
+    },
+    {
+     "number": 14,
+     "title": "Later English Reformers",
+     "seconds": 2848
+    },
+    {
+     "number": 15,
+     "title": "The Bible and the French Revolution",
+     "seconds": 3268
+    },
+    {
+     "number": 16,
+     "title": "The Pilgrim Fathers",
+     "seconds": 1356
+    },
+    {
+     "number": 17,
+     "title": "Heralds of the Morning",
+     "seconds": 2468
+    },
+    {
+     "number": 18,
+     "title": "An American Reformer",
+     "seconds": 3595
+    },
+    {
+     "number": 19,
+     "title": "Light Through Darkness",
+     "seconds": 1660
+    },
+    {
+     "number": 20,
+     "title": "A Great Religious Awakening",
+     "seconds": 2794
+    },
+    {
+     "number": 21,
+     "title": "A Warning Rejected",
+     "seconds": 2180
+    },
+    {
+     "number": 22,
+     "title": "Prophecies Fulfilled",
+     "seconds": 2549
+    },
+    {
+     "number": 23,
+     "title": "What Is the Sanctuary?",
+     "seconds": 1948
+    },
+    {
+     "number": 24,
+     "title": "In the Holy of Holies",
+     "seconds": 1336
+    },
+    {
+     "number": 25,
+     "title": "God’s Law Immutable",
+     "seconds": 2443
+    },
+    {
+     "number": 26,
+     "title": "A Work of Reform",
+     "seconds": 1382
+    },
+    {
+     "number": 27,
+     "title": "Modern Revivals",
+     "seconds": 2535
+    },
+    {
+     "number": 28,
+     "title": "The Investigative Judgment",
+     "seconds": 1802
+    },
+    {
+     "number": 29,
+     "title": "The Origin of Evil",
+     "seconds": 1784
+    },
+    {
+     "number": 30,
+     "title": "Enmity Between Man and Satan",
+     "seconds": 807
+    },
+    {
+     "number": 31,
+     "title": "Agency of Evil Spirits",
+     "seconds": 907
+    },
+    {
+     "number": 32,
+     "title": "Snares of Satan",
+     "seconds": 1768
+    },
+    {
+     "number": 33,
+     "title": "The First Great Deception",
+     "seconds": 2755
+    },
+    {
+     "number": 34,
+     "title": "Spiritualism",
+     "seconds": 1575
+    },
+    {
+     "number": 35,
+     "title": "Aims of the Papacy",
+     "seconds": 2587
+    },
+    {
+     "number": 36,
+     "title": "The Impending Conflict",
+     "seconds": 1509
+    },
+    {
+     "number": 37,
+     "title": "The Scriptures a Safeguard",
+     "seconds": 1343
+    },
+    {
+     "number": 38,
+     "title": "The Final Warning",
+     "seconds": 1328
+    },
+    {
+     "number": 39,
+     "title": "The Time of Trouble.",
+     "seconds": 3152
+    },
+    {
+     "number": 40,
+     "title": "God’s People Delivered",
+     "seconds": 2496
+    },
+    {
+     "number": 41,
+     "title": "Desolation of the Earth",
+     "seconds": 1247
+    },
+    {
+     "number": 42,
+     "title": "The Controversy Ended",
+     "seconds": 2385
+    }
+   ]
+  },
+  {
+   "id": "steps_to_christ_kokoro",
+   "title": "Steps to Christ",
+   "year": 1892,
+   "credit": "Steps to Christ (1892) by Ellen G. White. Public domain. Read by the Kokoro open-source voice. Text: Christian Classics Ethereal Library, white/steps (1892 edition, Public Domain).",
+   "baseUrl": "https://github.com/isaacElytraflight/grandpa-audio-app/releases/download/egw-steps_to_christ_kokoro-v1/",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "God's Love for Man",
+     "seconds": 797
+    },
+    {
+     "number": 2,
+     "title": "The Sinner's Need of Christ",
+     "seconds": 620
+    },
+    {
+     "number": 3,
+     "title": "Repentance",
+     "seconds": 1587
+    },
+    {
+     "number": 4,
+     "title": "Confession",
+     "seconds": 551
+    },
+    {
+     "number": 5,
+     "title": "Consecration",
+     "seconds": 640
+    },
+    {
+     "number": 6,
+     "title": "Faith and Acceptance",
+     "seconds": 769
+    },
+    {
+     "number": 7,
+     "title": "The Test of Discipleship",
+     "seconds": 1016
+    },
+    {
+     "number": 8,
+     "title": "Growing Up Into Christ",
+     "seconds": 1069
+    },
+    {
+     "number": 9,
+     "title": "The Work and the Life",
+     "seconds": 793
+    },
+    {
+     "number": 10,
+     "title": "A Knowledge of God",
+     "seconds": 805
+    },
+    {
+     "number": 11,
+     "title": "The Privilege of Prayer",
+     "seconds": 1385
+    },
+    {
+     "number": 12,
+     "title": "What to Do with Doubt",
+     "seconds": 973
+    },
+    {
+     "number": 13,
+     "title": "Rejoicing in the Lord",
+     "seconds": 1398
+    }
+   ]
+  }
+ ],
  "egw": [
   {
    "id": "steps_to_christ",
@@ -891,7 +3547,8 @@
      "seconds": 1166,
      "size": 9336394
     }
-   ]
+   ],
+   "older": true
   },
   {
    "id": "desire_of_ages",
@@ -1509,7 +4166,8 @@
      "seconds": 822,
      "size": 6692431
     }
-   ]
+   ],
+   "older": true
   },
   {
    "id": "great_controversy",
@@ -1833,7 +4491,8 @@
      "seconds": 2455,
      "size": 19643392
     }
-   ]
+   ],
+   "older": true
   },
   {
    "id": "christs_object_lessons",

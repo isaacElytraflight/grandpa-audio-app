@@ -6,7 +6,9 @@ Usage:  python3 tools/build_index.py [--fetch]
 
 The Bible is one item per chapter (66 books, 1,189 chapters), read by Kokoro TTS
 (see tools/tts/). The old LibriVox ASV item is read only to map saved v1.0.0 positions.
-Ellen White books come from LibriVox Internet Archive metadata (one MP3 per chapter).
+Ellen White: public-domain books (egw/works.json) read chapter by chapter by Kokoro and hosted on GitHub
+pre-releases, plus LibriVox recordings (Internet Archive metadata, one MP3 per chapter). LibriVox books that
+now have a Kokoro edition are flagged "older" and listed under "Older recordings".
 """
 import json, os, re, sys, urllib.request
 
@@ -102,16 +104,36 @@ def build_egw(key, title, ident, meta):
             "license": meta["metadata"].get("licenseurl", "LibriVox public domain"),
             "chapters": chapters}
 
+OLDER = {"steps_to_christ", "desire_of_ages", "great_controversy"}   # replaced by Kokoro editions
+WORDS_PER_SECOND = 2.45   # Kokoro af_heart at speed 0.9 (measured); used until the real MP3 length is known
+
+def build_egw_tts():
+    """Kokoro-read public-domain books. Chapter files are <id>-NNN.mp3 in the pre-release egw-<id>-v1."""
+    works = json.load(open(os.path.join(HERE, "egw", "works.json")))
+    outdir = os.environ.get("EGW_OUT") or os.path.join(os.environ.get("EGW_DIR") or os.path.join(HERE, "egw", "data"), "out")
+    res = []
+    for w in works:
+        chapters = []
+        for i, c in enumerate(w["chapters"]):
+            j = os.path.join(outdir, f"{w['id']}-{i:03d}.json")
+            secs_ = int(round(json.load(open(j))["seconds"])) if os.path.exists(j) else int(round(c["words"] / WORDS_PER_SECOND))
+            chapters.append({"number": c["number"], "title": c["title"], "seconds": secs_})
+        res.append({"id": w["id"], "title": w["title"], "year": w["year"],
+                    "credit": f"{w['title']} ({w['year']}) by Ellen G. White. Public domain. Read by the Kokoro open-source voice. Text: {w['source']}.",
+                    "baseUrl": f"{REPO_DL}/egw-{w['id']}-v1/", "chapters": chapters})
+    return res
+
 def main():
     fetch = "--fetch" in sys.argv
     lib = {"generatedFrom": "https://archive.org/metadata/<id> (Internet Archive)",
            "baseUrl": "https://archive.org/download/",
            "bible": build_bible(load(ASV_ID, fetch)),
-           "egw": [build_egw(k, t, i, load(i, fetch)) for k, t, i in EGW]}
+           "egwTts": build_egw_tts(),
+           "egw": [dict(build_egw(k, t, i, load(i, fetch)), **({"older": True} if k in OLDER else {})) for k, t, i in EGW]}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(lib, open(OUT, "w"), indent=1, ensure_ascii=False)
     print("Bible chapters:", sum(b["chapters"] for b in lib["bible"]["books"]))
-    for b in lib["egw"]: print(b["title"], len(b["chapters"]), "chapters")
+    for b in lib["egwTts"] + lib["egw"]: print(b["title"], len(b["chapters"]), "chapters", "(older)" if b.get("older") else "")
     print("wrote", os.path.normpath(OUT))
 
 if __name__ == "__main__":

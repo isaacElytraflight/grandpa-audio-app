@@ -20,11 +20,17 @@ data class Track(
     /** Bible only: 0-based book index and 1-based chapter; -1 / 0 otherwise. */
     val bookIndex: Int = -1,
     val chapter: Int = 0,
+    /** Kokoro-read Ellen White chapter with bundled text, so the phone voice can read it if the MP3 is unavailable. */
+    val hasText: Boolean = false,
 ) {
     val mediaId: String get() = "$workId:$index"
     val isBible: Boolean get() = bookIndex >= 0
     /** URI handed to the player. Bible chapters use asv://book/chapter so the app can fall back to the phone voice. */
-    val playUri: String? get() = if (isBible) "asv://$bookIndex/$chapter" else null
+    val playUri: String? get() = when {
+        isBible -> "asv://$bookIndex/$chapter"
+        hasText -> "egw://work/$workId/$index"
+        else -> null
+    }
 }
 
 /** A collection played as one playlist: the whole Bible, or one Ellen White book. */
@@ -33,8 +39,10 @@ data class Work(
     val title: String,
     val credit: String,
     val tracks: List<Track>,
+    /** Earlier LibriVox recording of a book that now has a chapter-by-chapter Kokoro edition (kept under "Older recordings"). */
+    val older: Boolean = false,
 ) {
-    val totalBytes: Long get() = tracks.sumOf { it.size }
+    val totalBytes: Long get() = tracks.sumOf { Labels.estimatedBytes(it) ?: 0L }
 }
 
 data class BibleBook(val index: Int, val name: String, val chapters: Int)
@@ -42,11 +50,17 @@ data class BibleBook(val index: Int, val name: String, val chapters: Int)
 class Library(
     val bible: Work,
     val books: List<BibleBook>,
+    /** Public-domain Ellen White books read chapter by chapter with the Kokoro voice (hosted on GitHub). */
+    val egwTts: List<Work>,
+    /** LibriVox recordings (Internet Archive). */
     val egw: List<Work>,
     /** v1.0.0 LibriVox file index -> (bookIndex, first chapter), to carry over a saved place. */
     private val legacyAsvStarts: List<Pair<Int, Int>> = emptyList(),
 ) {
-    val works: List<Work> = listOf(bible) + egw
+    val works: List<Work> = listOf(bible) + egwTts + egw
+    /** Ellen White books to list: Kokoro editions first, then LibriVox books that have no Kokoro edition. */
+    val egwShown: List<Work> get() = egwTts + egw.filterNot { it.older }
+    val egwOlder: List<Work> get() = egw.filter { it.older }
     private val firstIndexOfBook: IntArray = IntArray(books.size).also { arr ->
         var acc = 0
         books.forEachIndexed { i, b -> arr[i] = acc; acc += b.chapters }
@@ -132,9 +146,29 @@ class Library(
                         size = c.optLong("size"), seconds = c.optInt("seconds"),
                     )
                 }
+                Work(id, w.getString("title"), w.optString("credit"), ch, older = w.optBoolean("older"))
+            }
+            val tj = root.optJSONArray("egwTts")
+            val tts = (0 until (tj?.length() ?: 0)).map { wi ->
+                val w = tj!!.getJSONObject(wi)
+                val id = w.getString("id")
+                val dl = w.getString("baseUrl")
+                val cj = w.getJSONArray("chapters")
+                val ch = (0 until cj.length()).map { ci ->
+                    val c = cj.getJSONObject(ci)
+                    val n = c.getInt("number")
+                    val t = c.getString("title")
+                    val file = "$id-%03d.mp3".format(ci)
+                    Track(
+                        workId = id, index = ci,
+                        title = Labels.chapterTitle(n, t), spoken = Labels.chapterSpoken(n, t),
+                        remoteUrl = dl + file, localPath = "egw-kokoro/$file",
+                        seconds = c.optInt("seconds"), hasText = true,
+                    )
+                }
                 Work(id, w.getString("title"), w.optString("credit"), ch)
             }
-            return Library(bible, books, egw, legacy)
+            return Library(bible, books, tts, egw, legacy)
         }
     }
 }
@@ -145,6 +179,13 @@ object Labels {
 
     fun chapterOfBookSpoken(book: BibleBook, chapter: Int) =
         if (book.chapters == 1) book.name else "${book.name}, chapter $chapter"
+
+    /** Known size, else an estimate from the length (48 kbps MP3 = 6,000 bytes a second), else null. */
+    fun estimatedBytes(t: Track): Long? = when {
+        t.size > 0 -> t.size
+        t.seconds > 0 -> t.seconds * 6_000L
+        else -> null
+    }
 
     fun chapterTitle(number: Int, title: String) = if (number <= 0) title else "$number. $title"
     fun chapterSpoken(number: Int, title: String) = if (number <= 0) title else "Chapter $number, $title"

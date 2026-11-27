@@ -18,7 +18,7 @@ import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 
 /**
- * Opens "asv://<book>/<chapter>" for the player, trying in order:
+ * Opens "asv://<book>/<chapter>" (Bible) and "egw://work/<workId>/<index>" (Ellen White, Kokoro edition) for the player, trying in order:
  *  1. the saved offline MP3,
  *  2. the Kokoro-voice MP3 on GitHub (404 until that chapter has been generated),
  *  3. the phone's own text-to-speech voice, rendered to a WAV file.
@@ -39,9 +39,7 @@ class ChapterDataSource(
 
     override fun open(dataSpec: DataSpec): Long {
         val u = dataSpec.uri
-        if (u.scheme != "asv") return openUpstream(dataSpec, u)
-        val book = u.host?.toIntOrNull() ?: throw IOException("bad uri $u")
-        val ch = u.lastPathSegment?.toIntOrNull() ?: throw IOException("bad uri $u")
+        if (u.scheme != "asv" && u.scheme != "egw") return openUpstream(dataSpec, u)
         val key = u.toString()
 
         chosen[key]?.let { prev ->
@@ -56,13 +54,27 @@ class ChapterDataSource(
             }
         }
         val lib = LibraryRepo.get(context)
-        val t = lib.bible.tracks.getOrNull(lib.trackForChapter(book, ch)) ?: throw IOException("no chapter $u")
+        val t: Track
+        val phoneVoice: () -> File
+        if (u.scheme == "asv") {
+            val book = u.host?.toIntOrNull() ?: throw IOException("bad uri $u")
+            val ch = u.lastPathSegment?.toIntOrNull() ?: throw IOException("bad uri $u")
+            t = lib.bible.tracks.getOrNull(lib.trackForChapter(book, ch)) ?: throw IOException("no chapter $u")
+            phoneVoice = { tts.chapterWav(book, ch) }
+        } else {
+            // egw://work/<workId>/<index>  (work ids contain underscores, so they go in the path, not the host)
+            val seg = u.pathSegments
+            val idx = seg.getOrNull(1)?.toIntOrNull() ?: throw IOException("bad uri $u")
+            val w = seg.getOrNull(0)?.let { lib.work(it) } ?: throw IOException("bad uri $u")
+            t = w.tracks.getOrNull(idx) ?: throw IOException("no chapter $u")
+            phoneVoice = { tts.egwWav(t) }
+        }
         val store = AudioStore(context)
         var last: IOException? = null
         val candidates = buildList<() -> Uri> {
             if (store.isDownloaded(t)) add { Uri.fromFile(store.localFile(t)) }
             add { Uri.parse(t.remoteUrl) }
-            add { Uri.fromFile(tts.chapterWav(book, ch)) }
+            add { Uri.fromFile(phoneVoice()) }
         }
         for (make in candidates) {
             try {
@@ -107,7 +119,7 @@ class ChapterDataSource(
     }
 }
 
-/** The phone's built-in text-to-speech, used to render a Bible chapter to a WAV file. */
+/** The phone's built-in text-to-speech, used to render a Bible or Ellen White chapter to a WAV file. */
 class DeviceTts(context: Context) : TextToSpeech.OnInitListener {
     private val app = context.applicationContext
     private val ready = CountDownLatch(1)
@@ -143,22 +155,32 @@ class DeviceTts(context: Context) : TextToSpeech.OnInitListener {
     }
 
     /** Blocking; called on the player's loading thread, never the main thread. */
-    @Synchronized
     @Throws(IOException::class)
-    fun chapterWav(book: Int, chapter: Int): File {
+    fun chapterWav(book: Int, chapter: Int): File =
+        render("asv-$book-$chapter") { AsvText.chapter(app, book, chapter) }
+
+    /** An Ellen White chapter: heading, then its paragraphs from the bundled text. */
+    @Throws(IOException::class)
+    fun egwWav(t: Track): File = render("egw-${t.workId}-${t.index}") {
+        val body = EgwText.chapter(app, t.workId, t.index)
+        if (body.isEmpty()) body else listOf(t.spoken + ".") + body
+    }
+
+    @Synchronized
+    private fun render(name: String, lines: () -> List<String>): File {
         dir.mkdirs()
-        val dest = File(dir, "asv-$book-$chapter.wav")
+        val dest = File(dir, "$name.wav")
         if (dest.isFile && dest.length() > 44) return dest.also { it.setLastModified(System.currentTimeMillis()) }
         if (!ready.await(20, TimeUnit.SECONDS) || !ok) throw IOException("No text-to-speech engine on this device")
-        val lines = AsvText.chapter(app, book, chapter)
-        if (lines.isEmpty()) throw IOException("No text for $book:$chapter")
+        val text = lines()
+        if (text.isEmpty()) throw IOException("No text for $name")
         val max = (TextToSpeech.getMaxSpeechInputLength() - 100).coerceIn(500, 3000)
-        val parts = TextChunks.split(lines, max).mapIndexed { i, text ->
+        val parts = TextChunks.split(text, max).mapIndexed { i, chunk ->
             val f = File(dir, "part-$i.wav").also { it.delete() }
-            val id = "c-$book-$chapter-$i-${System.nanoTime()}"
+            val id = "c-$name-$i-${System.nanoTime()}"
             val latch = CountDownLatch(1)
             waiting[id] = latch
-            if (tts.synthesizeToFile(text, Bundle(), f, id) != TextToSpeech.SUCCESS) {
+            if (tts.synthesizeToFile(chunk, Bundle(), f, id) != TextToSpeech.SUCCESS) {
                 waiting.remove(id); throw IOException("Text-to-speech refused the text")
             }
             if (!latch.await(180, TimeUnit.SECONDS) || failed.remove(id) || !f.isFile || f.length() <= 44) {
@@ -168,9 +190,9 @@ class DeviceTts(context: Context) : TextToSpeech.OnInitListener {
         }
         try { Wav.joinFiles(parts, dest) } catch (e: Exception) { throw IOException("Could not join audio", e) }
         parts.forEach { it.delete() }
-        // keep the cache small: newest 8 chapters
-        dir.listFiles { f -> f.name.endsWith(".wav") && f.name.startsWith("asv-") }
-            ?.sortedByDescending { it.lastModified() }?.drop(8)?.forEach { it.delete() }
+        // keep the cache small: newest 5 chapters (Ellen White chapters can be long)
+        dir.listFiles { f -> f.name.endsWith(".wav") && !f.name.startsWith("part-") }
+            ?.sortedByDescending { it.lastModified() }?.drop(5)?.forEach { it.delete() }
         return dest
     }
 

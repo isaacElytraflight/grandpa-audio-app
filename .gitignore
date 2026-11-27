@@ -19,3 +19,7 @@ tools/tts/*.onnx
 tools/tts/*.bin
 tools/tts/uploaded.txt
 tools/tts/*.log
+# Ellen White generation working files (downloaded texts, chapters, audio)
+tools/egw/data
+tools/egw/*.log
+tools/egw/__pycache__/
