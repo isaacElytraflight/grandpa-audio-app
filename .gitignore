@@ -7,3 +7,9 @@ build/
 captures/
 .kotlin/
 __pycache__/
+# Release signing — never commit these
+keystore.properties
+*.jks
+*.keystore
+*.p12
+secrets/

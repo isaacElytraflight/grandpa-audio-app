@@ -3,6 +3,12 @@
 A simple, large-button Android app for listening to the **American Standard Version (ASV) Bible**
 and five books by **Ellen G. White**, made for a listener with limited vision.
 
+**Current release:** [v1.0.0](https://github.com/isaacElytraflight/grandpa-audio-app/releases/tag/v1.0.0)
+on [github.com/isaacElytraflight/grandpa-audio-app](https://github.com/isaacElytraflight/grandpa-audio-app).
+For the family tablet, install it with [Obtainium](OBTAINIUM.md) so later versions update themselves.
+Release signing is documented in [SIGNING.md](SIGNING.md).
+
+
 - One home screen ("Now Playing") with four kinds of huge buttons: **PLAY / PAUSE**, **Previous**,
   **Next**, **Back 30 sec**, and **Choose**.
 - **Choose** opens big-button grids: *Library → Bible → book → chapter number*, or
@@ -70,9 +76,13 @@ or press Run with a tablet connected.
 echo "sdk.dir=$HOME/Android/Sdk" > local.properties
 ./gradlew assembleDebug          # APK: app/build/outputs/apk/debug/app-debug.apk
 ./gradlew testDebugUnitTest      # index + navigation unit tests
+./gradlew assembleRelease        # signed APK (needs keystore.properties or env vars; see SIGNING.md)
 ```
 
 ## Install on an Android tablet
+
+**Recommended – Obtainium (automatic updates):** follow [OBTAINIUM.md](OBTAINIUM.md).
+Uninstall any older debug/test copy first; it cannot be updated by the signed release.
 
 **Option A – USB cable (adb):**
 1. On the tablet: *Settings → About tablet*, tap **Build number** 7 times to enable Developer options.
