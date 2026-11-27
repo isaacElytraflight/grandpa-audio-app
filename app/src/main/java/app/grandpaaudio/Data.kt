@@ -101,7 +101,7 @@ class PositionStore(context: Context) {
 
 /** Builds Media3 items. Shared by the activity and the playback service. */
 object Playlists {
-    fun item(context: Context, lib: Library, t: Track): MediaItem {
+    fun item(context: Context, lib: Library, t: Track, store: AudioStore = AudioStore(context)): MediaItem {
         val work = lib.work(t.workId)
         val meta = MediaMetadata.Builder()
             .setTitle(t.title)
@@ -114,14 +114,16 @@ object Playlists {
             .build()
         return MediaItem.Builder()
             .setMediaId(t.mediaId)
-            .setUri(AudioStore(context).uriFor(t))
+            .setUri(store.uriFor(t))
             .setMimeType("audio/mpeg")
             .setMediaMetadata(meta)
             .build()
     }
 
-    fun items(context: Context, lib: Library, work: Work): List<MediaItem> =
-        work.tracks.map { item(context, lib, it) }
+    fun items(context: Context, lib: Library, work: Work): List<MediaItem> {
+        val store = AudioStore(context)
+        return work.tracks.map { item(context, lib, it, store) }
+    }
 
     fun resolve(context: Context, mediaId: String?): MediaItem? {
         val lib = LibraryRepo.get(context)

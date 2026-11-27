@@ -19,7 +19,8 @@ and five books by **Ellen G. White**, made for a listener with limited vision.
 - Optional **"Bible – read by phone voice"**: the phone's built-in text-to-speech reads the
   public-domain ASV text (bundled, works offline).
 - No accounts, no analytics, no ads. Permissions: `INTERNET`, `FOREGROUND_SERVICE`,
-  `FOREGROUND_SERVICE_MEDIA_PLAYBACK`, `WAKE_LOCK` (keeps Wi‑Fi awake while streaming with the screen off).
+  `FOREGROUND_SERVICE_MEDIA_PLAYBACK`, `WAKE_LOCK` (keeps Wi‑Fi awake while streaming with the screen off),
+  plus `ACCESS_NETWORK_STATE`, which the Media3 player library adds itself. No runtime permission prompts.
 
 ## Sources and public-domain notes
 

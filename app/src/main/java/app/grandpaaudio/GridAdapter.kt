@@ -21,8 +21,7 @@ class GridAdapter(private val items: List<GridItem>) : RecyclerView.Adapter<Grid
     override fun getItemViewType(position: Int) = if (items[position].solid) 1 else 0
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): Holder {
-        val style = if (viewType == 1) R.style.HugeButton else R.style.BigButton
-        val b = Button(android.view.ContextThemeWrapper(parent.context, style), null, 0)
+        val b = Button(parent.context)
         val res = parent.resources
         b.minHeight = res.getDimensionPixelSize(R.dimen.tap_min)
         b.minimumHeight = b.minHeight
